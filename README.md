@@ -1,3 +1,4 @@
+
 # Nyaya Sakhi
 
 Nyaya Sakhi is a bilingual women's safety and legal-information portal. It combines the existing static interface with optional server APIs for Neon PostgreSQL, Gemini AI and secure account sessions.
@@ -102,3 +103,6 @@ Clears the session cookie.
 - AI assistance is informational, can make mistakes and is not a substitute for a lawyer.
 - A Nyaya Sakhi reference number is not an FIR or official government complaint number.
 - Neon, Gemini and Netlify free tiers have quotas and availability limits.
+=======
+# WOMEN_SAFETY_PROJECT
+>>>>>>> b7e8b1134b007b1f719a7f7f6523adc78eb8dd53
