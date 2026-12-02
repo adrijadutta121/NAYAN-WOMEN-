@@ -1,0 +1,21 @@
+{
+
+
+  
+  "name": "nyaya-sakhi",
+  "private": true,
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "node scripts/build-check.js",
+    "test": "node --test",
+    "migrate": "node scripts/migrate.js",
+    "verify-env": "node scripts/verify-env.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.32.0",
+    "@neondatabase/serverless": "^1.0.2"
+  },
+  "devDependencies": {
+    "netlify-cli": "^23.12.3"
+  }
+}

@@ -1,0 +1,2 @@
+ALTER TABLE evidence_files
+  ADD COLUMN IF NOT EXISTS uploaded_at TIMESTAMPTZ;

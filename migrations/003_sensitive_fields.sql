@@ -1,0 +1,13 @@
+ALTER TABLE complaints
+  ADD COLUMN IF NOT EXISTS immediate_danger BOOLEAN NOT NULL DEFAULT FALSE,
+  ADD COLUMN IF NOT EXISTS ongoing BOOLEAN NOT NULL DEFAULT FALSE,
+  ADD COLUMN IF NOT EXISTS preferred_contact_method TEXT NOT NULL DEFAULT 'No contact',
+  ADD COLUMN IF NOT EXISTS contact_details TEXT,
+  ADD COLUMN IF NOT EXISTS safe_contact_hours TEXT,
+  ADD COLUMN IF NOT EXISTS code_word TEXT,
+  ADD COLUMN IF NOT EXISTS consent_preferences JSONB NOT NULL DEFAULT '{}'::jsonb;
+
+ALTER TABLE evidence_files
+  ADD COLUMN IF NOT EXISTS evidence_category TEXT,
+  ADD COLUMN IF NOT EXISTS captured_at DATE,
+  ADD COLUMN IF NOT EXISTS description TEXT;

@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nyaya Sakhi – National Women Safety Portal</title>
+<style>
+:root{--bg:#F4F6F9;--surface:#fff;--ink:#182B43;--mute:#526579;--plum:#0F294A;--plum2:#174C78;--lav:#E6EEF6;--rose:#E65100;--line:#D4DEE8;--warn:#FFF2E2;--warnink:#713B05;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1B0F22;--surface:#2A1835;--ink:#F3EBF7;--mute:#B9A7C4;--plum:#CDB4E3;--plum2:#E2D0F1;--lav:#3A2548;--rose:#E39AAD;--line:#4A3359;--warn:#3A2A12;--warnink:#FFD9A8}}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+html{font-size:17px}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;color:var(--plum);margin:0 0 .5em}
+h1{font-size:clamp(2rem,7vw,3.2rem)}h2{font-size:1.7rem}h3{font-size:1.2rem}
+p{max-width:62ch}a{color:var(--plum2)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:10px;padding:10px 16px;max-width:980px;margin:auto}
+.logo{display:flex;align-items:center;gap:8px;font-family:Fraunces,serif;font-weight:700;font-size:1.2rem;color:var(--plum);text-decoration:none}
+.sp{flex:1}
+nav{display:flex;flex-wrap:wrap;gap:6px;overflow:visible;padding:0 16px 10px;max-width:980px;margin:auto}html,body{overflow-x:hidden}
+nav a{white-space:nowrap;padding:8px 14px;border-radius:99px;text-decoration:none;color:var(--ink);border:1px solid var(--line);font-size:.95rem}
+nav a[aria-current=page]{background:var(--plum);color:var(--bg);border-color:var(--plum)}
+main{max-width:980px;margin:auto;padding:24px 16px 80px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;margin:0 0 16px;box-shadow:0 2px 10px rgba(75,29,92,.06)}
+.hero{background:var(--plum);color:#FBF7EF;border-radius:28px;padding:32px 22px;margin-bottom:20px}
+.hero h1{color:#FBF7EF}.hero p{color:#E6DDF3;font-size:1.1rem}
+.btn{display:inline-block;min-height:48px;padding:12px 22px;border-radius:14px;border:0;background:var(--plum);color:var(--bg);font:600 1rem Figtree,sans-serif;cursor:pointer;text-decoration:none}
+.btn.alt{background:var(--lav);color:var(--plum)}.hero .btn{background:#FBF7EF;color:#4B1D5C}
+.hero .btn.alt{background:transparent;color:#FBF7EF;border:1px solid #CDB4E3}
+.btn.danger{background:#B3261E;color:#fff}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+label{display:block;font-weight:600;margin:14px 0 6px}
+input,select,textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;min-height:48px}
+textarea{min-height:120px}
+:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:10px 0}.check input{width:24px;min-height:24px;margin-top:3px}
+.note{background:var(--warn);color:var(--warnink);border-radius:14px;padding:12px 14px;margin:12px 0;font-size:.95rem}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.tl{list-style:none;padding:0;margin:0}.tl li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.dot{width:22px;height:22px;border-radius:50%;border:2px solid var(--line);flex:none;margin-top:2px}.done .dot{background:var(--plum);border-color:var(--plum)}
+.doc{white-space:pre-wrap;font:15px/1.6 Georgia,serif;background:#fff;color:#1d1d1d;border:1px solid var(--line);border-radius:12px;padding:18px}
+.doc mark{background:#FFE08A;padding:0 2px}
+details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;font-weight:600}
+.tel{font:700 2rem Fraunces,serif;color:var(--plum)}
+.exit{background:#B3261E;color:#fff;border:0;border-radius:99px;padding:10px 16px;font:600 .95rem Figtree,sans-serif;cursor:pointer;min-height:44px}
+.stat{display:inline-block;border-radius:99px;padding:2px 10px;font-size:.85rem;background:var(--lav);color:var(--plum)}
+@media(prefers-reduced-motion:no-preference){main>section{animation:in .25s ease-out}@keyframes in{from{opacity:0}to{opacity:1}}}
+
+.sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+blockquote{margin:18px 0;padding:14px 18px;border-left:4px solid var(--rose);background:var(--lav);border-radius:0 12px 12px 0;font-family:Fraunces,Georgia,serif;font-size:1.08rem}
+.stories{position:relative}.carousel{position:relative;overflow:hidden;border-radius:18px;background:var(--lav);min-height:300px}.slide{display:grid;grid-template-columns:minmax(180px,40%) 1fr;min-height:300px;align-items:stretch}.slide img{width:100%;height:100%;min-height:300px;object-fit:cover}.slide-copy{padding:24px}.small{font-size:.88rem;color:var(--mute)}.carousel-control{position:absolute;top:45%;border:0;border-radius:50%;width:42px;height:42px;background:var(--plum);color:white;font-size:1.8rem;cursor:pointer}.carousel-control.prev{left:10px}.carousel-control.next{right:10px}.carousel-dots{display:flex;justify-content:center;gap:8px;padding:14px}.carousel-dots button{width:12px;height:12px;border:0;border-radius:50%;background:var(--line);cursor:pointer}.carousel-dots button[aria-current=true]{background:var(--plum)}
+.stepper{display:flex;gap:8px;list-style:none;padding:0;margin:14px 0 20px}.stepper li{flex:1;border-bottom:3px solid var(--line);padding:10px;font-weight:600;color:var(--mute)}.stepper li[aria-current=step]{border-color:var(--rose);color:var(--plum)}.choice{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:left;font:600 .97rem Figtree,sans-serif;color:var(--ink);cursor:pointer;min-height:52px}.choice[aria-pressed=true],.choice.selected{border:2px solid var(--plum);background:var(--lav)}.category-grid .choice span{display:block;font-size:1.5rem;margin-bottom:4px}.consents{display:grid;gap:10px}.consent-card{display:flex;gap:12px;align-items:flex-start;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--surface);margin:0}.consent-card input{width:24px;min-height:24px}.consent-card small{display:block;font-weight:400;color:var(--mute)}.textbtn{border:0;background:none;color:var(--plum);font:600 1rem Figtree,sans-serif;text-decoration:underline;cursor:pointer}.copy-fallback{display:block;width:100%;min-height:64px;margin:8px 0;padding:10px;border:2px solid var(--rose);border-radius:10px;background:var(--surface);color:var(--ink)}
+.chat{background:#24152d;color:#f6edf8;border-color:#493553}.chat h2,.chat h3{color:#e6d7ef}.chat-head{display:flex;align-items:center;gap:12px;border-bottom:1px solid #60496b;padding-bottom:14px}.chat-head .btn{margin-left:auto}.avatar{border-radius:50%;background:#d4b5e8;color:#1a0b1c;padding:12px;font-weight:700}.messages{height:300px;overflow:auto;padding:16px 0}.message{max-width:88%;margin:8px 0;padding:10px 14px;border-radius:14px;background:#3b2944}.message.user{margin-left:auto;background:#d4b5e8;color:#1a0b1c}.message time{display:block;font-size:.72rem;opacity:.75;margin-top:4px}.chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px}.chip{border:1px solid #826b90;background:transparent;color:#f6edf8;border-radius:99px;padding:7px 10px;cursor:pointer}.chat-form{display:flex;gap:8px}.chat-form input{background:#392844;color:white}.actionlinks{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 12px}.actionlinks a,.actionlinks button{color:#e6d7ef}
+.sos-fab{position:fixed;right:20px;bottom:20px;z-index:20;border:2px solid white;border-radius:999px;background:#c62828;color:white;padding:12px 18px;font:700 1.05rem Figtree,sans-serif;box-shadow:0 0 0 0 rgba(198,40,40,.5);animation:pulse 1.8s infinite;cursor:pointer}.sos-fab span{font-size:.78rem;font-weight:500;margin-left:6px}@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(198,40,40,0)}100%{box-shadow:0 0 0 0 rgba(198,40,40,0)}}.sos-backdrop{display:none;position:fixed;inset:0;background:#120815cc;z-index:30;padding:3vh 12px;overflow:auto}.sos-open .sos-backdrop{display:block}.sos-drawer{position:relative;margin:0 auto;max-width:720px;background:var(--bg);border-radius:20px;padding:22px;max-height:94vh;overflow:auto}.sos-drawer .grid{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.close{position:absolute;right:12px;top:12px;border:0;background:none;font-size:2rem;cursor:pointer;color:var(--ink)}
+@media(prefers-reduced-motion:no-preference){.slide img,.slide-copy{animation:slideIn .32s ease-out}@keyframes slideIn{from{opacity:.55;transform:translateX(8px)}to{opacity:1;transform:none}}}
+@media(max-width:620px){.slide{grid-template-columns:1fr}.slide img{height:190px;min-height:190px}.slide-copy{padding:18px}.stepper li{font-size:.82rem;padding:8px 4px}.stepper li span{display:block}.chat-form{flex-wrap:wrap}.sos-fab{right:12px;bottom:12px}.sos-fab span{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* National portal entry and shared accessibility tools */
+.entry-gate{position:fixed;inset:0;z-index:100;background:#0F294A;color:#fff;display:grid;grid-template-columns:1.05fr .95fr;min-height:100vh;overflow:auto}.entry-gate[hidden]{display:none}.entry-photo{min-height:100vh;background:linear-gradient(90deg,#0f294a00 55%,#0F294A 100%),url('women-Safety.webp') center/cover no-repeat}.entry-copy{align-self:center;padding:clamp(28px,6vw,88px);max-width:760px}.entry-copy h1{color:#fff;font-size:clamp(2.4rem,5vw,4.5rem)}.entry-copy p{color:#e6edf5;font-size:1.15rem}.gov-label{font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#ffb46b;font-size:.84rem}.entry-copy .btn{background:#FF9933;color:#172a40}.entry-language{position:absolute;right:24px;top:18px}.emergency-ticker{background:#0F294A;color:#fff;padding:8px 16px;text-align:center;font-weight:700;font-size:.92rem}.hero{background:linear-gradient(115deg,#0F294A,#174C78);color:white}.hero h1{color:white}.hero p{color:#e6edf5}.hero .btn{background:#FF9933;color:#182B43}.hero .btn.alt{border-color:#d9e5f2;color:white}.btn{background:#0F294A;color:#fff}.btn.alt{color:#0F294A}.note{border-left:4px solid #174C78;background:#EAF1F7;color:#18364F}.inspire-card{border-top:4px solid #FF9933}.table-wrap{overflow-x:auto}.portal-table{border-collapse:collapse;width:100%;min-width:620px}.portal-table th,.portal-table td{padding:11px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}.portal-table th{background:#0F294A;color:#fff;border-color:#355575}.gate-open{overflow:hidden}
+.copyNum{color:#fff!important;background:#174C78!important}.track-illustration{display:block;width:min(100%,900px);height:auto;margin:16px auto 22px;border:1px solid var(--line);border-radius:14px}.track-chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.track-chip{border:1px solid var(--line);background:var(--lav);color:var(--ink);border-radius:999px;padding:8px 12px;cursor:pointer}.timeline-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:16px 0}.timeline-step{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--surface)}.timeline-step.done{border-color:#16865B}.timeline-step .stat{display:inline-block;margin-top:8px}.evidence-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.evidence-form label{margin:0}.evidence-form .wide{grid-column:1/-1}.evidence-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.evidence-thumb{width:58px;height:58px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}.preview-dialog{width:min(92vw,760px);max-height:90vh;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--ink);padding:20px}.preview-dialog::backdrop{background:#071426bb}.preview-content{max-height:65vh;overflow:auto}.preview-content img,.preview-content video{max-width:100%;height:auto}.checklist-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}.checklist-item{display:flex;gap:9px;align-items:flex-start;padding:8px 0}.checklist-item input{width:22px;min-height:22px;flex:none}.readiness-card{border-top:3px solid #16865B}@media print{body.print-track #entryGate,body.print-track>.emergency-ticker,body.print-track>header,body.print-track>#sosFab,body.print-track>#sosDrawer{display:none!important}body.print-track main>section>*:not(#tout){display:none!important}body.print-track main{max-width:none;padding:0}body.print-evidence #entryGate,body.print-evidence>.emergency-ticker,body.print-evidence>header,body.print-evidence>#sosFab,body.print-evidence>#sosDrawer{display:none!important}body.print-evidence main>section>*:not(#evidencePrintArea){display:none!important}body.print-evidence #evidenceIndexCard>.evidence-actions{display:none!important}}
+@media(max-width:760px){.entry-gate{grid-template-columns:1fr;grid-template-rows:34vh auto}.entry-photo{min-height:34vh;background:linear-gradient(0deg,#0F294A 0%,#0f294a00 70%),url('women-Safety.webp') center 35%/cover no-repeat}.entry-copy{padding:26px}}
+.mic-button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:48px}.mic-button svg{width:18px;height:18px;flex:none}.mic-button[aria-pressed=true]{background:#8c4e9f!important;color:#fff!important}
+.speech-controls{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-top:8px}.speech-controls .textbtn{font-size:.82rem;padding:3px 5px}.speech-status{flex-basis:100%;font-size:.76rem;color:#e3d7e8}
+.draft-editor{min-height:420px;white-space:pre-wrap;font:15px/1.6 Georgia,serif;background:var(--surface)}.draft-print{display:none}
+:root{color-scheme:dark;--bg:#1A0B1C;--surface:#2A1835;--ink:#F6EDF8;--mute:#C9B9D2;--plum:#D4B5E8;--plum2:#E6D8F0;--lav:#3B2944;--rose:#D4B5E8;--line:#4A3359;--warn:#33243A;--warnink:#F2E5FA}
+body{background:var(--bg);color:var(--ink)}header{background:var(--bg)}.entry-gate,.emergency-ticker{background:#1A0B1C!important}.entry-photo{background-color:#1A0B1C}.hero{background:linear-gradient(115deg,#1A0B1C,#3B2944)!important}.hero h1,.hero p{color:#fff}.hero .btn,.entry-copy .btn{background:#D4B5E8!important;color:#1A0B1C!important}.btn{background:#3B2944;color:#fff}.btn.alt{background:#D4B5E8!important;color:#1A0B1C!important;border-color:#D4B5E8!important}.note{border-left-color:#D4B5E8;background:#33243A;color:#F2E5FA}.portal-table th,.profile-dock a{background:#1A0B1C}.quick-circle{background:#D4B5E8;color:#1A0B1C;border-color:#D4B5E8}.sos-fab{bottom:34px;box-shadow:0 0 18px #ef535088}.inspire-card{border-top-color:#D4B5E8}
+@media(max-width:620px){.sos-fab{bottom:22px}}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.btn,.choice,.card{transition:transform .18s ease,box-shadow .18s ease}.btn:hover{filter:brightness(1.08);transform:translateY(-1px)}.card:hover{box-shadow:0 8px 24px #0004}.choice:hover{border-color:#D4B5E8}}
+@media print{body.print-ai-draft #entryGate,body.print-ai-draft>header,body.print-ai-draft>.emergency-ticker,body.print-ai-draft>#sosFab,body.print-ai-draft>#sosDrawer,body.print-ai-draft #profileDock{display:none!important}body.print-ai-draft main>section>*:not(#dout){display:none!important}body.print-ai-draft #dout>*:not(#draftPrintCard){display:none!important}body.print-ai-draft #draftPrintCard>*:not(#draftPrint){display:none!important}body.print-ai-draft #draftPrint{display:block!important;white-space:pre-wrap;color:#111;background:#fff;font:12pt/1.5 Georgia,serif;padding:20mm}}
+:root{color-scheme:light;--bg:#F4F6F9;--surface:#fff;--ink:#182B43;--mute:#526579;--plum:#0F294A;--plum2:#174C78;--lav:#E6EEF6;--rose:#E65100;--line:#D4DEE8;--warn:#FFF2E2;--warnink:#713B05}
+.login-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}.login-fields label{margin-top:8px}.profile-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(240px,1fr);gap:16px}.profile-photo{width:120px;height:120px;object-fit:cover;border:2px solid var(--line);border-radius:50%;background:var(--lav)}.profile-side{position:sticky;top:130px;height:max-content}.benefit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}.benefit-card{border-top:3px solid #FF9933}.@media(max-width:680px){.login-fields,.profile-layout{grid-template-columns:1fr}.profile-side{position:static}}
+.chat h2,.chat h3,.actionlinks a,.actionlinks button{color:#F8FAFC!important}.hero p{color:#F8FAFC}.hero .btn{color:#0F294A}.entry-copy h2{color:#fff!important}
+.profile-photo[src=""]{display:none}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1B0F22;--surface:#24152D;--ink:#F8FAFC;--mute:#CBD5E1;--plum:#F8FAFC;--plum2:#FDE68A;--lav:#302033;--rose:#FDBA74;--line:#60496B;--warn:#3A2A12;--warnink:#FFD9A8}}
+.btn.alt{background:#E6EEF6!important;color:#0F294A!important;border:1px solid #D4DEE8!important}.chat{color:#F8FAFC!important}.chat .chip{color:#F8FAFC!important}
+.quick-circle{width:66px;height:66px;min-height:66px;flex:0 0 66px;padding:4px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:#E6EEF6;color:#0F294A;border:2px solid #D4DEE8;text-decoration:none;font-size:.7rem;line-height:1.05;font-weight:700}.quick-circle svg{width:21px;height:21px;display:block}.quick-circle:hover{background:#fff;color:#0F294A}
+@media(max-width:620px){.bar{gap:7px;flex-wrap:wrap}.bar .sp{flex:1 1 12px}#lang{margin-left:auto}.quick-circle{width:56px;height:56px;min-height:56px;flex-basis:56px}}
+.profile-dock{position:fixed;right:12px;top:42%;z-index:25}.profile-dock a{display:flex;align-items:center;gap:8px;padding:12px 16px;border-radius:999px;background:#0F294A;color:#fff;border:2px solid #fff;text-decoration:none;font-weight:700;box-shadow:0 5px 18px #0005}.profile-dock svg{width:22px;height:22px;flex:none}.gate-open #profileDock{display:none}@media(max-width:620px){.profile-dock{top:auto;bottom:84px;right:10px}.profile-dock a{padding:10px 13px}}
+.entry-photo{background-image:linear-gradient(90deg,#0f294a00 55%,#0F294A 100%),url('women_images/gettyimages-2187460986-612x612.jpg')}
+@media(max-width:760px){.entry-photo{background-image:linear-gradient(0deg,#0F294A 0%,#0f294a00 70%),url('women_images/gettyimages-2187460986-612x612.jpg')}}
+</style>
+</head>
+<body>
+<section class="entry-gate" id="entryGate" aria-labelledby="entryTitle">
+<div class="entry-photo" role="img" aria-label="Women and girls sitting together outdoors in a rural setting"></div>
+<label class="entry-language"><span class="sr">Language / भाषा</span><select id="entryLang" aria-label="Language / भाषा"><option value="en">English</option><option value="hi">हिन्दी</option></select></label><div class="entry-copy"><p class="gov-label">Women’s safety · rights · empowerment</p><h1 id="entryTitle">National Women Safety, Legal Aid &amp; Empowerment Portal</h1><h2 id="loginTitle" style="color:#fff">Login / लॉगिन</h2><p id="loginHint">Sign in with your account email and password, or create an account to continue.</p><div class="login-fields"><label for="loginName" id="loginNameLabel">Name<input id="loginName" autocomplete="name"></label><label for="loginEmail" id="loginEmailLabel">Email<input id="loginEmail" type="email" autocomplete="email"></label><label for="loginPass" id="loginPassLabel">Passcode<input id="loginPass" type="password" autocomplete="off"></label></div><button class="btn" id="enterPortal" type="button">Enter portal →</button></div>
+</section>
+<div class="prototype-notice" role="note"><b>Privacy:</b> Complaints are stored in your private Nyaya Sakhi account for tracking. They are not automatically sent to police or government authorities.</div>
+<div class="emergency-ticker" role="note">112 National Emergency &nbsp; | &nbsp; 181 Women Helpline &nbsp; | &nbsp; 1091 Police &nbsp; | &nbsp; 1930 Cyber Crime</div>
+<header>
+<div class="bar">
+<a class="logo" href="#home" aria-label="Nyaya Sakhi home"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#4B1D5C"/><path d="M20 8v22M11 14h18M11 14l-4 9a4 4 0 0 0 8 0zM29 14l-4 9a4 4 0 0 0 8 0zM14 31h12" stroke="#E6DDF3" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="8" r="2" fill="#B8657A"/></svg>Nyaya Sakhi</a>
+<span class="sp"></span>
+<label class="sr" for="lang">Language / भाषा</label>
+<select id="lang" aria-label="Language / भाषा" style="width:auto;min-height:44px"><option value="en">English</option><option value="hi">हिन्दी</option></select>
+<button class="btn alt" id="relogin" type="button">Login</button>
+<button class="exit" id="exit" type="button">Quick exit</button>
+</div>
+<nav id="nav" aria-label="Main"></nav>
+</header>
+<main id="app" tabindex="-1"></main>
+<aside class="profile-dock" id="profileDock"><a id="profileSideLink" href="#profile"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Profile</span></a></aside>
+<script>
+const NAV=[['home','Home'],['generator','Complaint generator'],['report','Report'],['support','Support directory'],['rights','Legal rights'],['safety','Safety toolkit'],['evidence','Evidence'],['track','Track complaint'],['assistant','Assistant']];
+const $=s=>document.querySelector(s),app=$('#app');
+const upcomingLanguages=[['as','অসমীয়া'],['bn','বাংলা'],['brx','बड़ो'],['doi','डोगरी'],['gu','ગુજરાતી'],['kn','ಕನ್ನಡ'],['ks','कश्मीरी'],['kok','कोंकणी'],['mai','मैथिली'],['ml','മലയാളം'],['mni','মেইতেই / मणिपुरी'],['mr','मराठी'],['ne','नेपाली'],['or','ଓଡ଼ିଆ'],['pa','ਪੰਜਾਬੀ'],['sa','संस्कृतम्'],['sat','ᱥᱟᱱᱛᱟᱲᱤ'],['sd','سنڌي'],['ta','தமிழ்'],['te','తెలుగు'],['ur','اردو']];
+for(const [code,label] of upcomingLanguages)for(const id of ['lang','entryLang']){const option=document.createElement('option');option.value=`soon-${code}`;option.disabled=true;option.textContent=`${label} (Soon)`;$('#'+id).append(option)}
+const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function copyText(value){const active=document.activeElement;try{if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(value);return true}}catch(e){}const t=document.createElement('textarea');t.value=value;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.append(t);t.select();const ok=document.execCommand('copy');t.remove();if(!ok){const f=document.createElement('textarea');f.className='copy-fallback';f.value=value;f.setAttribute('aria-label','Clipboard unavailable. Select and copy this text.');if(active?.isConnected)active.insertAdjacentElement('afterend',f);else document.body.append(f);f.focus();f.select();throw new Error('Select the highlighted text and copy it')}return true}
+const PROTO='';
+const CATS=['Domestic violence','Physical assault','Sexual harassment','Workplace harassment','Cyberbullying','Online harassment','Stalking','Threats','Blackmail','Dowry-related harassment','Emotional abuse','Sexual offences','Child marriage','Human trafficking','Other'];
+const opts=a=>a.map(x=>`<option>${x}</option>`).join('');
+const P={};
+let carouselTimer=null,timer=null;
+const scholarships=[
+{en:['AICTE Pragati Scholarship','For eligible girl students in AICTE-approved technical degree or diploma programmes. The scheme provides assistance of up to ₹50,000 per year under applicable rules; verify current eligibility and application dates on the National Scholarship Portal.','https://scholarships.gov.in/'],hi:['AICTE प्रगति छात्रवृत्ति','AICTE से मान्यता प्राप्त तकनीकी डिग्री या डिप्लोमा कार्यक्रमों की पात्र छात्राओं के लिए। लागू नियमों के अनुसार योजना में ₹50,000 प्रति वर्ष तक सहायता है; वर्तमान पात्रता और आवेदन तिथियाँ राष्ट्रीय छात्रवृत्ति पोर्टल पर जांचें।','https://scholarships.gov.in/']},
+{en:['CBSE & UGC single girl child scholarships','CBSE offers a scheme for eligible single girl children in Class XI–XII. UGC’s postgraduate Indira Gandhi scholarship provides ₹36,200 per year for selected eligible single girl children. Check official portals for current rules and dates.','https://www.ugc.gov.in/Scholarships/stu_Scholarship4'] ,hi:['CBSE एवं UGC एकल बालिका छात्रवृत्तियाँ','CBSE की योजना कक्षा 11–12 की पात्र एकल बालिकाओं के लिए है। UGC की स्नातकोत्तर इंदिरा गांधी छात्रवृत्ति चयनित पात्र एकल बालिकाओं को ₹36,200 प्रति वर्ष देती है। वर्तमान नियम और तिथियाँ आधिकारिक पोर्टलों पर जांचें।','https://www.ugc.gov.in/Scholarships/stu_Scholarship4']},
+{en:['WISE-KIRAN fellowships · DST','Research fellowships and support programmes for women in science and engineering. Eligibility and open calls vary by programme.','https://dst.gov.in/offerings/schemes-and-services/details/wise-kiran-UDO4YTMtQWa'],hi:['WISE-KIRAN फ़ेलोशिप · DST','विज्ञान और अभियांत्रिकी में महिलाओं के लिए शोध फ़ेलोशिप और सहायता कार्यक्रम। पात्रता और आवेदन अलग-अलग कार्यक्रमों में भिन्न होते हैं।','https://dst.gov.in/offerings/schemes-and-services/details/wise-kiran-UDO4YTMtQWa']},
+{en:['State & merit scholarships','Examples include Pudhumai Penn, Pratibha Kiran, Kalpana Chawla Chatravriti Yojana and Azim Premji Scholarship. Eligibility, locations and application windows differ.','https://scholarships.gov.in/'] ,hi:['राज्य एवं मेधा छात्रवृत्तियाँ','उदाहरण: Pudhumai Penn, प्रतिभा किरण, कल्पना चावला छात्रवृत्ति योजना और अज़ीम प्रेमजी छात्रवृत्ति। पात्रता, क्षेत्र और आवेदन अवधि अलग-अलग हैं।','https://scholarships.gov.in/']},
+{en:['Mission Shakti · Sambal & Samarthya','Government support spans women’s safety and empowerment, including One Stop Centres, Women Helpline 181 and other services.','https://missionshakti.wcd.gov.in/'],hi:['मिशन शक्ति · संबल एवं सामर्थ्य','सरकारी सहायता में महिला सुरक्षा और सशक्तिकरण की सेवाएँ शामिल हैं, जैसे वन स्टॉप सेंटर, महिला हेल्पलाइन 181 और अन्य सेवाएँ।','https://missionshakti.wcd.gov.in/']},
+{en:['Maternity, livelihoods & enterprise','PMMVY offers benefits to eligible beneficiaries under current scheme rules. Lakhpati Didi / SHGs, MUDRA and Stand-Up India support livelihood or enterprise pathways; check the official portals for eligibility and application details.','https://www.myscheme.gov.in/'],hi:['मातृत्व, आजीविका एवं उद्यम','वर्तमान नियमों के तहत PMMVY पात्र लाभार्थियों को सहायता देता है। लखपति दीदी / स्वयं सहायता समूह, MUDRA और Stand-Up India आजीविका या उद्यम के अवसरों में सहायता करते हैं। पात्रता और आवेदन आधिकारिक पोर्टलों पर जांचें।','https://www.myscheme.gov.in/']}
+];
+function scholarshipsSection(){const hi=activeLanguage==='hi';return `<section><h2>${hi?'महिलाओं के लिए छात्रवृत्तियाँ एवं लाभ':'Scholarships & Benefits for Women'}</h2><p>${hi?'शिक्षा, सुरक्षा, मातृत्व और आजीविका के लिए योजनाएँ। पात्रता, राशि और आवेदन की तारीखें बदल सकती हैं; आवेदन से पहले आधिकारिक पोर्टल पर पुष्टि करें।':'Education, safety, maternity and livelihood schemes. Eligibility, amounts and dates can change; confirm details on the official portal before applying.'}</p><div class="benefit-grid">${scholarships.map(s=>`<article class="card benefit-card"><h3>${s[hi?'hi':'en'][0]}</h3><p>${s[hi?'hi':'en'][1]}</p><a href="${s[hi?'hi':'en'][2]}" target="_blank" rel="noopener">${hi?'आधिकारिक जानकारी ↗':'Official information ↗'}</a></article>`).join('')}</div></section>`}
+P.home=()=>`<section><div class="hero"><h1>Your voice matters. Your safety comes first.</h1><p>A safe digital space to report violence, understand your legal rights, prepare complaints and access the support you deserve.</p><div class="row"><a class="btn" href="#report">Report an incident</a><a class="btn alt" href="#generator">Prepare a complaint</a><a class="btn alt" href="#profile">Create your profile</a></div></div>
+${scholarshipsSection()}
+<div class="grid"><div class="card"><h3>Report safely</h3><p>Report anonymously or with contact details. You choose each consent separately.</p></div><div class="card"><h3>Prepare your complaint</h3><p>Build a structured complaint draft. Missing details and unverified legal points are flagged.</p></div><div class="card"><h3>Keep your evidence</h3><p>Organise screenshots, audio and documents for your complaint.</p></div><div class="card"><h3>Track what happens</h3><p>See what Nyaya Sakhi has done, kept separate from police or court action.</p></div></div>
+<p style="color:var(--mute)">Reporting to Nyaya Sakhi does not register an FIR or an official police complaint.</p></section>`;
+const DOCS={
+police:['Police complaint','The Station House Officer, [police station – MISSING]'],
+fir:['Information about a cognizable offence (for FIR)','The Officer In Charge, [police station – MISSING]'],
+cyber:['Cybercrime complaint (National Cyber Crime Reporting Portal)','National Cyber Crime Reporting Portal (cybercrime.gov.in) – category to select: [MISSING]'],
+dv:['Domestic violence application / complaint','The Protection Officer or Magistrate, [district – MISSING]'],
+posh:['Workplace sexual harassment complaint','Internal Committee of [employer – MISSING] (or Local Committee if the employer has no Internal Committee)'],
+ncw:['Complaint to National Commission for Women','The National Commission for Women, New Delhi'],
+scw:['Complaint to State Commission for Women','The State Commission for Women, [state – MISSING]'],
+aid:['Application for legal aid','The Secretary, District Legal Services Authority, [district – MISSING]']};
+P.generator=()=>`<section><h2>Legal complaint generator</h2>${PROTO}<div class="card"><label for="dt">Which document do you want to prepare?</label><select id="dt">${Object.entries(DOCS).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('')}</select>
+<label for="gn">Your name (optional)</label><input id="gn"><label for="ga">Your address (optional)</label><input id="ga">
+<label for="gd">Date of incident</label><input id="gd" type="date"><label for="gp">Place of incident</label><input id="gp">
+<label for="gr">Person(s) complained against (if known)</label><input id="gr">
+<label for="gf">What happened, in order (earliest first)</label><textarea id="gf"></textarea>
+<label for="ge">Evidence you have (one item per line)</label><textarea id="ge"></textarea>
+<label for="gx">What action do you want?</label><input id="gx">
+<button type="button" class="btn" id="gen" style="margin-top:16px">Create draft</button></div><div id="dout"></div></section>`;
+P.generator.init=()=>{$('#gen').onclick=()=>{const k=$('#dt').value,[title,to]=DOCS[k],v=id=>$(id).value.trim(),M=(x,l)=>x?esc(x):`<mark>[MISSING: ${l}]</mark>`;
+const ev=v('#ge')?v('#ge').split('\n').map((x,i)=>`  ${i+1}. ${esc(x)}`).join('\n'):`  <mark>[MISSING: evidence list]</mark>`;
+const doc=`<b>To,</b>\n${to.replace(/\[([^\]]*MISSING[^\]]*)\]/g,'<mark>[$1]</mark>')}\n\n<b>Subject:</b> ${title}${v('#gd')?' – incident of '+v('#gd'):''}\n\n<b>Complainant:</b> ${M(v('#gn'),'name (optional)')}\n<b>Address:</b> ${M(v('#ga'),'address (optional)')}\n\n<b>1. Facts (as reported by the complainant)</b>\nPlace: ${M(v('#gp'),'place')}\nAgainst: ${M(v('#gr'),'details of the person(s), if known')}\n${M(v('#gf'),'chronological statement of facts')}\n\n<b>2. Possible legal provisions (AI suggestion – NOT verified)</b>\n<mark>[To be added only after checking India Code and the official source. None are asserted here.]</mark>\n\n<b>3. Action requested</b>\n${M(v('#gx'),'requested action or relief')}\n\n<b>4. Evidence and annexures</b>\n${ev}\n\n<b>5. Declaration</b>\nI state that the facts above are true to the best of my knowledge.\n\nDate: __________   Place: __________\nSignature: __________________`;
+$('#dout').innerHTML=`<div class="card"><h3>Review your draft</h3><div class="note">Highlighted text is missing or unverified. Review with a lawyer or legal aid before you submit. Nyaya Sakhi cannot file this for you.</div><div class="doc" id="dtxt">${doc}</div><div class="row" style="margin-top:12px"><button class="btn" id="cp" type="button">Copy text</button></div><p style="color:var(--mute)">PDF and DOCX download: awaiting integration.</p></div>`;
+$('#cp').onclick=async()=>{try{await navigator.clipboard.writeText($('#dtxt').innerText);$('#cp').textContent='Copied'}catch(e){$('#cp').textContent='Copy failed – select the text manually'}}}};
+const LAWS=[['Bharatiya Nyaya Sanhita, 2023','Defines criminal offences, including violence, harassment and threats.'],['Bharatiya Nagarik Suraksha Sanhita, 2023','Sets out criminal procedure, including how information about an offence is recorded.'],['Bharatiya Sakshya Adhiniyam, 2023','Covers what counts as evidence in court.'],['Protection of Women from Domestic Violence Act, 2005','Civil remedies such as protection orders and residence rights for women facing domestic violence.'],['Sexual Harassment of Women at Workplace Act, 2013 (POSH)','Requires workplaces to handle harassment complaints through a committee.'],['Dowry Prohibition Act, 1961','Prohibits giving or taking dowry.'],['Information Technology Act, 2000','Addresses certain online and cyber offences.'],['Protection of Children from Sexual Offences Act, 2012','Protects children under 18 from sexual offences.']];
+P.rights=()=>`<section><h2>Know your rights</h2><div class="note">Each law summary links to the official legislation on <a href="https://www.indiacode.nic.in" target="_blank" rel="noopener">India Code</a> by a legal reviewer before launch.</div><div class="card">${LAWS.map(l=>`<details><summary>${l[0]}</summary><p>${l[1]}</p><p><span class="stat">Provisions: awaiting verified entry</span></p></details>`).join('')}</div></section>`;
+const TAB_TEXT={
+en:{evidence:'Evidence management',evidenceDescription:'Attach PDF, JPG or PNG files to the private complaint record. Audio and video files are not currently accepted; use the category and notes to describe them. This is not an official police submission.',track:'Track complaint',trackDescription:'Enter your unique Reference Number (e.g. NS-2026-XXXXXX) generated at the time of submission to review your saved incident details, status updates, and recorded summary.',reference:'Reference number',find:'Find report',quickRefs:'Quick-select reference numbers',date:'Date created',category:'Incident category',location:'Location',consent:'Consent choices',summary:'Recorded summary',copySummary:'Copy summary',printRecord:'Print record',timeline:'Stage progress timeline',saved:'Record saved',verified:'Details verified',prepared:'Draft / Evidence prepared',submitted:'Official submission & follow-up',complete:'Complete',pending:'Not marked',statusInfo:'This timeline records local preparation steps. It does not show updates from police, courts, or other agencies.',noMatch:'No matching record found',noMatchInfo:'Check the reference format (NS-2026-XXXXXX), or start a local report or complaint draft.',report:'Report',generator:'Complaint generator',followup:'Official follow-up channels',emergency:'Emergency assistance · ERSS',womenHelpline:'Women Helpline · 24×7',cyber:'Cybercrime helpline and portal',ncw:'National Commission for Women',shebox:'Workplace sexual harassment portal',legalAid:'Free legal aid services',view:'View record',evidenceDescShort:'Evidence and supporting records',file:'Choose a file',addEvidence:'Add to evidence locker',evidenceCategory:'Evidence category',captureDate:'Incident / capture date',brief:'Brief description',evidenceIndex:'Evidence index',filename:'File',actions:'Actions',preview:'Preview',remove:'Remove',copyPrintIndex:'Copy evidence index',printIndex:'Print evidence index',checklist:'Evidence readiness checklist',cyberCase:'Cyber harassment',domesticCase:'Domestic violence / assault',workCase:'Workplace harassment (POSH)',preserve:'Digital evidence preservation guide · BSA, 2023',noFiles:'No evidence has been added yet.',savedEvidence:'Evidence item saved on this device.',largeFile:'File details are saved. Large file previews are available only until this page is closed; add a smaller copy to preserve an in-page preview.',storageError:'Browser storage is full. Remove older evidence or choose a smaller file.',previewUnavailable:'This file has no saved preview. Select it again to preview.',close:'Close',digital:'Digital / screenshots',medical:'Medical / MLC',audio:'Audio / video',official:'Official documents',witness:'Witness note',doNotEdit:'Do not crop or edit originals',keepIdentifiers:'Keep identifiers, URLs & timestamps visible',backup:'Back up original media safely',section63:'Section 63 · Bharatiya Sakshya Adhiniyam, 2023',annexure:'Evidence Annexure Index',search:'Search saved reference numbers…',annexureSaved:'Evidence index copied.',local:'Local record',sample:'Sample record'},
+hi:{evidence:'साक्ष्य प्रबंधन',evidenceDescription:'आधिकारिक कानूनी या पुलिस प्रस्तुति के लिए अपने रिकॉर्ड को व्यवस्थित और तैयार रखने हेतु सहायक दस्तावेज़—जैसे फ़ोटो, स्क्रीनशॉट, मेडिकल रिपोर्ट, ऑडियो/वीडियो रिकॉर्डिंग और डिजिटल संवाद—यहाँ संलग्न करें और जांचें।',track:'स्थानीय रिपोर्ट ट्रैक करें',trackDescription:'अपने सहेजे गए विवरण, स्थिति अपडेट और दर्ज किए गए सारांश की समीक्षा करने के लिए शिकायत दर्ज करते समय प्राप्त अपना विशिष्ट संदर्भ नंबर (जैसे NS-2026-XXXXXX) दर्ज करें।',reference:'संदर्भ संख्या',find:'रिपोर्ट खोजें',quickRefs:'त्वरित संदर्भ नंबर चुनें',date:'दर्ज करने की तिथि',category:'घटना की श्रेणी',location:'स्थान',consent:'सहमति विकल्प',summary:'दर्ज सारांश',copySummary:'सारांश कॉपी करें',printRecord:'रिकॉर्ड प्रिंट करें',timeline:'चरणों की प्रगति',saved:'रिकॉर्ड सहेजा गया',verified:'विवरण सत्यापित',prepared:'प्रारूप / साक्ष्य तैयार',submitted:'आधिकारिक प्रस्तुति एवं अनुवर्ती कार्रवाई',complete:'पूरा',pending:'अभी दर्ज नहीं',statusInfo:'यह समयरेखा केवल स्थानीय तैयारी के चरण दिखाती है। इसमें पुलिस, न्यायालय या अन्य एजेंसियों के अपडेट शामिल नहीं हैं।',noMatch:'कोई मेल खाता रिकॉर्ड नहीं मिला',noMatchInfo:'संदर्भ संख्या का प्रारूप जांचें (NS-2026-XXXXXX), या स्थानीय रिपोर्ट अथवा शिकायत प्रारूप शुरू करें।',report:'रिपोर्ट',generator:'शिकायत जनरेटर',followup:'आधिकारिक अनुवर्ती संपर्क',emergency:'आपातकालीन सहायता · ERSS',womenHelpline:'महिला हेल्पलाइन · 24×7',cyber:'साइबर अपराध हेल्पलाइन एवं पोर्टल',ncw:'राष्ट्रीय महिला आयोग',shebox:'कार्यस्थल यौन उत्पीड़न शिकायत पोर्टल',legalAid:'निःशुल्क विधिक सहायता सेवाएं',view:'रिकॉर्ड देखें',evidenceDescShort:'साक्ष्य और सहायक रिकॉर्ड',file:'फ़ाइल चुनें',addEvidence:'साक्ष्य लॉकर में जोड़ें',evidenceCategory:'साक्ष्य श्रेणी',captureDate:'घटना / संग्रहण तिथि',brief:'संक्षिप्त विवरण',evidenceIndex:'साक्ष्य सूची',filename:'फ़ाइल',actions:'कार्रवाई',preview:'पूर्वावलोकन',remove:'हटाएं',copyPrintIndex:'साक्ष्य सूची कॉपी / प्रिंट करें',printIndex:'साक्ष्य सूची प्रिंट करें',checklist:'साक्ष्य तैयारी जांच सूची',cyberCase:'साइबर उत्पीड़न',domesticCase:'घरेलू हिंसा / हमला',workCase:'कार्यस्थल उत्पीड़न (POSH)',preserve:'डिजिटल साक्ष्य संरक्षण मार्गदर्शिका · BSA, 2023',noFiles:'अभी कोई साक्ष्य नहीं जोड़ा गया है।',savedEvidence:'साक्ष्य इस डिवाइस पर सहेजा गया।',largeFile:'फ़ाइल का विवरण सहेजा गया है। बड़ी फ़ाइलों का पूर्वावलोकन केवल यह पृष्ठ खुला रहने तक उपलब्ध है; पूर्वावलोकन सुरक्षित रखने के लिए छोटी प्रति जोड़ें।',storageError:'ब्राउज़र संग्रहण भर गया है। पुराना साक्ष्य हटाएं या छोटी फ़ाइल चुनें।',previewUnavailable:'इस फ़ाइल का पूर्वावलोकन सहेजा नहीं गया है। पूर्वावलोकन के लिए इसे फिर से चुनें।',close:'बंद करें',digital:'डिजिटल / स्क्रीनशॉट',medical:'मेडिकल / MLC',audio:'ऑडियो / वीडियो',official:'आधिकारिक दस्तावेज़',witness:'गवाह विवरण',doNotEdit:'मूल फ़ाइलों को काटें या संपादित न करें',keepIdentifiers:'पहचान विवरण, URL और समय स्पष्ट रखें',backup:'मूल मीडिया का सुरक्षित बैकअप रखें',section63:'धारा 63 · भारतीय साक्ष्य अधिनियम, 2023',annexure:'साक्ष्य परिशिष्ट सूची',search:'सहेजी गई संदर्भ संख्या खोजें…',annexureSaved:'साक्ष्य सूची कॉपी की गई।',local:'स्थानीय रिकॉर्ड',sample:'नमूना रिकॉर्ड'}
+};
+TAB_TEXT.hi.copyPrintIndex='साक्ष्य सूची कॉपी करें';
+const tt=k=>TAB_TEXT[activeLanguage]?.[k]||TAB_TEXT.en[k]||k;
+const langValue=s=>activeLanguage==='hi'?(HI[s]||s):s;
+const checklistData={
+cyberCase:[['Save complete chat or email threads','Include account names, dates, times and full URLs.'],['Preserve account and platform details','Keep profile links, report acknowledgements and relevant notification emails.'],['Keep payment or threat records','Save transaction references or demand messages if relevant and safe.']],
+domesticCase:[['Keep dated incident notes','Record dates, injuries, threats and people who may have witnessed events.'],['Preserve medical records','Keep prescriptions, discharge papers or examination records if available.'],['Collect relevant messages and documents','Save messages, photographs and financial records when safe.']],
+workCase:[['Keep a dated incident chronology','Record each incident, location, people present and any witnesses.'],['Preserve workplace communications','Save emails, chats, meeting invitations and relevant policy documents.'],['Keep complaint and acknowledgement copies','Retain the written complaint and communications with the IC or LC.']]
+};
+const checklistHi={
+cyberCase:[['पूरी चैट या ईमेल श्रृंखला सहेजें','खाते के नाम, तारीख, समय और पूरा URL शामिल करें।'],['खाते और मंच का विवरण सुरक्षित रखें','प्रोफ़ाइल लिंक, रिपोर्ट पावती और संबंधित सूचना ईमेल रखें।'],['भुगतान या धमकी का रिकॉर्ड रखें','यदि प्रासंगिक और सुरक्षित हो तो लेन-देन संदर्भ या मांग संदेश सहेजें।']],
+domesticCase:[['तारीख सहित घटना का विवरण रखें','घटना की तारीख, चोट, धमकी और संभावित गवाह लिखें।'],['चिकित्सा रिकॉर्ड सुरक्षित रखें','उपलब्ध होने पर पर्चे, छुट्टी के कागज़ या जांच रिपोर्ट रखें।'],['संबंधित संदेश और दस्तावेज़ जुटाएं','सुरक्षित हो तो संदेश, फ़ोटो और वित्तीय रिकॉर्ड सहेजें।']],
+workCase:[['तारीख सहित घटनाक्रम लिखें','हर घटना, स्थान, उपस्थित लोगों और गवाहों का विवरण रखें।'],['कार्यस्थल संचार सुरक्षित रखें','ईमेल, चैट, बैठक निमंत्रण और संबंधित नीतियां सहेजें।'],['शिकायत और पावती की प्रतियां रखें','लिखित शिकायत और IC या LC के साथ हुए संचार सुरक्षित रखें।']]
+};
+P.evidence=()=>`<section><h2>${tt('evidence')}</h2><p>${tt('evidenceDescription')}</p><div class="card"><div class="evidence-form"><label>${tt('evidenceCategory')}<select id="evCategory"><option value="digital">${tt('digital')}</option><option value="medical">${tt('medical')}</option><option value="audio">${tt('audio')}</option><option value="official">${tt('official')}</option><option value="witness">${tt('witness')}</option></select></label><label>${tt('captureDate')}<input id="evDate" type="date"></label><label class="wide">${tt('brief')}<textarea id="evDescription" maxlength="1000" placeholder="${activeLanguage==='hi'?'वैकल्पिक विवरण लिखें':'Add a short note, if useful'}"></textarea></label><div class="wide"><b>${tt('file')}</b><div class="row"><label class="btn alt" for="fi">${tt('file')}</label><input id="fi" class="sr" type="file" accept="image/*,audio/*,video/*,.pdf,.doc,.docx,.txt" aria-label="${tt('file')}"><span id="selectedEvidenceName" class="small">${activeLanguage==='hi'?'कोई फ़ाइल नहीं चुनी':'No file selected'}</span></div></div></div><div class="evidence-actions"><button class="btn" id="addEvidence" type="button">${tt('addEvidence')}</button><button class="btn alt" id="copyEvidenceIndex" type="button">${tt('copyPrintIndex')}</button><button class="btn alt" id="printEvidenceIndex" type="button" onclick="document.body.classList.add('print-evidence');window.addEventListener('afterprint',()=>document.body.classList.remove('print-evidence'),{once:true});window.print()">${tt('printIndex')}</button><span id="evidenceMsg" class="small" aria-live="polite"></span></div></div><section class="card" id="evidencePrintArea"><h3>${tt('evidenceIndex')}</h3><div class="table-wrap"><table class="portal-table"><thead><tr><th>${tt('filename')}</th><th>${tt('evidenceCategory')}</th><th>${tt('captureDate')}</th><th>${tt('brief')}</th><th>${tt('actions')}</th></tr></thead><tbody id="evidenceRows"></tbody></table></div><p id="evidenceEmpty" class="small"></p></section><section><h2>${tt('checklist')}</h2><div class="checklist-grid" id="readinessCards"></div></section><section class="card"><h2>${tt('preserve')}</h2><div class="grid"><article class="card"><h3>${tt('doNotEdit')}</h3><p>${activeLanguage==='hi'?'मूल फ़ाइल सुरक्षित रखें; संपादन या क्रॉप करने से संदर्भ और अखंडता प्रभावित हो सकती है।':'Keep an untouched original; editing or cropping can affect context and integrity.'}</p></article><article class="card"><h3>${tt('keepIdentifiers')}</h3><p>${activeLanguage==='hi'?'प्रेषक, खाता, तारीख, समय और पूरा वेब पता दिखाई देना चाहिए।':'Keep sender, account, date, time and complete web address visible.'}</p></article><article class="card"><h3>${tt('backup')}</h3><p>${activeLanguage==='hi'?'मूल मीडिया की अलग सुरक्षित प्रति रखें और उपकरण तथा फ़ाइल का संदर्भ सुरक्षित करें।':'Keep a separate safe copy of original media and preserve context about the device and file.'}</p></article><article class="card"><h3>${tt('section63')}</h3><p>${activeLanguage==='hi'?'BSA की धारा 63 इलेक्ट्रॉनिक रिकॉर्ड के साक्ष्य के रूप में प्रस्तुत होने की शर्तों और प्रमाणपत्र से संबंधित है। मूल उपकरण, फ़ाइल और संग्रहण माध्यम सुरक्षित रखें; स्वीकार्यता का निर्णय न्यायालय लागू कानून के अनुसार करता है।':'Section 63 addresses conditions and certification for specified electronic records produced as evidence. Preserve the original device, file and storage medium; admissibility is decided by the court under applicable law.'}</p></article></div></section><dialog class="preview-dialog" id="evidencePreview" aria-labelledby="previewTitle"><button class="btn alt" id="closePreview" type="button">${tt('close')}</button><h2 id="previewTitle"></h2><div id="previewContent" class="preview-content"></div></dialog></section>`;
+P.evidence.init=()=>{let checklist={};try{checklist=JSON.parse(localStorage.getItem('ns_evidence_checklist')||'{}')}catch(e){}const cats={digital:tt('digital'),medical:tt('medical'),audio:tt('audio'),official:tt('official'),witness:tt('witness')};const readiness=['cyberCase','domesticCase','workCase'];function renderChecklist(){$('#readinessCards').innerHTML=readiness.map(key=>`<article class="card readiness-card"><h3>${tt(key)}</h3>${(activeLanguage==='hi'?checklistHi[key]:checklistData[key]).map(([a,b],i)=>`<label class="checklist-item"><input type="checkbox" data-check="${key}-${i}" ${checklist[key+'-'+i]?'checked':''}><span><b>${a}</b><br><small>${b}</small></span></label>`).join('')}</article>`).join('')}renderChecklist();$('#fi').onchange=()=>$('#selectedEvidenceName').textContent=$('#fi').files[0]?.name||(activeLanguage==='hi'?'कोई फ़ाइल नहीं चुनी':'No file selected');$('#readinessCards').onchange=e=>{const key=e.target.dataset.check;if(!key)return;checklist[key]=e.target.checked;try{localStorage.setItem('ns_evidence_checklist',JSON.stringify(checklist))}catch(err){}};$('#addEvidence').onclick=async()=>{const f=$('#fi').files[0];const complaintId=sessionStorage.getItem('ns_complaint_id');if(!f){$('#evidenceMsg').textContent=activeLanguage==='hi'?'पहले एक फ़ाइल चुनें।':'Choose a file first.';return}if(!complaintId){$('#evidenceMsg').textContent=activeLanguage==='hi'?'सुरक्षित अपलोड के लिए पहले शिकायत सहेजें।':'Save a complaint before uploading evidence.';return}if(!['application/pdf','image/jpeg','image/png'].includes(f.type)){ $('#evidenceMsg').textContent='Only PDF, JPG, JPEG and PNG files are accepted.';return}if(f.size>10*1024*1024){$('#evidenceMsg').textContent='The maximum evidence size is 10 MB.';return}try{const prepared=await fetch('/api/evidence',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({complaintId,filename:f.name,mimeType:f.type,size:f.size,accessToken:sessionStorage.getItem('ns_complaint_access')||undefined})});const result=await prepared.json();if(!prepared.ok){$('#evidenceMsg').textContent=result.error||'Evidence upload could not be prepared.';return}const form=new FormData();form.append('file',f,f.name);const upload=await fetch(`/api/evidence-upload?evidenceId=${encodeURIComponent(result.evidenceId||'')}&filename=${encodeURIComponent(f.name)}`,{method:'POST',body:form,headers:{'x-ns-access-token':sessionStorage.getItem('ns_complaint_access')||''}});if(!upload.ok){$('#evidenceMsg').textContent='Evidence upload failed.';return}$('#evidenceMsg').textContent='Evidence uploaded securely.';$('#fi').value='';$('#selectedEvidenceName').textContent=activeLanguage==='hi'?'कोई फ़ाइल नहीं चुनी':'No file selected'}catch(error){$('#evidenceMsg').textContent='Evidence upload could not be completed.'}};$('#copyEvidenceIndex').onclick=async()=>{try{await copyText(tt('annexure')+'\n'+tt('evidenceIndex'));$('#evidenceMsg').textContent=tt('annexureSaved')}catch(e){$('#evidenceMsg').textContent='Select the evidence page text and copy it.'}};};
+const STEPS=['Saved securely in your account','Review your information','Prepare a complaint draft','Choose support or referral options','Submit independently if you choose','Follow up with the relevant service','Next step planned'];
+P.track=()=>`<section><h2>${tt('track')}</h2><figure><img class="track-illustration" src="track-report-illustration.png" alt="${activeLanguage==='hi'?'रिपोर्ट का सारांश, संदर्भ संख्या, स्थिति अपडेट और सहेजे गए घटना विवरण का चित्र':'Illustration of a recorded summary, reference number, status updates and saved incident details'}"></figure><p>${tt('trackDescription')}</p><div class="card"><label for="tr">${tt('reference')}</label><input id="tr" placeholder="NS-2026-XXXXXX" autocomplete="off" aria-describedby="trackHint"><p id="trackHint" class="small">${activeLanguage==='hi'?'नमूना रिकॉर्ड देखने के लिए नीचे दिए गए संदर्भ चुनें।':'Select a sample reference below to preview the record layout.'}</p><button class="btn" id="tb" type="button">${tt('find')}</button><h3 style="margin-top:18px">${tt('quickRefs')}</h3><div id="trackChips" class="track-chips"></div></div><div id="tout" aria-live="polite"></div><section class="card"><h3>${tt('followup')}</h3><div class="grid"><article><b>112</b><p>${tt('emergency')}</p><a href="tel:112">112</a></article><article><b>181</b><p>${tt('womenHelpline')}</p><a href="tel:181">181</a></article><article><b>1930</b><p>${tt('cyber')}</p><a href="https://cybercrime.gov.in/" target="_blank" rel="noopener">cybercrime.gov.in</a></article><article><b>NCW</b><p>${tt('ncw')}</p><a href="https://ncw.nic.in/" target="_blank" rel="noopener">ncw.nic.in</a></article><article><b>SHe-Box</b><p>${tt('shebox')}</p><a href="https://shebox.wcd.gov.in/" target="_blank" rel="noopener">SHe-Box</a></article><article><b>NALSA / DLSA</b><p>${tt('legalAid')}</p><a href="https://nalsa.gov.in/" target="_blank" rel="noopener">NALSA</a></article></div></section></section>`;
+const EM=[['112','Emergency response',''],['181','Women Helpline',''],['1930','Cybercrime helpline','']];
+P.emergency=()=>`<section><h2>Emergency assistance</h2><div class="grid">${EM.map(e=>`<div class="card"><a class="tel" href="tel:${e[0]}">${e[0]}</a><p>${e[1]}</p></div>`).join('')}</div>
+<div class="card"><h3>Official links</h3><p><a href="https://cybercrime.gov.in" target="_blank" rel="noopener">National Cyber Crime Reporting Portal</a></p><p><a href="https://ncw.gov.in" target="_blank" rel="noopener">National Commission for Women</a></p><p>One Stop Centres and legal aid: ask 181 or your District Legal Services Authority.</p><p style="color:var(--mute)"></p></div></section>`;
+
+const stories=[
+ {kind:'project',img:'women_images/women-Safety.webp',title:'Your safety and dignity matter',summary:'Every woman deserves to be heard, supported and safe.'},
+ {kind:'news',img:'women_images/463371975_1003154671835675_3872795995913610084_n_11zon.jpg',title:'Ghaziabad woman files complaint against husband, in-laws for harassment',summary:'The New Indian Express reported allegations of dowry harassment and abuse, confirmed FIR registration, and said an investigation was underway. The claims were allegations, not a court finding.',date:'21 Aug 2025',publisher:'The New Indian Express',url:'https://www.newindianexpress.com/india/2025/Aug/21/ghaziabad-woman-alleges-dowry-harassment-pressure-to-maintain-body-like-bollywood-actor-nora-fatehi'},
+ {kind:'project',img:'women_images/pexels-dharun-18696882.jpg',title:'A voice can be a first step',summary:'Seeking information, support or justice can begin with one safe step.'},
+ {kind:'news',img:'women_images/delhi-police-lady-police-women-police-mahila-police.avif',title:'Madhya Pradesh High Court orders compensation in delayed workplace harassment complaint',summary:'The Indian Express reported that the High Court directed compensation for a woman who complained of workplace sexual harassment and criticized police delay in registering her complaint. This is a reported court order; the story does not identify the complainant.',date:'17 Jul 2025',publisher:'The Indian Express',url:'https://indianexpress.com/article/india/rs-35-lakh-for-woman-who-accused-yoga-institute-vice-chancellor-of-sexual-harassment-mp-high-court-pulls-up-police-10131357/'},
+ {kind:'project',img:'women_images/stock-footage-shows-indian-college-female-friends-reading-a-book-while-sitting-on-the-university-campus-video.jpg',title:'Support makes change possible',summary:'Trusted friends, community support and accessible information can help women make informed choices.'},
+ {kind:'project',img:'women_images/WhatsApp-Image-2024-12-19-at-7.01.48-PM-7.jpeg',title:'You deserve to be heard',summary:'Speaking up looks different for everyone. Choose the steps and support that feel safe for you.'},
+ {kind:'project',img:'women_images/_117369996_gettyimages-1186235900-594x594.jpg',title:'Your pace. Your choice.',summary:'You decide what to share and when. Support should respect your choices.'},
+ {kind:'project',img:'women_images/_127283807_gettyimages-1236346817.jpg',title:'Information can help you choose',summary:'Understanding options can make the next step feel more manageable.'},
+ {kind:'project',img:'women_images/2024-08-19t093233z-660029251-rc2vi9axcts5-rtrmadp-3-india-rape-protests-scaled.jpg',title:'Collective voices call for accountability',summary:'Women and communities continue to demand dignity, safety and fair treatment.'},
+ {kind:'news',img:'women_images/gettyimages-2187460986-612x612.jpg',title:'Supreme Court reinstates woman judicial officer who raised harassment concerns',summary:'The Times of India reported that the Supreme Court called the officer’s termination arbitrary and illegal. The article distinguishes the court’s reinstatement order from the separate allegations she raised.',date:'28 Feb 2025',publisher:'The Times of India',url:'https://timesofindia.indiatimes.com/india/woman-judicial-officer-quits-over-harassers-promotion/articleshow/122985027.cms'}
+];
+const projectImages=['women_images/women-Safety.webp','women_images/pexels-dharun-18696882.jpg','women_images/stock-footage-shows-indian-college-female-friends-reading-a-book-while-sitting-on-the-university-campus-video.jpg','women_images/WhatsApp-Image-2024-12-19-at-7.01.48-PM-7.jpeg','women_images/_117369996_gettyimages-1186235900-594x594.jpg','women_images/_127283807_gettyimages-1236346817.jpg','women_images/2024-08-19t093233z-660029251-rc2vi9axcts5-rtrmadp-3-india-rape-protests-scaled.jpg'];
+
+P.home=()=>`<section><div class="hero"><span class="gov-label">Women’s safety · rights · empowerment</span><h1>Your safety, rights and choices come first.</h1><p>Find practical guidance, understand legal protections and connect with official support pathways across India.</p><div class="row"><a class="btn" href="#emergency">Emergency contacts</a><a class="btn alt" href="#rights">Explore legal rights</a><a class="btn alt" href="#support">Find support</a></div></div>
+<h2>National help at a glance</h2><div class="grid"><div class="card"><span class="tel">770+</span><p>Operational One Stop Centres · Sakhi</p></div><div class="card"><span class="tel">24×7</span><p>Women Helpline · 181</p></div><div class="card"><span class="tel">Police</span><p>Mahila Police Help Desks in police stations</p></div><div class="card"><span class="tel">2</span><p>Mission Shakti pillars · Sambal and Samarthya</p></div></div><div class="grid"><div class="card"><span class="tel">112</span><h3>Emergency response</h3><p>Call for immediate police, fire or medical emergency response.</p><a href="tel:112">Call 112</a></div><div class="card"><span class="tel">181</span><h3>Women Helpline</h3><p>24×7 women’s helpline under Mission Shakti; connects callers to appropriate support.</p><a href="tel:181">Call 181</a></div><div class="card"><span class="tel">1930</span><h3>Cyber financial fraud</h3><p>Report cyber financial fraud promptly; also file at the National Cyber Crime Reporting Portal.</p><a href="tel:1930">Call 1930</a></div><div class="card"><span class="tel">139</span><h3>Railway assistance</h3><p>Indian Railways passenger helpline for assistance and security concerns.</p><a href="tel:139">Call 139</a></div></div>
+<section class="card"><h2>Public services and schemes</h2><div class="grid"><article><h3>Mission Shakti · Sambal</h3><p>Safety and security services include One Stop Centres, Women Helpline, Beti Bachao Beti Padhao and Nari Adalat.</p></article><article><h3>Mission Shakti · Samarthya</h3><p>Empowerment components include Shakti Sadan, Sakhi Niwas (working women’s hostels), PMMVY, Palna and empowerment hubs.</p></article><article><h3>One Stop Centres · Sakhi</h3><p>Integrated support may include medical, police, legal, psychological support and temporary shelter. Availability varies by district.</p></article><article><h3>Nirbhaya Fund</h3><p>Supports initiatives to improve women’s safety, such as emergency response, support centres and safer public infrastructure.</p></article><article><h3>Beti Bachao Beti Padhao</h3><p>Promotes the value, education and empowerment of girls through coordinated community and government action.</p></article><article><h3>Free legal aid</h3><p>Women can approach the District Legal Services Authority for information on legal aid and assistance.</p></article></div><p class="small">Scheme descriptions are summaries. Eligibility, services and local availability should be confirmed with the relevant district or official portal.</p></section>
+<section class="stories card" aria-label="Stories of courage"><h2>Stories of courage</h2><p>Profiles and awareness stories from the project.</p><div class="carousel" id="carousel"><div class="slide" id="storySlide" aria-live="polite"></div><button class="carousel-control prev" id="storyPrev" aria-label="Previous story">‹</button><button class="carousel-control next" id="storyNext" aria-label="Next story">›</button></div><div class="carousel-dots" id="storyDots"></div><p class="small">News summaries are attributed to their publishers. Allegations are not findings. Images are illustrative.</p></section>
+<section><h2>India’s greatest minds of women</h2><p>Women whose work expanded what the next generation can imagine and achieve.</p><div class="grid">${[['Savitribai Phule','Education & social reform','Pioneer of girls’ education in 19th-century India.','“Learning opens doors that prejudice tries to close.”','Her legacy continues in the fight for equal access to education.'],['Dr. Tessy Thomas','Science & defence','Led key missile programmes and served as Director General, Aeronautical Systems, DRDO.','“Let curiosity and discipline guide ambitious work.”','She makes women’s leadership in strategic science visible.'],['Kalpana Chawla','Space & engineering','First woman of Indian origin to travel to space.','“The path from dream to achievement exists.”','Her journey continues to inspire students in STEM worldwide.'],['Justice M. Fathima Beevi','Law & public service','First woman judge of the Supreme Court of India.','“Public institutions are stronger when opportunity is open.”','Her appointment widened the path for women in the judiciary.'],['Dr. Anandibai Joshi & Dr. Kadambini Ganguly','Medicine','Among India’s earliest women doctors; Anandibai Joshi studied Western medicine and Kadambini Ganguly became one of the first practising women physicians.','“Courage can begin with choosing an uncommon path.”','Her story speaks to women entering fields that once excluded them.'],['Arunima Sinha','Sport','First female amputee to climb Mount Everest.','“A setback does not have to define the summit.”','Her achievement highlights determination and adaptive strength.'],['Avani Chaturvedi','Aviation & defence','Among India’s first women fighter pilots to fly solo in a fighter aircraft.','“New frontiers open when someone takes the first flight.”','She helped make women’s participation in combat aviation tangible.'],['Ritu Karidhal','Space science','Senior ISRO scientist and mission director for Chandrayaan-2.','“Patient, precise work can reach beyond the horizon.”','Her work shows the breadth of women’s leadership in space science.']].map(([n,f,m,q,w])=>`<article class="card inspire-card"><h3>${n}</h3><p><b>${f}</b></p><p><b>Milestone:</b> ${m}</p><blockquote>${q}</blockquote><p><b>Why it matters today:</b> ${w}</p></article>`).join('')}</div><p class="small">The short “Inspiration” lines are original editorial reflections, not quotations attributed to the profiled women.</p></section></section>`;
+P.home.init=()=>{
+clearInterval(carouselTimer);
+let i=0;
+const slide=$('#storySlide'),dots=$('#storyDots');
+const paint=()=>{
+const s=stories[i%stories.length],isNews=s.kind==='news';
+slide.innerHTML=`<img src="${esc(s.img)}" alt="Illustrative project image"/><div class="slide-copy"><span class="stat">${isNews?'Indian news story':'From the project'}</span><h3>${esc(s.title||'Your voice can open a path to change')}</h3><p>${esc(s.summary||'A reminder that women deserve safety, dignity and the freedom to speak up.')}</p>${isNews?`<p class="small">${esc(s.date)} · ${esc(s.publisher)}</p><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">Read Full Story ↗</a>`:'<a href="#report">Take your first step →</a>'}</div>`;
+dots.innerHTML=[...stories].map((_,n)=>`<button aria-label="Show story ${n+1}" aria-current="${n===i?'true':'false'}" data-slide="${n}"></button>`).join('');
+};
+const move=n=>{i=(n+stories.length)%stories.length;paint()};
+$('#storyPrev').onclick=()=>move(i-1);
+$('#storyNext').onclick=()=>move(i+1);
+dots.onclick=e=>{if(e.target.dataset.slide)move(+e.target.dataset.slide)};
+let startX=0;
+$('#carousel').ontouchstart=e=>{startX=e.touches[0].clientX};
+$('#carousel').ontouchend=e=>{let d=e.changedTouches[0].clientX-startX;if(Math.abs(d)>45)move(i+(d<0?1:-1))};
+$('#carousel').onmouseenter=()=>clearInterval(timer);
+$('#carousel').onmouseleave=()=>{clearInterval(carouselTimer);carouselTimer=setInterval(()=>move(i+1),6500)};
+paint();
+carouselTimer=setInterval(()=>move(i+1),6500);
+document.querySelectorAll('.inspire-card').forEach(c=>{if(c.textContent.includes('Dr. Anandibai Joshi')||c.textContent.includes('Avani Chaturvedi'))c.remove()})
+};
+const homeCarouselInit=P.home.init;P.home.init=()=>{homeCarouselInit();document.querySelectorAll('.inspire-card').forEach(c=>{const field=c.querySelector('p b');if(field)field.textContent=activeLanguage==='hi'?`क्षेत्र/परिचय: ${HI[field.textContent]||field.textContent}`:`Field/Title: ${field.textContent}`;const quote=c.querySelector('blockquote');if(quote)quote.insertAdjacentHTML('afterbegin',`<b>${activeLanguage==='hi'?'प्रेरक विचार: ':'Inspirational quote: '}</b>`)})};
+const homeInit=P.home.init;P.home.init=()=>{homeInit();document.querySelector('.hero a[href="#profile"]')?.remove()};
+P.report=()=>`<section><h2>Report an incident</h2>${PROTO}<ol class="stepper"><li id="pstep1" aria-current="step">1 <span>Incident Basics</span></li><li id="pstep2">2 <span>Story &amp; Safe Contact</span></li><li id="pstep3">3 <span>Consent &amp; Review</span></li></ol><form id="rf" class="card" novalidate><div id="s1"><h3>Incident Basics</h3><p>Choose what feels closest. You can change this later.</p><div class="grid category-grid">${[['🏠','Domestic Violence'],['💼','Workplace Harassment (POSH)'],['📱','Cyberstalking / Online Abuse'],['🚶','Public Harassment / Stalking'],['💬','Financial / Emotional Abuse'],['＋','Other']].map(([icon,n])=>`<button type="button" class="choice catChoice" data-v="${n}" aria-pressed="false"><span>${icon}</span>${n}</button>`).join('')}</div><input type="hidden" id="cat"><div id="catTip" class="note" hidden></div><div class="grid"><button type="button" id="danger" class="choice toggle" aria-pressed="false">⚠️ Immediate danger</button><button type="button" id="ongoing" class="choice toggle" aria-pressed="false">↻ Incident is ongoing</button></div><div id="dg" class="note" hidden> If you are in immediate danger, call <a href="tel:112">112</a> or open <button type="button" class="textbtn" id="openSosInline">SOS help</button>.</div><label for="when">Date and approximate time (if known)</label><input id="when" type="datetime-local"><button class="btn alt" id="fillNow" type="button">Use current date and time</button><label for="where">Place (only if safe to share)</label><input id="where" autocomplete="off"><button class="btn alt" id="fillLoc" type="button">Use approximate current location</button><p id="locMsg" class="small" aria-live="polite"></p><blockquote>You don't have to see the whole staircase, just take the first step. Your safety comes first.</blockquote></div>
+<div id="s2" hidden><h3>Story &amp; Safe Contact</h3><div class="row promptrow">${['Who was involved?','Were there witnesses?','Any prior incidents?','Evidence available?'].map(x=>`<button type="button" class="btn alt prompt" data-prompt="${x}">${x}</button>`).join('')}</div><label for="desc">Tell us what happened, in your own words</label><textarea id="desc" maxlength="5000" placeholder="Share only what feels safe. You can leave identifying details out."></textarea><p><span id="count">0 words · 0/5000 characters</span> <span id="saved" class="stat">Locally Auto-Saved</span></p><fieldset><legend>Safest contact method</legend><div class="grid">${['No contact','Phone Call','WhatsApp / SMS','Email',"Trusted Friend’s Number"].map(x=>`<button type="button" class="choice commChoice" data-v="${x}" aria-pressed="false">${x}</button>`).join('')}</div></fieldset><input type="hidden" id="comm" value="No contact"><div id="contactFields"></div><blockquote>Your voice is valid, even if it shakes. Share only what feels safe right now.</blockquote></div>
+<div id="s3" hidden><h3>Consent &amp; Review</h3><p>Each choice is separate. Only local storage consent is required to create a saved reference.</p><div class="consents">${[['anon','Report anonymously for now','Your name is not requested by this form. Details you type into the story can still identify you.'],['c1','Store report locally (required to save)','The report is saved only in this browser’s local storage. Clearing browser data may remove it.'],['c2','AI processing','Your selection is recorded with your saved information.'],['c3','Human support contact','No support staff receive this report in this prototype.'],['c4','Referrals to partner NGOs','No referral is sent in this prototype.']].map(([id,t,d])=>`<label class="consent-card"><input type="checkbox" id="${id}"><span><b>${t}</b><small>${d}</small></span></label>`).join('')}</div><details><summary>Review report summary</summary><div id="review" class="note"></div></details><blockquote>Courage doesn't always roar. Sometimes it is the quiet decision to protect your peace and claim your rights.</blockquote></div><div id="err" role="alert"></div><div class="row" style="margin-top:14px"><button type="button" class="btn alt" id="back" hidden>Back</button><button type="button" class="btn" id="next">Continue</button></div></form><div id="out"></div></section>`;
+P.report.init=()=>{step=1;let selected='';const form=$('#rf'),paint=()=>{[1,2,3].forEach(n=>{$('#s'+n).hidden=n!==step;$('#pstep'+n).toggleAttribute('aria-current',n===step)});$('#back').hidden=step===1;$('#next').textContent=step===3?'Submit securely':'Continue'};const saveDraft=()=>{};$('.category-grid').onclick=e=>{let b=e.target.closest('.catChoice');if(!b)return;selected=b.dataset.v;$('#cat').value=selected;document.querySelectorAll('.catChoice').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#catTip').hidden=false;$('#catTip').textContent=({ 'Domestic Violence':'If safe, note dates, relationship and any immediate safety needs.','Workplace Harassment (POSH)':'Keep relevant messages and note when and where incidents occurred.','Cyberstalking / Online Abuse':'Preserve original messages, URLs and timestamps; avoid editing originals.','Public Harassment / Stalking':'If safe, note locations, dates and possible witnesses.','Financial / Emotional Abuse':'Record specific events and any safely available documents.','Other':'Describe what happened in your own words.'})[selected]};['danger','ongoing'].forEach(id=>$('#'+id).onclick=e=>{e.currentTarget.classList.toggle('selected');e.currentTarget.setAttribute('aria-pressed',e.currentTarget.classList.contains('selected'));if(id==='danger')$('#dg').hidden=!e.currentTarget.classList.contains('selected')});$('#openSosInline').onclick=()=>openSOS();$('#fillNow').onclick=()=>$('#when').value=new Date(Date.now()-new Date().getTimezoneOffset()*60000).toISOString().slice(0,16);['when','where'].forEach(id=>$('#'+id).addEventListener('input',saveDraft));$('#fillLoc').onclick=()=>{if(!navigator.geolocation){$('#locMsg').textContent='Location is unavailable in this browser.';return}$('#locMsg').textContent='Requesting location permission…';navigator.geolocation.getCurrentPosition(p=>{$('#where').value=`Approx. ${p.coords.latitude.toFixed(4)}, ${p.coords.longitude.toFixed(4)}`;$('#locMsg').textContent='Location added on this device. Review it before saving.'},()=>$('#locMsg').textContent='Location was not shared. You can type a place if safe.',{enableHighAccuracy:false,timeout:10000})};document.querySelectorAll('.prompt').forEach(b=>b.onclick=()=>{const t=$('#desc'),h=`\n\n${b.dataset.prompt}\n`;t.value+=h;t.focus();updateCount();saveDraft()});function updateCount(){$('#count').textContent=`${$('#desc').value.trim()?$('#desc').value.trim().split(/\s+/).length:0} words · ${$('#desc').value.length}/5000 characters`};$('#desc').oninput=()=>{updateCount();saveDraft()};document.querySelectorAll('.commChoice').forEach(b=>b.onclick=()=>{document.querySelectorAll('.commChoice').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#comm').value=b.dataset.v;$('#contactFields').innerHTML=b.dataset.v==='No contact'?'':`<label for="cont">${b.dataset.v==='Email'?'Email address':'Safe number'}</label><input id="cont" autocomplete="off" type="${b.dataset.v==='Email'?'email':'text'}"><label for="hours">Safe contact hours (optional)</label><input id="hours" placeholder="For example, 6–8 pm"><label for="codeword">Optional code word</label><input id="codeword" placeholder="A word to check it is safe to talk">`});const SpeechRecognition=window.SpeechRecognition||window.webkitSpeechRecognition;if(SpeechRecognition){const voice=document.createElement('button');voice.type='button';voice.className='btn alt';voice.textContent='Voice input';$('#s2').insertBefore(voice,$('#desc'));voice.onclick=()=>{const recognition=new SpeechRecognition();recognition.lang=activeLanguage==='hi'?'hi-IN':'en-IN';recognition.interimResults=true;voice.textContent='Listening…';recognition.onresult=e=>{let text='';for(let i=e.resultIndex;i<e.results.length;i++)text+=e.results[i][0].transcript;$('#desc').value=text;updateCount();saveDraft()};recognition.onerror=()=>voice.textContent='Microphone unavailable';recognition.onend=()=>voice.textContent='Voice input';recognition.start()}}else $('#s2').insertAdjacentHTML('afterbegin','<p class="small">Voice input is not supported by this browser.</p>');$('#back').onclick=()=>{step--;paint()};$('#next').onclick=async()=>{if(step===1&&!selected){$('#err').textContent='Choose an incident type to continue.';return}if(step===2&&!$('#desc').value.trim()){ $('#err').textContent='Please share a brief description, if safe.';return}$('#err').textContent='';if(step<3){step++;paint();if(step===3)$('#review').textContent=`Type: ${selected}. Date/time: ${$('#when').value||'not provided'}. Place: ${$('#where').value||'not provided'}. Immediate danger: ${$('#danger').classList.contains('selected')?'yes':'no'}. Ongoing: ${$('#ongoing').classList.contains('selected')?'yes':'no'}. Contact: ${$('#comm').value}. Story: ${$('#desc').value}`;return}if(!$('#c1').checked){$('#err').textContent='Consent is required before secure submission.';return}$('#next').disabled=true;$('#next').textContent='Submitting…';try{const response=await fetch('/api/complaints',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({incidentType:selected,description:$('#desc').value.trim(),incidentDate:$('#when').value||null,location:$('#where').value||null,explicitConfirmation:true,evidenceChecklist:[]})});const data=await response.json();if(!response.ok){$('#err').textContent=data.error||'Submission failed.';$('#next').disabled=false;$('#next').textContent='Submit securely';return}sessionStorage.setItem('ns_complaint_id',data.complaintId||'');if(data.privateAccessToken)sessionStorage.setItem('ns_complaint_access',data.privateAccessToken);$('#rf').hidden=true;$('#out').innerHTML=`<div class="card"><h3>Complaint submitted securely</h3><p>Tracking ID: <b>${esc(data.trackingId)}</b></p>${data.privateAccessToken?`<p>Private access token: <b>${esc(data.privateAccessToken)}</b></p>`:''}<p>${esc(data.notice)}</p><a class="btn" href="#track">Track complaint</a></div>`}catch(error){$('#err').textContent='The server could not be reached. Nothing was confirmed as submitted.';$('#next').disabled=false;$('#next').textContent='Submit securely'}}};
+const lawData=[
+{title:'Bharatiya Nyaya Sanhita (BNS), 2023',filter:'workplace',sections:'Sections 74–79; 85–86; 351',body:'The BNS defines offences including assault or criminal force against a woman with intent to outrage modesty (s.74), sexual harassment (s.75), stalking (s.78), voyeurism (s.77), and cruelty by husband or relative (ss.85–86). Which provision applies depends on specific facts; report the facts rather than trying to choose a charge.',take:'Write down what happened, when, where and who may have witnessed it. Police and prosecutors determine applicable offences.',url:'https://www.indiacode.nic.in/handle/123456789/20062'},
+{title:'Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023',filter:'police',sections:'Sections 173(1)–(2); 176(1); 183(6); 43(5)',body:'Section 173 allows information about a cognizable offence to be given to a police station irrespective of where the offence occurred (often called Zero FIR). A copy of information recorded under s.173(1) must be given forthwith, free of cost. For specified offences against women, the information is recorded by a woman police officer or woman officer. Under s.183(6), a Magistrate must record the statement of the woman against whom specified sexual offences are alleged as soon as the offence is brought to police notice. If she is temporarily or permanently mentally or physically disabled, additional safeguards include recording at her residence or a place of her choice, with an interpreter or special educator as needed, and videography. Section 43(5): except in exceptional circumstances, a woman is not to be arrested after sunset and before sunrise; in exceptional circumstances a woman police officer must make a written report and obtain prior permission from a first-class Magistrate.',take:'Ask for the free copy of the recorded information. These procedure protections have statutory wording and exceptions; get local legal help if they are not followed.',url:'https://www.indiacode.nic.in/bitstream/123456789/21544/1/the_bharatiya_nagarik_suraksha_sanhita%2C_2023.pdf'},
+{title:'Bharatiya Sakshya Adhiniyam (BSA), 2023',filter:'digital',sections:'Sections 57; 61–63',body:'Electronic and digital records are included within documentary evidence rules. Section 63 sets conditions and a certificate requirement for specified computer outputs tendered as evidence. Preserve original devices and files where possible; keep messages, URLs and dates intact and avoid editing or forwarding in ways that lose context. Admissibility is decided under law in the particular proceeding.',take:'Keep an unaltered original and a separate backup when safe. A screenshot can help preserve context but may not by itself satisfy every evidentiary requirement.',url:'https://www.indiacode.nic.in/indiacode/bitstream/123456789/20063/1/aa202347.pdf'},
+{title:'Protection of Women from Domestic Violence Act, 2005',filter:'domestic',sections:'Sections 3; 12; 17–23',body:'The Act covers physical, sexual, verbal, emotional and economic abuse within a domestic relationship. A Magistrate may grant protection orders, residence orders, monetary relief, temporary custody and compensation; interim or ex parte orders may be available under s.23. An application may be made to a Magistrate under s.12, including with help from a Protection Officer or service provider. The Act does not guarantee a particular order; the court considers the case.',take:'You may seek information from a Protection Officer, service provider, police, shelter or medical facility. Legal aid may be available through the DLSA.',url:'https://www.indiacode.nic.in/bitstream/123456789/15436/1/protection_of_women_from_domestic_violence_act%2C_2005.pdf'},
+{title:'Sexual Harassment of Women at Workplace (POSH) Act, 2013',filter:'workplace',sections:'Sections 4; 6; 9; 11; 12',body:'An aggrieved woman may submit a written complaint to the Internal Committee (IC), or to the Local Committee (LC) where the Act provides (including when an IC has not been constituted or the complaint is against the employer). Under s.9, the complaint is ordinarily within three months of the incident or, for a series, within three months of the last incident. The IC/LC may extend this by up to a further three months for recorded reasons if circumstances prevented timely filing. Inquiry and interim relief follow statutory procedures; no outcome is automatic.',take:'Keep a dated copy of the complaint and communications. Ask the IC/LC or a lawyer about process and applicable timelines; the committee can explain assistance options.',url:'https://www.indiacode.nic.in/bitstream/123456789/15239/1/sexual_harassment_act_2013.pdf'}];
+lawData.push(
+{title:'Dowry Prohibition Act, 1961',filter:'domestic',sections:'Sections 2–4; 6',body:'The Act defines dowry and prohibits giving, taking or demanding dowry. It sets penalties and provides for dowry property to be held for the benefit of the woman. The facts and applicable provisions should be discussed with police or legal aid.',take:'Keep a safe record of relevant demands, messages, dates and witnesses. A DLSA or lawyer can explain available remedies.',url:'https://www.indiacode.nic.in/bitstream/123456789/1679/4/a1961-28.pdf'},
+{title:'Information Technology Act, 2000',filter:'digital',sections:'Sections 66E; 67; 67A',body:'Section 66E addresses capturing, publishing or transmitting images of a private area in circumstances violating privacy without consent. Sections 67 and 67A address publication or transmission of obscene and sexually explicit material in electronic form. These provisions do not cover every form of cyberstalking or online abuse; report the conduct and let authorities assess the applicable law.',take:'Preserve messages, account details, complete URLs and timestamps when safe. Report at cybercrime.gov.in and contact police for threats or immediate danger.',url:'https://www.indiacode.nic.in/bitstream/123456789/13116/1/it_act_2000_updated.pdf'}
+);
+P.rights=()=>`<section><h2>Know your rights</h2><div class="note">General legal information, not individual legal advice. Laws and procedures may change; seek a lawyer or District Legal Services Authority for advice about your situation. Official India Code legislation links are provided on each card.</div><blockquote>Knowing your rights is your first shield. Understanding the law is a step towards justice.</blockquote><label for="lawSearch">Search laws and topics</label><input id="lawSearch" placeholder="Try FIR, workplace, digital evidence…"><div class="row" id="lawFilters">${[['all','All Laws'],['domestic','Domestic & Family'],['workplace','Workplace'],['police','Police & FIR'],['digital','Digital & Evidence']].map(([k,n])=>`<button class="btn alt filter" data-filter="${k}">${n}</button>`).join('')}</div><div class="card" id="lawCards">${lawData.map((l,i)=>`<details class="law" data-filter="${l.filter}" data-search="${esc((l.title+' '+l.sections+' '+l.body).toLowerCase())}"><summary>${l.title}</summary><p><b>Relevant sections:</b> ${l.sections}</p><p>${l.body}</p><p><b>Key takeaway:</b> ${l.take}</p><p><a href="${l.url}" target="_blank" rel="noopener">Official legislation on India Code ↗</a></p><button type="button" class="btn alt copyLaw" data-index="${i}">Copy Summary</button></details>`).join('')}</div></section>`;
+P.rights.init=()=>{let f='all';const filter=()=>{const q=$('#lawSearch').value.toLowerCase();document.querySelectorAll('.law').forEach(x=>x.hidden=!(f==='all'||x.dataset.filter===f)||!x.dataset.search.includes(q))};$('#lawSearch').oninput=filter;$('#lawFilters').onclick=e=>{let b=e.target.closest('.filter');if(!b)return;f=b.dataset.filter;filter()};$('#lawCards').onclick=async e=>{const b=e.target.closest('.copyLaw');if(!b)return;const l=lawData[+b.dataset.index];try{await copyText(`${l.title}\nRelevant sections: ${l.sections}\n${l.body}\nKey takeaway: ${l.take}\nOfficial source: ${l.url}`);b.textContent='Summary copied'}catch{b.textContent='Text selected ? press Ctrl+C'}}};
+const answers=[[/zero fir/i,'You can give information about a cognizable offence to a police station regardless of where it occurred (BNSS section 173). This is commonly called a Zero FIR. You should receive a free copy of the recorded information. Whether an offence is cognizable depends on law and the facts.'],[/digital evidence/i,'Keep original messages, files and devices when safe. Save dates, sender details and full URLs; avoid editing originals. Screenshots may help, but admissibility of electronic records can involve Bharatiya Sakshya Adhiniyam section 63 requirements.'],[/domestic violence|domestic violence act/i,'The Protection of Women from Domestic Violence Act includes physical, sexual, verbal, emotional and economic abuse. A Magistrate may consider protection, residence, monetary, custody or compensation relief. A Protection Officer, DLSA or lawyer can explain the process.'],[/private|privacy|report/i,'Your report is stored in this browser when you choose local storage. It does not send your information to police, support staff or an AI service. Avoid entering identifying details on a shared device.'],[/one stop|sakhi/i,'Sakhi One Stop Centres offer coordinated support for women affected by violence, including access to medical, police, legal, psychological and temporary shelter support as available. Call 181 or ask your district administration for the nearest centre.']];
+P.assistant=()=>`<section><h2>Nyaya Sakhi Assistant</h2><div class="chat card"><div class="chat-head"><span class="avatar">NS</span><div><b>Nyaya Sakhi</b><br><span class="small">General safety and legal-awareness information</span></div><button id="clearChat" class="btn alt" type="button">Clear Chat</button></div><div id="messages" class="messages" aria-live="polite"></div><div class="chips">${['How do I file a Zero FIR?','What counts as valid digital evidence?','What are my rights under the Domestic Violence Act?','How does Nyaya Sakhi keep my report private?','What happens at a One Stop Centre (Sakhi)?'].map(q=>`<button class="chip" data-q="${q}">${q}</button>`).join('')}</div><form id="chatForm" class="chat-form"><label class="sr" for="chatInput">Ask a question</label><input id="chatInput" placeholder="Ask a question…" maxlength="500"><button class="btn" type="submit">Send</button></form></div></section>`;
+P.emergency=()=>`<section><h2>Emergency assistance</h2><div class="grid">${[['112','National Emergency Response'],['181','Women Helpline'],['1091','Women Police Helpline'],['1930','Cybercrime Helpline'],['139','Railway Security'],['108','Ambulance'],['7827-170-170','NCW 24×7 Women Helpline']].map(([n,t])=>`<div class="card"><a class="tel" href="tel:${n}">${n}</a><p>${t}</p><div class="row"><button class="btn alt copyNum" data-num="${n}">Copy Number</button><a class="btn" href="tel:${n}">Call</a></div></div>`).join('')}</div><div class="card"><h3>Official support and information</h3><p><a href="https://cybercrime.gov.in" target="_blank" rel="noopener">National Cyber Crime Reporting Portal</a></p><p><a href="https://ncw.gov.in" target="_blank" rel="noopener">National Commission for Women</a></p><p><b>Sakhi One Stop Centres</b> coordinate support such as medical, police, legal, counselling and temporary shelter services. Call 181 or contact your district administration for local availability.</p><p><b>District Legal Services Authority (DLSA)</b> can explain eligibility and access to free legal aid. Contact the DLSA at your district court or use the <a href="https://nalsa.gov.in/" target="_blank" rel="noopener">National Legal Services Authority</a>.</p><button class="btn alt" id="gps">Copy GPS coordinates</button><span id="gpsMsg" aria-live="polite"></span><p><button class="exit" id="quickExit">Quick Exit</button></p></div></section>`;
+P.emergency.init=()=>{$('.grid').onclick=async e=>{let b=e.target.closest('.copyNum');if(!b)return;try{await copyText(b.dataset.num);b.textContent='Copied'}catch{b.textContent='Text selected ? press Ctrl+C'}};$('#gps').onclick=()=>{if(!navigator.geolocation){$('#gpsMsg').textContent=' Location unavailable.';return}$('#gpsMsg').textContent=' Requesting permission…';navigator.geolocation.getCurrentPosition(async p=>{const v=`${p.coords.latitude.toFixed(6)}, ${p.coords.longitude.toFixed(6)}`;try{await navigator.clipboard.writeText(v);$('#gpsMsg').textContent=` Copied: ${v}`}catch{$('#gpsMsg').textContent=` Coordinates: ${v}`}},()=>$('#gpsMsg').textContent=' Location was not shared.',{enableHighAccuracy:false,timeout:10000})};$('#quickExit').onclick=()=>location.replace('https://www.weather.com')};
+const stateUTs=['Andhra Pradesh','Arunachal Pradesh','Assam','Bihar','Chhattisgarh','Goa','Gujarat','Haryana','Himachal Pradesh','Jharkhand','Karnataka','Kerala','Madhya Pradesh','Maharashtra','Manipur','Meghalaya','Mizoram','Nagaland','Odisha','Punjab','Rajasthan','Sikkim','Tamil Nadu','Telangana','Tripura','Uttar Pradesh','Uttarakhand','West Bengal','Andaman and Nicobar Islands','Chandigarh','Dadra and Nagar Haveli and Daman and Diu','Delhi','Jammu and Kashmir','Ladakh','Lakshadweep','Puducherry'];
+P.support=()=>`<section><h2>Support services directory</h2><p>Start with the national service that fits your immediate need. Local availability and contact details can change; confirm through the official directory or district administration.</p><div class="card"><label for="stateSelect">Choose your State or Union Territory</label><select id="stateSelect"><option value="">All States and UTs</option>${stateUTs.map(s=>`<option>${s}</option>`).join('')}</select><p id="stateSummary" aria-live="polite">Select a State/UT to see the recommended local contact route.</p></div><div class="table-wrap"><table class="portal-table"><thead><tr><th>Service</th><th>What it can help with</th><th>How to reach it</th><th>Official source</th></tr></thead><tbody id="directoryRows"></tbody></table></div><div class="grid"><article class="card"><h3>One Stop Centre (Sakhi)</h3><p>Integrated support for women affected by violence, including medical, police, legal, counselling and temporary shelter services as available.</p><a href="https://missionshakti.wcd.gov.in/" target="_blank" rel="noopener">Mission Shakti portal ↗</a></article><article class="card"><h3>Shakti Sadan</h3><p>Relief and rehabilitation homes for women in difficult circumstances, including survivors of trafficking; referral and availability are locally coordinated.</p><a href="https://www.wcd.gov.in/public/women/shakti-sadan" target="_blank" rel="noopener">Ministry information ↗</a></article><article class="card"><h3>Free legal aid · NALSA</h3><p>Women are among categories eligible for legal services under the Legal Services Authorities Act. The DLSA can explain the process and connect you to legal aid.</p><a href="https://nalsa.gov.in/" target="_blank" rel="noopener">NALSA ↗</a></article><article class="card"><h3>National Commission for Women</h3><p>Use the official online complaint channel for matters within the Commission’s mandate. It is not an emergency response service.</p><a href="https://ncwapps.nic.in/onlinecomplaintsv2/" target="_blank" rel="noopener">NCW online complaint ↗</a></article></div><div class="note">A state selection here provides a route to official services; it does not identify a specific centre or confirm current capacity. Call 181 or contact your district administration for the nearest operational service.</div></section>`;
+P.support.init=()=>{const rows=[['Women Helpline · 181','Women in distress; referral to police, OSC, hospitals and legal services as appropriate.','Call 181','https://missionshakti.wcd.gov.in/'],['Emergency Response · 112','Immediate police, fire or medical emergency.','Call 112','https://112.gov.in/'],['Cyber financial fraud · 1930','Urgent reporting of cyber-enabled financial fraud.','Call 1930; then file online','https://cybercrime.gov.in/'],['Cyber Crime Reporting Portal','Report cybercrime, including women/child related cybercrime.','File online; use 112 for immediate danger','https://cybercrime.gov.in/'],['Railway passenger help · 139','Railway passenger assistance and security information.','Call 139','https://indianrailways.gov.in/'],['Free legal aid · NALSA','Legal aid information and state/district legal services contacts.','Use NALSA website or contact your DLSA','https://nalsa.gov.in/'],['NCW online complaint','Submit a complaint to the National Commission for Women.','Online complaint channel','https://ncwapps.nic.in/onlinecomplaintsv2/']];const body=$('#directoryRows');function paint(){const q=$('#stateSelect').value;body.innerHTML=rows.map(([n,d,c,u])=>`<tr><td>${n}</td><td>${d}</td><td>${c}</td><td><a href="${u}" target="_blank" rel="noopener">Open official site ↗</a></td></tr>`).join('');$('#stateSummary').textContent=q?`${q}: call 181 to ask for the nearest One Stop Centre and local Women Helpline pathway. Contact the State Legal Services Authority through NALSA for district legal aid details.`:'National contacts are shown below. Choose a State/UT to reveal its official local contact route.'}$('#stateSelect').onchange=paint;paint()};
+P.safety=()=>`<section><h2>Safety, travel and digital awareness</h2><p>Use the steps that fit your situation. Trust your judgement; personal safety matters more than completing a checklist.</p><div class="grid"><article class="card"><h3>Plan a journey</h3><ul><li>Share route and expected arrival with a trusted person if safe.</li><li>Use known transport providers; verify vehicle number and driver details before boarding.</li><li>Check the route on your own map and sit where you can exit safely.</li><li>If plans change, move toward a staffed, well-lit public place and call 112 if in immediate danger.</li><li>For a workplace commute, agree on a check-in plan and safe pickup point.</li></ul></article><article class="card"><h3>Secure your phone and accounts</h3><ul><li>Use a strong screen lock, update the operating system and enable account two-factor authentication.</li><li>Review location sharing, linked devices, recovery email/number and app permissions.</li><li>Use unique passwords; never share one-time passwords or banking PINs.</li><li>Block and report abusive accounts. Preserve full URLs, timestamps and original messages when safe.</li><li>Report cybercrime at cybercrime.gov.in; call 1930 quickly for financial fraud.</li></ul></article><article class="card"><h3>Check a room for privacy</h3><ul><li>Look for unfamiliar devices, unusual indicator lights or objects newly positioned toward private areas.</li><li>Do not rely on phone camera apps or mirror tests as proof; they can produce false results.</li><li>If concerned, leave if safe, tell a trusted person, document what you observed and contact police or local support.</li><li>Avoid touching or dismantling a suspected device if you may need authorities to examine it.</li></ul></article><article class="card"><h3>Build an evidence record</h3><ul><li>Keep original files and messages unchanged; make a separate backup when safe.</li><li>Record dates, times, URLs, account names and a short context note.</li><li>Store copies somewhere the person causing harm cannot access.</li><li>Do not put yourself at risk to collect evidence. Legal admissibility depends on facts and applicable rules.</li></ul></article></div><h2>Situational awareness and getting away</h2><div class="card"><p><b>Prioritise distance and escape.</b> Notice exits, staffed areas and people who can help. Use a clear, loud boundary if it is safe. Move toward a public place and ask a specific person to call 112 or stay with you.</p><p><b>If someone grabs you:</b> For a wrist hold, keep your balance, turn toward the thumb-side opening, pull your hand through while stepping back, then move toward people or an exit. For a shoulder hold, turn to face the person, protect your head, create distance with open hands and leave. If escape is blocked and force is necessary to get away, qualified training can teach brief defensive actions toward vulnerable areas such as the eyes, nose, throat, groin or knee. Stop once you can escape; use only proportionate force and seek emergency help.</p><p><b>Everyday safety tools:</b> keep your phone charged and accessible, know its emergency calling controls, and consider a personal alarm where lawful and practical. Do not carry or use a weapon; laws and risks vary.</p></div></section>`;
+const RIGHTS_GUIDE=`<section class="card"><h3>Complaint pathways</h3><details><summary>Zero FIR</summary><ol><li>Approach any police station and report the facts of a cognizable offence, even if it occurred elsewhere.</li><li>Ask the officer to record the information under BNSS section 173 and provide a free copy.</li><li>For specified offences, a woman officer records the information; special safeguards apply to survivors with disabilities.</li></ol></details><details><summary>e-FIR and online police complaint</summary><ol><li>Use the official police portal for the State/UT where the incident occurred and follow its identity and evidence instructions.</li><li>Online reporting options and FIR registration rules vary by State and offence. Keep the acknowledgement and check whether an in-person signature or follow-up is required.</li><li>For immediate danger, use 112 or visit a police station.</li></ol></details><details><summary>NCW complaint and SHe-Box</summary><p>For matters within its mandate, use the <a href="https://ncwapps.nic.in/onlinecomplaintsv2/" target="_blank" rel="noopener">NCW online complaint portal</a> and keep the acknowledgement number. For workplace sexual harassment, the Ministry of Women and Child Development’s <a href="https://shebox.wcd.gov.in/" target="_blank" rel="noopener">SHe-Box portal</a> accepts complaints and routes them to the appropriate authority.</p></details></section>`;
+const RIGHTS_EXTRA=`<section class="card"><h3>Constitutional protections</h3><details><summary>Equality, non-discrimination and personal liberty</summary><p>The Constitution of India guarantees equality before law and equal protection of the laws (Article 14), prohibits discrimination on grounds including sex (Article 15), and protects life and personal liberty (Article 21). The exact remedy depends on the facts and applicable law.</p></details><details><summary>Medical care and examination</summary><p>BNSS section 184 sets out medical examination procedures in specified sexual offence investigations. Section 397 requires hospitals to provide immediate first aid or medical treatment without charge to victims of specified offences. Ask for prompt medical care and keep copies of reports when safe.</p></details></section>`;
+const HI=Object.fromEntries([
+['Nyaya Sakhi','न्याय सखी'],['Home','मुख्य पृष्ठ'],['Complaint generator','शिकायत प्रारूप'],['Report','शिकायत दर्ज करें'],['Emergency help','आपातकालीन सहायता'],['Support directory','सहायता निर्देशिका'],['Legal rights','कानूनी अधिकार'],['Safety toolkit','सुरक्षा मार्गदर्शिका'],['Evidence','साक्ष्य'],['Track locally','स्थानीय रिकॉर्ड देखें'],['Assistant','सहायक'],['National Women Safety, Legal Aid & Empowerment Portal','राष्ट्रीय महिला सुरक्षा, विधिक सहायता एवं सशक्तिकरण पोर्टल'],['National public information prototype','महिला सुरक्षा · अधिकार · सशक्तिकरण'],['Women’s safety · rights · empowerment','महिला सुरक्षा · अधिकार · सशक्तिकरण'],['Clear information. Practical safety guidance. Pathways to support and justice for every woman.','स्पष्ट जानकारी, उपयोगी सुरक्षा मार्गदर्शन और प्रत्येक महिला के लिए सहायता एवं न्याय के रास्ते।'],['Click to Continue to Enter Portal →','पोर्टल में प्रवेश करने के लिए यहाँ क्लिक करें →'],['Your safety, rights and choices come first.','आपकी सुरक्षा, अधिकार और निर्णय सर्वोपरि हैं।'],['Women’s safety · rights · empowerment','महिला सुरक्षा · अधिकार · सशक्तिकरण'],['National help at a glance','राष्ट्रीय सहायता एक नज़र में'],['Emergency response','आपातकालीन सहायता'],['Women Helpline','महिला हेल्पलाइन'],['Cybercrime Helpline','साइबर अपराध हेल्पलाइन'],['Railway assistance','रेलवे सहायता'],['National Emergency Response','राष्ट्रीय आपातकालीन सेवा'],['Call','कॉल करें'],['Copy Number','नंबर कॉपी करें'],['Copied','कॉपी किया गया'],['Emergency assistance','आपातकालीन सहायता'],['Official support and information','आधिकारिक सहायता एवं जानकारी'],['Support services directory','सहायता सेवाएं, आश्रय गृह एवं हेल्पलाइन निर्देशिका'],['Choose your State or Union Territory','अपना राज्य या केंद्र शासित प्रदेश चुनें'],['All States and UTs','सभी राज्य और केंद्र शासित प्रदेश'],['Select a State/UT to see the recommended local contact route.','स्थानीय सहायता के सुझाए गए संपर्क मार्ग के लिए राज्य/केंद्र शासित प्रदेश चुनें।'],['Search services','सेवाएं खोजें'],['Service','सेवा'],['What it can help with','सहायता का प्रकार'],['How to reach it','संपर्क का तरीका'],['Official source','आधिकारिक स्रोत'],['Open official site ↗','आधिकारिक वेबसाइट खोलें ↗'],['One Stop Centre (Sakhi)','वन स्टॉप सेंटर (सखी)'],['Shakti Sadan','शक्ति सदन'],['Free legal aid · NALSA','निःशुल्क विधिक सहायता · NALSA'],['National Commission for Women','राष्ट्रीय महिला आयोग'],['Legal rights','कानूनी अधिकार'],['Know your rights','अपने अधिकार जानें'],['Know Your Rights','अपने अधिकार जानें'],['Safety, travel and digital awareness','सुरक्षा, यात्रा एवं डिजिटल जागरूकता'],['Plan a journey','यात्रा की योजना बनाएं'],['Secure your phone and accounts','अपने फोन और खातों को सुरक्षित रखें'],['Check a room for privacy','कमरे की गोपनीयता जांचें'],['Build an evidence record','साक्ष्य का रिकॉर्ड तैयार करें'],['Situational awareness and getting away','सतर्कता और सुरक्षित निकलने के तरीके'],['Evidence','साक्ष्य'],['Organize, preview, and verify supporting documentation—such as photographs, screenshots, medical reports, audio/video recordings, and digital communications—to keep your records structured and ready for official legal or police submission.','आधिकारिक कानूनी या पुलिस प्रस्तुति के लिए अपने रिकॉर्ड को व्यवस्थित और तैयार रखने हेतु सहायक दस्तावेज़—जैसे फ़ोटो, स्क्रीनशॉट, मेडिकल रिपोर्ट, ऑडियो/वीडियो रिकॉर्डिंग और डिजिटल संवाद—यहाँ संलग्न करें और जांचें।'],['Add files (images, PDF, DOCX, audio, video)','फ़ाइलें जोड़ें (चित्र, PDF, DOCX, ऑडियो, वीडियो)'],['Track complaint','स्थानीय शिकायत का रिकॉर्ड देखें'],['Enter your unique Reference Number (e.g., NS-2026-XXXXXX) generated at the time of submission to review your saved incident details, status updates, and recorded summary.','अपने सहेजे गए विवरण, स्थिति अपडेट और दर्ज किए गए सारांश की समीक्षा करने के लिए शिकायत दर्ज करते समय प्राप्त अपना विशिष्ट संदर्भ नंबर (जैसे NS-2026-XXXXXX) दर्ज करें।'],['Reference number','संदर्भ नंबर'],['Find report','रिकॉर्ड खोजें'],['Clear Chat','बातचीत साफ़ करें'],['Ask a question','प्रश्न पूछें'],['Send','भेजें'],['Typing…','लिख रहा है…'],['Immediate danger','तत्काल खतरा'],['Incident is ongoing','घटना जारी है'],['Continue','आगे बढ़ें'],['Back','वापस'],['Save report locally','रिकॉर्ड सहेजें'],['Consent & Review','सहमति एवं समीक्षा'],['Story & Safe Contact','विवरण और सुरक्षित संपर्क'],['Incident Basics','घटना का विवरण'],['What happened? Choose the closest type','क्या हुआ? सबसे उपयुक्त विकल्प चुनें'],['Tell us what happened, in your own words','घटना का विवरण अपने शब्दों में लिखें'],['Safest contact method','संपर्क का सुरक्षित तरीका'],['Report anonymously for now','अभी गुमनाम रूप से दर्ज करें'],['Store report locally (required to save)','रिकॉर्ड सहेजने की सहमति दें'],['No contact','संपर्क न करें'],['Phone Call','फ़ोन कॉल'],['WhatsApp / SMS','व्हाट्सऐप / SMS'],['Email','ईमेल'],['Trusted Friend’s Number','विश्वसनीय मित्र का नंबर'],['Create draft','प्रारूप बनाएं'],['Review your draft','अपने प्रारूप की समीक्षा करें'],['Copy text','पाठ कॉपी करें'],['Summary copied','सारांश कॉपी किया गया'],['Search laws and topics','कानून और विषय खोजें'],['All Laws','सभी कानून'],['Domestic & Family','घरेलू एवं परिवार'],['Workplace','कार्यस्थल'],['Police & FIR','पुलिस एवं FIR'],['Digital & Evidence','डिजिटल एवं साक्ष्य'],['Relevant sections:','संबंधित धाराएं:'],['Key takeaway:','मुख्य बात:'],['Official legislation on India Code ↗','India Code पर आधिकारिक कानून ↗'],['SHE SPOKE UP — STORIES OF COURAGE','उसने आवाज़ उठाई — साहस की कहानियां'],['Stories of courage','साहस की कहानियां'],['India’s greatest minds of women','भारत की महान महिला विभूतियाँ'],['Field/Title','क्षेत्र/परिचय'],['Milestone:','उपलब्धि:'],['Why it matters today:','आज इसका महत्व:'],['Savitribai Phule','सावित्रीबाई फुले'],['Dr. Tessy Thomas','डॉ. टेसी थॉमस'],['Kalpana Chawla','कल्पना चावला'],['Justice M. Fathima Beevi','न्यायमूर्ति एम. फातिमा बीवी'],['Dr. Anandibai Joshi & Dr. Kadambini Ganguly','डॉ. आनंदीबाई जोशी'],['Arunima Sinha','अरुणिमा सिन्हा'],['Avani Chaturvedi','अवनी चतुर्वेदी'],['Ritu Karidhal','रितु करिधल'],['Education & social reform','शिक्षा एवं सामाजिक सुधार'],['Science & defence','विज्ञान एवं रक्षा'],['Space & engineering','अंतरिक्ष एवं अभियांत्रिकी'],['Law & public service','विधि एवं लोक सेवा'],['Medicine','चिकित्सा'],['Sport','खेल'],['Aviation & defence','विमानन एवं रक्षा'],['Space science','अंतरिक्ष विज्ञान'],['Clear Chat','बातचीत साफ़ करें'],['Quick Exit','त्वरित निकास'],['Prototype','प्रोटोटाइप'],['No report with that reference was found on this device.','इस डिवाइस पर इस संदर्भ नंबर का कोई रिकॉर्ड नहीं मिला।'],['Keep your reference number private.','यह रिकॉर्ड अधिकारियों या सहायता कर्मियों को नहीं भेजा गया है। संदर्भ नंबर सुरक्षित रखें।'],['Immediate danger? Call 112.','तत्काल खतरा? 112 पर कॉल करें।']
+]);
+Object.assign(HI,{
+'112 National Emergency | 181 Women Helpline | 1091 Police | 1930 Cyber Crime':'112 राष्ट्रीय आपातकालीन सेवा | 181 महिला हेल्पलाइन | 1091 पुलिस | 1930 साइबर अपराध',
+'Find support':'सहायता खोजें','Explore legal rights':'कानूनी अधिकार जानें','Report an incident':'घटना दर्ज करें','Prepare a complaint':'शिकायत का प्रारूप तैयार करें','In danger right now? Call':'क्या अभी खतरा है? कॉल करें','All emergency help':'सभी आपातकालीन सेवाएं','Emergency contacts':'आपातकालीन संपर्क','Clear Chat':'बातचीत साफ़ करें','Women’s safety · rights · empowerment':'महिला सुरक्षा · अधिकार · सशक्तिकरण',
+'Find support':'सहायता खोजें','Your voice matters. Your safety comes first.':'आपकी आवाज़ महत्वपूर्ण है। आपकी सुरक्षा सर्वोपरि है।','A safe digital space to report violence, understand your legal rights, prepare complaints and access the support you deserve.':'हिंसा की शिकायत, कानूनी अधिकारों की जानकारी, शिकायत प्रारूप और सहायता तक पहुँच के लिए एक सुरक्षित डिजिटल स्थान।',
+'Report safely':'सुरक्षित रूप से शिकायत दर्ज करें','Prepare your complaint':'शिकायत तैयार करें','Keep your evidence':'अपने साक्ष्य सुरक्षित रखें','Track what happens':'आगे की स्थिति देखें','Report anonymously or with contact details. You choose each consent separately.':'आप गुमनाम रूप से या संपर्क विवरण सहित शिकायत कर सकती हैं। प्रत्येक सहमति का निर्णय आप अलग से लें।','Build a structured complaint draft. Missing details and unverified legal points are flagged.':'शिकायत का व्यवस्थित प्रारूप तैयार करें। अधूरी जानकारी और अपुष्ट कानूनी बिंदु चिह्नित किए जाते हैं।','Organise screenshots, audio and documents for your complaint.':'शिकायत के लिए स्क्रीनशॉट, ऑडियो और दस्तावेज़ व्यवस्थित करें।','See what Nyaya Sakhi has done, kept separate from police or court action.':'न्याय सखी में दर्ज प्रगति देखें। यह पुलिस या न्यायालय की कार्रवाई से अलग है।','Reporting to Nyaya Sakhi does not register an FIR or an official police complaint.':'न्याय सखी में जानकारी दर्ज करने से FIR या आधिकारिक पुलिस शिकायत दर्ज नहीं होती।',
+'Sambal':'संबल','Samarthya':'सामर्थ्य','Mission Shakti · Sambal':'मिशन शक्ति · संबल','Mission Shakti · Samarthya':'मिशन शक्ति · सामर्थ्य','Safety and security services include One Stop Centres, Women Helpline, Beti Bachao Beti Padhao and Nari Adalat.':'सुरक्षा सेवाओं में वन स्टॉप सेंटर, महिला हेल्पलाइन, बेटी बचाओ बेटी पढ़ाओ और नारी अदालत शामिल हैं।','Empowerment components include Shakti Sadan, Sakhi Niwas (working women’s hostels), PMMVY, Palna and empowerment hubs.':'सशक्तिकरण घटकों में शक्ति सदन, सखी निवास (कामकाजी महिलाओं के छात्रावास), PMMVY, पालना और सशक्तिकरण केंद्र शामिल हैं।','Integrated support may include medical, police, legal, psychological support and temporary shelter. Availability varies by district.':'समेकित सहायता में चिकित्सा, पुलिस, कानूनी और मनोसामाजिक सहायता तथा अस्थायी आश्रय शामिल हो सकते हैं। उपलब्धता जिले के अनुसार अलग हो सकती है।','Supports initiatives to improve women’s safety, such as emergency response, support centres and safer public infrastructure.':'महिलाओं की सुरक्षा बेहतर करने वाली पहलों, जैसे आपातकालीन सेवा, सहायता केंद्र और सुरक्षित सार्वजनिक ढाँचे को सहयोग देता है।','Promotes the value, education and empowerment of girls through coordinated community and government action.':'समन्वित सामुदायिक और सरकारी प्रयासों से बालिकाओं के सम्मान, शिक्षा और सशक्तिकरण को बढ़ावा देता है।','Women can approach the District Legal Services Authority for information on legal aid and assistance.':'महिलाएं कानूनी सहायता और जानकारी के लिए जिला विधिक सेवा प्राधिकरण से संपर्क कर सकती हैं।','Scheme descriptions are summaries. Eligibility, services and local availability should be confirmed with the relevant district or official portal.':'योजनाओं का विवरण संक्षेप में है। पात्रता, सेवाओं और स्थानीय उपलब्धता की पुष्टि संबंधित जिले या आधिकारिक पोर्टल से करें।',
+'Field/Title':'क्षेत्र/परिचय','Key milestone:':'मुख्य उपलब्धि:','Inspirational reflection:':'प्रेरक संदेश:','Why It Matters Today:':'आज इसका महत्व:','The short “Inspiration” lines are original editorial reflections, not quotations attributed to the profiled women.':'संक्षिप्त “प्रेरक संदेश” संपादकीय पंक्तियाँ हैं, प्रोफ़ाइल में दी गई महिलाओं के वास्तविक उद्धरण नहीं।',
+'Solo travel checklist':'अकेले यात्रा की जांच सूची','Personal & travel safety protocols':'व्यक्तिगत एवं यात्रा सुरक्षा उपाय','Digital safety and cyber hygiene':'डिजिटल सुरक्षा और साइबर स्वच्छता','A personal safety alarm can help draw attention.':'व्यक्तिगत सुरक्षा अलार्म से आसपास के लोगों का ध्यान आकर्षित किया जा सकता है।',
+'What happened?':'क्या हुआ?','Choose what feels closest. You can change this later.':'जो विकल्प सबसे उपयुक्त लगे, उसे चुनें। आप इसे बाद में बदल सकती हैं।','If safe, note dates, relationship and any immediate safety needs.':'यदि सुरक्षित हो, तो तारीखें, संबंध और तत्काल सुरक्षा की जरूरत लिखें।','Keep relevant messages and note when and where incidents occurred.':'संबंधित संदेश सुरक्षित रखें और घटना का समय तथा स्थान लिखें।','Preserve original messages, URLs and timestamps; avoid editing originals.':'मूल संदेश, URL और समय सुरक्षित रखें; मूल सामग्री में बदलाव न करें।','Share only what feels safe. You can leave identifying details out.':'केवल वही साझा करें जो सुरक्षित लगे। पहचान बताने वाले विवरण छोड़ सकती हैं।','Your information is stored only on this device.':'आपकी जानकारी केवल इसी डिवाइस पर सहेजी जाती है।','Submitted':'दर्ज किया गया','not started':'शुरू नहीं हुआ','Review the steps below and decide what you would like to do next.':'यह समयरेखा केवल न्याय सखी में दर्ज प्रक्रिया दिखाती है। इसमें पुलिस या न्यायालय की कार्यवाही शामिल नहीं है।','No report with that reference was found on this device.':'इस डिवाइस पर इस संदर्भ संख्या का कोई रिकॉर्ड नहीं मिला।','Select your State or Union Territory':'अपना राज्य या केंद्र शासित प्रदेश चुनें','Women’s Police Helpline':'महिला पुलिस हेल्पलाइन','NCW 24×7 Women Helpline':'राष्ट्रीय महिला आयोग की 24×7 महिला हेल्पलाइन','NCW online complaint':'राष्ट्रीय महिला आयोग में ऑनलाइन शिकायत'
+});
+Object.assign(HI,{
+'Operational One Stop Centres · Sakhi':'संचालित वन स्टॉप सेंटर · सखी','Women Helpline · 181':'महिला हेल्पलाइन · 181','Mahila Police Help Desks in police stations':'पुलिस थानों में महिला सहायता डेस्क','Mission Shakti pillars · Sambal and Samarthya':'मिशन शक्ति के दो स्तंभ · संबल और सामर्थ्य','Working women’s hostels':'कामकाजी महिलाओं के छात्रावास','One Stop Centres · Sakhi':'वन स्टॉप सेंटर · सखी','Nirbhaya Fund':'निर्भया निधि','Beti Bachao Beti Padhao':'बेटी बचाओ बेटी पढ़ाओ','Nari Adalat':'नारी अदालत','Sakhi Niwas':'सखी निवास','Nirbhaya Fund initiatives':'निर्भया निधि की पहलें','National Women’s Commission · 24×7 helpline':'राष्ट्रीय महिला आयोग · 24×7 हेल्पलाइन',
+'The BNS defines offences including assault or criminal force against a woman with intent to outrage modesty (s.74), sexual harassment (s.75), stalking (s.78), voyeurism (s.77), and cruelty by husband or relative (ss.85–86). Which provision applies depends on specific facts; report the facts rather than trying to choose a charge.':'BNS में महिला की गरिमा भंग करने के इरादे से हमला या आपराधिक बल (धारा 74), यौन उत्पीड़न (धारा 75), पीछा करना (धारा 78), ताक-झांक (धारा 77) और पति या रिश्तेदार द्वारा क्रूरता (धारा 85–86) जैसे अपराध शामिल हैं। कौन-सी धारा लागू होती है, यह तथ्यों पर निर्भर है; स्वयं धारा चुनने के बजाय घटना का विवरण दें।','Write down what happened, when, where and who may have witnessed it. Police and prosecutors determine applicable offences.':'क्या हुआ, कब और कहाँ हुआ, तथा कौन गवाह हो सकता है—लिख लें। लागू अपराध का निर्धारण पुलिस और अभियोजन करते हैं।','Ask for the free copy of the recorded information. These procedure protections have statutory wording and exceptions; get local legal help if they are not followed.':'दर्ज सूचना की निःशुल्क प्रति मांगें। प्रक्रिया में वैधानिक शर्तें और अपवाद हैं; उनका पालन न होने पर स्थानीय विधिक सहायता लें।','Electronic and digital records are included within documentary evidence rules. Section 63 sets conditions and a certificate requirement for specified computer outputs tendered as evidence. Preserve original devices and files where possible; keep messages, URLs and dates intact and avoid editing or forwarding in ways that lose context. Admissibility is decided under law in the particular proceeding.':'इलेक्ट्रॉनिक और डिजिटल रिकॉर्ड दस्तावेज़ी साक्ष्य के नियमों में शामिल हैं। धारा 63 कुछ कंप्यूटर आउटपुट के साक्ष्य के रूप में प्रस्तुत होने पर शर्तें और प्रमाणपत्र की आवश्यकता निर्धारित करती है। संभव हो तो मूल उपकरण और फ़ाइल सुरक्षित रखें; संदेश, URL और तारीख जस के तस रखें। साक्ष्य की स्वीकार्यता मामले के कानून के अनुसार तय होती है।','The Act covers physical, sexual, verbal, emotional and economic abuse within a domestic relationship. A Magistrate may grant protection orders, residence orders, monetary relief, temporary custody and compensation; interim or ex parte orders may be available under s.23. An application may be made to a Magistrate under s.12, including with help from a Protection Officer or service provider. The Act does not guarantee a particular order; the court considers the case.':'यह अधिनियम घरेलू संबंध में शारीरिक, यौन, मौखिक, भावनात्मक और आर्थिक दुर्व्यवहार को शामिल करता है। मजिस्ट्रेट संरक्षण, निवास, आर्थिक राहत, अस्थायी अभिरक्षा और मुआवज़े के आदेश दे सकते हैं; धारा 23 के तहत अंतरिम या एकपक्षीय आदेश भी संभव हैं। धारा 12 के तहत मजिस्ट्रेट के समक्ष आवेदन किया जा सकता है, संरक्षण अधिकारी या सेवा प्रदाता की मदद भी ली जा सकती है। कोई विशेष आदेश सुनिश्चित नहीं है; अदालत मामले पर विचार करती है।','You may seek information from a Protection Officer, service provider, police, shelter or medical facility. Legal aid may be available through the DLSA.':'आप संरक्षण अधिकारी, सेवा प्रदाता, पुलिस, आश्रय गृह या चिकित्सा केंद्र से जानकारी ले सकती हैं। DLSA के माध्यम से विधिक सहायता उपलब्ध हो सकती है।','An aggrieved woman may submit a written complaint to the Internal Committee (IC), or to the Local Committee (LC) where the Act provides (including when an IC has not been constituted or the complaint is against the employer). Under s.9, the complaint is ordinarily within three months of the incident or, for a series, within three months of the last incident. The IC/LC may extend this by up to a further three months for recorded reasons if circumstances prevented timely filing. Inquiry and interim relief follow statutory procedures; no outcome is automatic.':'प्रभावित महिला आंतरिक समिति (IC) में लिखित शिकायत दे सकती है। अधिनियम में निर्धारित स्थितियों में स्थानीय समिति (LC) में शिकायत की जा सकती है, जैसे IC गठित न होना या नियोक्ता के विरुद्ध शिकायत। धारा 9 के अनुसार सामान्यतः घटना के तीन महीने के भीतर शिकायत दें; घटनाओं की श्रृंखला में अंतिम घटना से तीन महीने के भीतर। उचित कारण दर्ज कर समिति तीन महीने तक अतिरिक्त समय दे सकती है। जांच और अंतरिम राहत वैधानिक प्रक्रिया के अधीन हैं; कोई परिणाम स्वतः सुनिश्चित नहीं होता।','Keep a dated copy of the complaint and communications. Ask the IC/LC or a lawyer about process and applicable timelines; the committee can explain assistance options.':'शिकायत और संचार की तारीख सहित प्रति रखें। प्रक्रिया और समयसीमा के लिए IC/LC या वकील से पूछें; समिति सहायता के विकल्प बता सकती है।',
+'Pioneer of girls’ education in 19th-century India.':'उन्नीसवीं सदी के भारत में बालिका शिक्षा की अग्रदूत।','Her legacy continues in the fight for equal access to education.':'उनकी विरासत शिक्षा तक समान पहुंच के प्रयासों को प्रेरित करती है।','Led key missile programmes and served as Director General, Aeronautical Systems, DRDO.':'महत्वपूर्ण मिसाइल कार्यक्रमों का नेतृत्व किया और DRDO में एयरोनॉटिकल सिस्टम्स की महानिदेशक रहीं।','She makes women’s leadership in strategic science visible.':'उन्होंने रणनीतिक विज्ञान में महिलाओं के नेतृत्व को पहचान दिलाई।','First woman of Indian origin to travel to space.':'अंतरिक्ष यात्रा करने वाली भारतीय मूल की पहली महिला।','Her journey continues to inspire students in STEM worldwide.':'उनकी यात्रा दुनिया भर के विद्यार्थियों को STEM में प्रेरित करती है।','First woman judge of the Supreme Court of India.':'भारत के सर्वोच्च न्यायालय की पहली महिला न्यायाधीश।','Her appointment widened the path for women in the judiciary.':'उनकी नियुक्ति ने न्यायपालिका में महिलाओं के लिए रास्ता खोला।','Among India’s earliest women doctors; Anandibai Joshi studied Western medicine and Kadambini Ganguly became one of the first practising women physicians.':'पाश्चात्य चिकित्सा में डिग्री पाने वाली भारत की शुरुआती महिलाओं में से एक।','Her story speaks to women entering fields that once excluded them.':'उनकी कहानी उन क्षेत्रों में प्रवेश करने वाली महिलाओं को प्रेरित करती है जहाँ पहले उन्हें अवसर नहीं मिलता था।','First female amputee to climb Mount Everest.':'माउंट एवरेस्ट पर चढ़ने वाली पहली महिला दिव्यांग पर्वतारोही।','Her achievement highlights determination and adaptive strength.':'उनकी उपलब्धि दृढ़ संकल्प और अनुकूलन क्षमता को दर्शाती है।','Among India’s first women fighter pilots to fly solo in a fighter aircraft.':'लड़ाकू विमान अकेले उड़ाने वाली भारत की पहली महिला फाइटर पायलटों में से एक।','She helped make women’s participation in combat aviation tangible.':'उन्होंने लड़ाकू विमानन में महिलाओं की भागीदारी का रास्ता बनाया।','Senior ISRO scientist and mission director for Chandrayaan-2.':'वरिष्ठ ISRO वैज्ञानिक और चंद्रयान-2 की मिशन निदेशक।','Her work shows the breadth of women’s leadership in space science.':'उनका काम अंतरिक्ष विज्ञान में महिलाओं के नेतृत्व की व्यापकता दिखाता है।',
+'“Learning opens doors that prejudice tries to close.”':'“शिक्षा उन दरवाज़ों को खोलती है जिन्हें भेदभाव बंद करना चाहता है।”','“Let curiosity and discipline guide ambitious work.”':'“जिज्ञासा और अनुशासन महत्वाकांक्षी प्रयासों का मार्गदर्शन करें।”','“The path from dream to achievement exists.”':'“सपने से उपलब्धि तक पहुंचने का रास्ता मौजूद है।”','“Public institutions are stronger when opportunity is open.”':'“अवसर सबके लिए खुले हों तो सार्वजनिक संस्थाएं मजबूत होती हैं।”','“Courage can begin with choosing an uncommon path.”':'“साहस की शुरुआत अलग रास्ता चुनने से हो सकती है।”','“A setback does not have to define the summit.”':'“एक बाधा आपकी मंज़िल तय नहीं करती।”','“New frontiers open when someone takes the first flight.”':'“जब कोई पहली उड़ान भरता है, नई सीमाएं खुलती हैं।”','“Patient, precise work can reach beyond the horizon.”':'“धैर्य और सटीकता से किया काम क्षितिज के पार पहुंच सकता है।”',
+'Women in distress; referral to police, OSC, hospitals and legal services as appropriate.':'संकट में महिलाओं को आवश्यकता के अनुसार पुलिस, OSC, अस्पताल और विधिक सेवाओं से जोड़ना।','Immediate police, fire or medical emergency.':'तत्काल पुलिस, अग्निशमन या चिकित्सा आपातकाल।','Urgent reporting of cyber-enabled financial fraud.':'साइबर माध्यम से हुई वित्तीय धोखाधड़ी की शीघ्र सूचना।','Report cybercrime, including women/child related cybercrime.':'महिलाओं और बच्चों के विरुद्ध साइबर अपराध सहित अन्य साइबर अपराध दर्ज करें।','Railway passenger assistance and security information.':'रेलवे यात्री सहायता और सुरक्षा जानकारी।','Legal aid information and state/district legal services contacts.':'विधिक सहायता की जानकारी और राज्य/जिला सेवा संपर्क।','Submit a complaint to the National Commission for Women.':'राष्ट्रीय महिला आयोग में शिकायत दर्ज करें।','Use the official online complaint channel for matters within the Commission’s mandate. It is not an emergency response service.':'आयोग के अधिकार क्षेत्र के विषयों के लिए आधिकारिक ऑनलाइन शिकायत माध्यम का उपयोग करें। यह आपातकालीन सेवा नहीं है।','A state selection here provides a route to official services; it does not identify a specific centre or confirm current capacity. Call 181 or contact your district administration for the nearest operational service.':'यहाँ राज्य चुनने पर आधिकारिक सेवाओं तक पहुंच का मार्ग मिलता है; किसी खास केंद्र या वर्तमान क्षमता की पुष्टि नहीं होती। निकटतम सक्रिय सेवा के लिए 181 पर कॉल करें या जिला प्रशासन से संपर्क करें।',
+'How do I file a Zero FIR?':'Zero FIR कैसे दर्ज करें?','What counts as valid digital evidence?':'मान्य डिजिटल साक्ष्य क्या हो सकता है?','What are my rights under the Domestic Violence Act?':'घरेलू हिंसा अधिनियम के तहत मेरे क्या अधिकार हैं?','How does Nyaya Sakhi keep my report private?':'न्याय सखी मेरी शिकायत को निजी कैसे रखती है?','What happens at a One Stop Centre (Sakhi)?':'वन स्टॉप सेंटर (सखी) में क्या सहायता मिलती है?','Hello. I can share general information about safety, support services and legal rights. What would you like to know?':'नमस्ते। मैं सामान्य जानकारी और इस पोर्टल में उपलब्ध विषय खोजने में मदद कर सकता हूँ। आप क्या जानना चाहेंगी?','Chat cleared. Chat messages are cleared when you leave this page.':'बातचीत साफ़ कर दी गई है। इस पृष्ठ से जाने के बाद संदेश सुरक्षित नहीं रहते।','Typing…':'लिख रहा है…','Copied':'कॉपी किया गया','Text selected ? press Ctrl+C':'पाठ चुनकर Ctrl+C दबाएं','Location unavailable.':'स्थान उपलब्ध नहीं है।','Requesting permission…':'अनुमति मांगी जा रही है…','Location was not shared.':'स्थान साझा नहीं किया गया।','Text selected ? press Ctrl+C':'पाठ चुनकर Ctrl+C दबाएं'
+});
+Object.assign(HI,{
+'Women in distress; referral to police, OSC, hospitals and legal services as appropriate.':'संकट में महिलाओं को आवश्यकता के अनुसार पुलिस, वन स्टॉप सेंटर, अस्पताल और विधिक सेवाओं से जोड़ना।','Integrated support for women affected by violence, including medical, police, legal, counselling and temporary shelter services as available.':'हिंसा से प्रभावित महिलाओं के लिए उपलब्धतानुसार चिकित्सा, पुलिस, कानूनी, परामर्श और अस्थायी आश्रय सहित समेकित सहायता।','Relief and rehabilitation homes for women in difficult circumstances, including survivors of trafficking; referral and availability are locally coordinated.':'कठिन परिस्थितियों में महिलाओं, जिनमें तस्करी से बचाई गई महिलाएं भी शामिल हैं, के लिए राहत और पुनर्वास गृह; रेफ़रल और उपलब्धता स्थानीय स्तर पर समन्वित होती है।','Women are among categories eligible for legal services under the Legal Services Authorities Act. The DLSA can explain the process and connect you to legal aid.':'विधिक सेवा प्राधिकरण अधिनियम के तहत महिलाएं विधिक सेवाओं की पात्र श्रेणी में आती हैं। DLSA प्रक्रिया समझा सकता है और विधिक सहायता से जोड़ सकता है।','Find support':'सहायता खोजें','You can give information about a cognizable offence to a police station regardless of where it occurred (BNSS section 173). This is commonly called a Zero FIR. You should receive a free copy of the recorded information. Whether an offence is cognizable depends on law and the facts.':'संज्ञेय अपराध की सूचना घटना-स्थल की परवाह किए बिना किसी भी पुलिस थाने में दी जा सकती है (BNSS धारा 173); इसे आम तौर पर Zero FIR कहा जाता है। दर्ज सूचना की निःशुल्क प्रति मांगें। अपराध संज्ञेय है या नहीं, यह कानून और तथ्यों पर निर्भर करता है।','Keep original messages, files and devices when safe. Save dates, sender details and full URLs; avoid editing originals. Screenshots may help, but admissibility of electronic records can involve Bharatiya Sakshya Adhiniyam section 63 requirements.':'सुरक्षित हो तो मूल संदेश, फ़ाइल और उपकरण सुरक्षित रखें। तारीख, भेजने वाले का विवरण और पूरे URL सहेजें; मूल सामग्री न बदलें। स्क्रीनशॉट सहायक हो सकते हैं, लेकिन इलेक्ट्रॉनिक रिकॉर्ड की स्वीकार्यता पर भारतीय साक्ष्य अधिनियम की धारा 63 लागू हो सकती है।','The Protection of Women from Domestic Violence Act includes physical, sexual, verbal, emotional and economic abuse. A Magistrate may consider protection, residence, monetary, custody or compensation relief. A Protection Officer, DLSA or lawyer can explain the process.':'घरेलू हिंसा से महिलाओं का संरक्षण अधिनियम में शारीरिक, यौन, मौखिक, भावनात्मक और आर्थिक दुर्व्यवहार शामिल हैं। मजिस्ट्रेट संरक्षण, निवास, आर्थिक राहत, अभिरक्षा या मुआवज़े पर विचार कर सकते हैं। संरक्षण अधिकारी, DLSA या वकील प्रक्रिया समझा सकते हैं।','Sakhi One Stop Centres offer coordinated support for women affected by violence, including access to medical, police, legal, psychological and temporary shelter support as available. Call 181 or ask your district administration for the nearest centre.':'सखी वन स्टॉप सेंटर हिंसा से प्रभावित महिलाओं के लिए उपलब्धतानुसार चिकित्सा, पुलिस, कानूनी, मनोवैज्ञानिक सहायता और अस्थायी आश्रय का समन्वय करते हैं। निकटतम केंद्र के लिए 181 या जिला प्रशासन से संपर्क करें।','Your report is stored in this browser when you choose local storage. It does not send your information to police, support staff or an AI service. Avoid entering identifying details on a shared device.':'आपकी सहमति पर यह रिकॉर्ड इसी ब्राउज़र में सहेजा जाता है। साझा डिवाइस पर पहचान बताने वाले विवरण दर्ज करने से बचें।','It does not send your information to police, support staff or an AI service.':'यह जानकारी पुलिस, सहायता कर्मियों या AI सेवा को नहीं भेजता।','Hello. I can share general information about safety, support services and legal rights. What would you like to know?':'नमस्ते। मैं सामान्य जानकारी साझा करने और पोर्टल में विषय खोजने में मदद कर सकता हूँ। आप क्या जानना चाहेंगी?','If you are in immediate danger, call 112. You can explore the legal information or contact a DLSA for individual guidance.':'तत्काल खतरे में 112 पर कॉल करें। व्यक्तिगत मार्गदर्शन के लिए कानूनी जानकारी देखें या DLSA से संपर्क करें।','If you are in immediate danger, call 112.':'तत्काल खतरे में 112 पर कॉल करें।','Open Report Form':'शिकायत फॉर्म खोलें','Explore Know Your Rights':'कानूनी अधिकार देखें','Open SOS Help':'आपातकालीन सहायता खोलें','Emergency help':'आपातकालीन सहायता','If you can, move to a safer place and contact someone you trust.':'यदि संभव हो, सुरक्षित स्थान पर जाएं और किसी विश्वसनीय व्यक्ति से संपर्क करें।','Copy GPS coordinates':'GPS निर्देशांक कॉपी करें','Requesting location permission…':'स्थान की अनुमति मांगी जा रही है…','Location added on this device. Review it before saving.':'स्थान इस डिवाइस पर जोड़ा गया। सहेजने से पहले जांच लें।','Use the steps that fit your situation. Trust your judgement; personal safety matters more than completing a checklist.':'अपनी परिस्थिति के अनुकूल कदम चुनें। अपने विवेक पर भरोसा करें; सूची पूरी करने से अधिक आपकी सुरक्षा महत्वपूर्ण है।','Local reference number':'स्थानीय संदर्भ नंबर','Find report':'रिकॉर्ड खोजें','What document do you want to prepare?':'आप कौन-सा दस्तावेज़ तैयार करना चाहती हैं?','Which document do you want to prepare?':'आप कौन-सा दस्तावेज़ तैयार करना चाहती हैं?','Police complaint':'पुलिस शिकायत','Information about a cognizable offence (for FIR)':'संज्ञेय अपराध की सूचना (FIR के लिए)','Cybercrime complaint (National Cyber Crime Reporting Portal)':'साइबर अपराध शिकायत (राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल)','Domestic violence application / complaint':'घरेलू हिंसा आवेदन / शिकायत','Workplace sexual harassment complaint':'कार्यस्थल पर यौन उत्पीड़न की शिकायत','Complaint to National Commission for Women':'राष्ट्रीय महिला आयोग में शिकायत','Complaint to State Commission for Women':'राज्य महिला आयोग में शिकायत','Application for legal aid':'विधिक सहायता के लिए आवेदन','Create draft':'प्रारूप बनाएं','Review your draft':'प्रारूप की समीक्षा करें','Copy text':'पाठ कॉपी करें','Copy failed – select the text manually':'कॉपी नहीं हुआ — पाठ चुनकर कॉपी करें','PDF and DOCX download: awaiting integration.':'PDF और DOCX डाउनलोड उपलब्ध नहीं है।','Highlighted text is missing or unverified. Review with a lawyer or legal aid before you submit. Nyaya Sakhi cannot file this for you.':'चिह्नित पाठ अधूरा या अपुष्ट है। जमा करने से पहले वकील या विधिक सहायता से समीक्षा कराएं। न्याय सखी आपकी ओर से शिकायत जमा नहीं कर सकती।',
+'\u0024{q}: call 181 to ask for the nearest One Stop Centre and local Women Helpline pathway. Contact the State Legal Services Authority through NALSA for district legal aid details.':'स्थानीय सहायता के लिए 181 पर निकटतम वन स्टॉप सेंटर की जानकारी लें। जिला विधिक सहायता हेतु NALSA से संपर्क करें।'
+});
+Object.assign(HI,{'Main':'मुख्य नेविगेशन','Nyaya Sakhi home':'न्याय सखी मुख्य पृष्ठ','Decrease text size':'अक्षर छोटे करें','Increase text size':'अक्षर बड़े करें','Reset text size':'अक्षर आकार सामान्य करें','Women Police Helpline':'महिला पुलिस हेल्पलाइन','Railway Security':'रेलवे सुरक्षा','Ambulance':'एम्बुलेंस','National Emergency Response':'राष्ट्रीय आपातकालीन सेवा','Sakhi One Stop Centres':'सखी वन स्टॉप सेंटर','Your safety and dignity matter':'आपकी सुरक्षा और गरिमा महत्वपूर्ण है','Every woman deserves to be heard, supported and safe.':'हर महिला को सुने जाने, सहायता और सुरक्षा का अधिकार है।','A voice can be a first step':'आवाज़ उठाना पहला कदम हो सकता है','Seeking information, support or justice can begin with one safe step.':'जानकारी, सहायता या न्याय की खोज एक सुरक्षित कदम से शुरू हो सकती है।','Support makes change possible':'सहयोग से बदलाव संभव है','Trusted friends, community support and accessible information can help women make informed choices.':'विश्वसनीय मित्र, सामुदायिक सहयोग और सुलभ जानकारी महिलाओं को सोच-समझकर निर्णय लेने में मदद करते हैं।','You deserve to be heard':'आपकी बात सुनी जानी चाहिए','Speaking up looks different for everyone. Choose the steps and support that feel safe for you.':'हर व्यक्ति के लिए आवाज़ उठाने का तरीका अलग होता है। अपने लिए सुरक्षित कदम और सहायता चुनें।','Your pace. Your choice.':'आपकी गति। आपका निर्णय।','You decide what to share and when. Support should respect your choices.':'क्या और कब साझा करना है, यह आप तय करें। सहायता आपके निर्णय का सम्मान करे।','Information can help you choose':'जानकारी निर्णय लेने में मदद करती है','Understanding options can make the next step feel more manageable.':'विकल्प समझने से अगला कदम आसान हो सकता है।','Collective voices call for accountability':'सामूहिक आवाज़ें जवाबदेही की मांग करती हैं','Women and communities continue to demand dignity, safety and fair treatment.':'महिलाएं और समुदाय गरिमा, सुरक्षा और निष्पक्ष व्यवहार की मांग जारी रखते हैं।','Your safety and dignity matter':'आपकी सुरक्षा और गरिमा महत्वपूर्ण है','Administrative services':'प्रशासनिक सेवाएं','Location unavailable.':'स्थान उपलब्ध नहीं है।','Requesting permission…':'अनुमति मांगी जा रही है…','Coordinates copied':'निर्देशांक कॉपी किए गए','Select the highlighted text and copy it':'चिह्नित पाठ चुनें और कॉपी करें','Copy failed – select the text manually':'कॉपी नहीं हुआ — पाठ चुनकर कॉपी करें','Clipboard unavailable. Select and copy this text.':'क्लिपबोर्ड उपलब्ध नहीं है। इस पाठ को चुनकर कॉपी करें।','Clear Chat':'बातचीत साफ़ करें','Open Report Form':'शिकायत फॉर्म खोलें','Explore Know Your Rights':'कानूनी अधिकार देखें','Open SOS Help':'आपातकालीन सहायता खोलें','Copy GPS coordinates':'GPS निर्देशांक कॉपी करें','National Cyber Crime Reporting Portal':'राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल','Report an incident':'घटना दर्ज करें','Prepare a complaint':'शिकायत तैयार करें','In danger right now? Call':'क्या अभी खतरा है? कॉल करें','All emergency help':'सभी आपातकालीन सहायता','Call 181 or contact your district administration for local availability.':'स्थानीय उपलब्धता के लिए 181 या जिला प्रशासन से संपर्क करें।','Every woman deserves to be heard, supported and safe.':'हर महिला को सुने जाने, सहायता और सुरक्षा का अधिकार है।'});
+Object.assign(HI,{
+'Dr. Anandibai Joshi & Dr. Kadambini Ganguly':'डॉ. आनंदीबाई जोशी एवं डॉ. कादम्बिनी गांगुली','Among India’s earliest women doctors; Anandibai Joshi studied Western medicine and Kadambini Ganguly became one of the first practising women physicians.':'भारत की शुरुआती महिला चिकित्सकों में शामिल; आनंदीबाई जोशी ने पाश्चात्य चिकित्सा की पढ़ाई की और कादम्बिनी गांगुली शुरुआती महिला चिकित्सकों में रहीं।','Among India’s earliest women doctors; Anandibai Joshi studied Western medicine and Kadambini Ganguly became one of the first practising women physicians.':'भारत की शुरुआती महिला चिकित्सकों में शामिल; आनंदीबाई जोशी ने पाश्चात्य चिकित्सा की पढ़ाई की और कादम्बिनी गांगुली शुरुआती महिला चिकित्सकों में रहीं।','“Courage can begin with choosing an uncommon path.”':'“साहस की शुरुआत अलग रास्ता चुनने से हो सकती है।”','Her story speaks to women entering fields that once excluded them.':'उनकी कहानी उन क्षेत्रों में आगे बढ़ने वाली महिलाओं को प्रेरित करती है जहाँ पहले उन्हें अवसर नहीं मिलता था।','Bharatiya Nyaya Sanhita (BNS), 2023':'भारतीय न्याय संहिता (BNS), 2023','Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023':'भारतीय नागरिक सुरक्षा संहिता (BNSS), 2023','Bharatiya Sakshya Adhiniyam (BSA), 2023':'भारतीय साक्ष्य अधिनियम (BSA), 2023','Protection of Women from Domestic Violence Act, 2005':'घरेलू हिंसा से महिलाओं का संरक्षण अधिनियम, 2005','Sexual Harassment of Women at Workplace (POSH) Act, 2013':'कार्यस्थल पर महिलाओं का यौन उत्पीड़न अधिनियम (POSH), 2013','Sections 74–79; 85–86; 351':'धाराएं 74–79; 85–86; 351','Sections 173(1)–(2); 176(1); 183(6); 43(5)':'धाराएं 173(1)–(2); 176(1); 183(6); 43(5)','Sections 57; 61–63':'धाराएं 57; 61–63','Sections 3; 12; 17–23':'धाराएं 3; 12; 17–23','Sections 4; 6; 9; 11; 12':'धाराएं 4; 6; 9; 11; 12','Zero FIR':'Zero FIR','FIR':'FIR','Internal Complaints Committee':'आंतरिक शिकायत समिति','Local Committee':'स्थानीय समिति','Domestic & Family':'घरेलू एवं परिवार','Workplace':'कार्यस्थल','Police & FIR':'पुलिस एवं FIR','Digital & Evidence':'डिजिटल एवं साक्ष्य','Copy Summary':'सारांश कॉपी करें','Summary copied':'सारांश कॉपी किया गया','Report a cybercrime at cybercrime.gov.in; call 1930 quickly for financial fraud.':'cybercrime.gov.in पर साइबर अपराध दर्ज करें; वित्तीय धोखाधड़ी की शीघ्र सूचना 1930 पर दें।','Block and report abusive accounts. Preserve full URLs, timestamps and original messages when safe.':'उत्पीड़क खातों को ब्लॉक और रिपोर्ट करें। सुरक्षित हो तो पूरे URL, समय और मूल संदेश सहेजें।','Use a strong screen lock, update the operating system and enable account two-factor authentication.':'मजबूत स्क्रीन लॉक लगाएं, ऑपरेटिंग सिस्टम अपडेट करें और खातों में दो-स्तरीय प्रमाणीकरण चालू करें।','Review location sharing, linked devices, recovery email/number and app permissions.':'स्थान साझा करने, जुड़े उपकरणों, रिकवरी ईमेल/नंबर और ऐप अनुमतियों की समीक्षा करें।','Avoid touching or dismantling a suspected device if you may need authorities to examine it.':'यदि अधिकारियों से जांच कराने की जरूरत हो सकती है, तो संदिग्ध उपकरण को न छुएं और न खोलें।','Notice exits, staffed areas and people who can help.':'निकास, कर्मचारियों वाले स्थान और मदद कर सकने वाले लोगों पर ध्यान दें।','Keep your phone charged and accessible.':'फोन चार्ज रखें और आसानी से पहुंच में रखें।','Open Mission Shakti portal ↗':'मिशन शक्ति पोर्टल खोलें ↗'
+});
+Object.assign(HI,{'Complaint pathways':'शिकायत दर्ज करने के तरीके','Approach any police station and report the facts of a cognizable offence, even if it occurred elsewhere.':'किसी भी पुलिस थाने में जाकर संज्ञेय अपराध के तथ्य बताएं, भले ही घटना कहीं और हुई हो।','Ask the officer to record the information under BNSS section 173 and provide a free copy.':'अधिकारी से BNSS धारा 173 के तहत सूचना दर्ज करने और निःशुल्क प्रति देने को कहें।','For specified offences, a woman officer records the information; special safeguards apply to survivors with disabilities.':'निर्धारित अपराधों में महिला अधिकारी सूचना दर्ज करती हैं; दिव्यांग पीड़ितों के लिए विशेष सुरक्षा उपाय लागू हैं।','e-FIR and online police complaint':'e-FIR और ऑनलाइन पुलिस शिकायत','Use the official police portal for the State/UT where the incident occurred and follow its identity and evidence instructions.':'घटना वाले राज्य/केंद्र शासित प्रदेश के आधिकारिक पुलिस पोर्टल का उपयोग करें और पहचान तथा साक्ष्य संबंधी निर्देशों का पालन करें।','Online reporting options and FIR registration rules vary by State and offence. Keep the acknowledgement and check whether an in-person signature or follow-up is required.':'ऑनलाइन रिपोर्ट और FIR दर्ज करने के नियम राज्य और अपराध के अनुसार अलग हो सकते हैं। पावती सुरक्षित रखें और जांचें कि व्यक्तिगत हस्ताक्षर या आगे की कार्रवाई आवश्यक है या नहीं।','For immediate danger, use 112 or visit a police station.':'तत्काल खतरे में 112 का उपयोग करें या पुलिस थाने जाएं।','NCW complaint and SHe-Box':'NCW शिकायत और SHe-Box','For matters within its mandate, use the':'इसके अधिकार क्षेत्र के मामलों के लिए उपयोग करें','NCW online complaint portal':'NCW ऑनलाइन शिकायत पोर्टल','and keep the acknowledgement number. For workplace sexual harassment, the Ministry of Women and Child Development’s':'और पावती संख्या सुरक्षित रखें। कार्यस्थल पर यौन उत्पीड़न के लिए महिला एवं बाल विकास मंत्रालय का','SHe-Box portal':'SHe-Box पोर्टल','accepts complaints and routes them to the appropriate authority.':'शिकायत स्वीकार कर उचित प्राधिकारी तक पहुंचाता है।'});
+Object.assign(HI,{
+'Dowry Prohibition Act, 1961':'दहेज प्रतिषेध अधिनियम, 1961','Information Technology Act, 2000':'सूचना प्रौद्योगिकी अधिनियम, 2000','Sections 2–4; 6':'धाराएं 2–4; 6','Sections 66E; 67; 67A':'धाराएं 66E; 67; 67A','The Act defines dowry and prohibits giving, taking or demanding dowry. It sets penalties and provides for dowry property to be held for the benefit of the woman. The facts and applicable provisions should be discussed with police or legal aid.':'यह अधिनियम दहेज को परिभाषित करता है तथा दहेज देने, लेने या मांगने पर रोक लगाता है। इसमें दंड का प्रावधान है और दहेज की संपत्ति महिला के हित में रखी जाती है। तथ्यों और लागू प्रावधानों पर पुलिस या विधिक सहायता से बात करें।','Keep a safe record of relevant demands, messages, dates and witnesses. A DLSA or lawyer can explain available remedies.':'संबंधित मांगों, संदेशों, तारीखों और गवाहों का सुरक्षित रिकॉर्ड रखें। DLSA या वकील उपलब्ध उपाय समझा सकते हैं।','Section 66E addresses capturing, publishing or transmitting images of a private area in circumstances violating privacy without consent. Sections 67 and 67A address publication or transmission of obscene and sexually explicit material in electronic form. These provisions do not cover every form of cyberstalking or online abuse; report the conduct and let authorities assess the applicable law.':'धारा 66E सहमति के बिना, निजता का उल्लंघन करने वाली परिस्थितियों में निजी अंगों की तस्वीर लेने, प्रकाशित करने या भेजने से संबंधित है। धाराएं 67 और 67A इलेक्ट्रॉनिक रूप में अश्लील और यौन रूप से स्पष्ट सामग्री के प्रकाशन या प्रसारण से संबंधित हैं। ये धाराएं साइबर पीछा या ऑनलाइन उत्पीड़न के हर रूप को शामिल नहीं करतीं; घटना की सूचना दें और लागू कानून का निर्धारण अधिकारियों पर छोड़ें।','Preserve messages, account details, complete URLs and timestamps when safe. Report at cybercrime.gov.in and contact police for threats or immediate danger.':'सुरक्षित हो तो संदेश, खाते का विवरण, पूरे URL और समय सुरक्षित रखें। cybercrime.gov.in पर रिपोर्ट करें और धमकी या तत्काल खतरे में पुलिस से संपर्क करें।','Review the steps below and decide what you would like to do next.':'नीचे दिए गए चरण देखें और तय करें कि आगे क्या करना है।','Keep your reference number private.':'अपना संदर्भ नंबर निजी रखें।','Keep your reference number private.':'अपना संदर्भ नंबर गोपनीय रखें।','Report saved':'रिकॉर्ड सहेजा गया','evidence ref':'साक्ष्य संदर्भ','Use this to find a service':'सेवा खोजने के लिए उपयोग करें','EV-':'EV-','PDF':'PDF','DOCX':'DOCX','FIR':'FIR','BNS':'BNS','BNSS':'BNSS','POSH':'POSH','SHe-Box':'SHe-Box','SOS':'SOS','NCW':'NCW','DLSA':'DLSA','NALSA':'NALSA','OSC':'OSC','ISRO':'ISRO','DRDO':'DRDO','PMMVY':'PMMVY'
+});
+Object.assign(HI,{
+'If someone grabs you:':'यदि कोई आपको पकड़ ले:','For a wrist hold, keep your balance, turn toward the thumb-side opening, pull your hand through while stepping back, then move toward people or an exit. For a shoulder hold, turn to face the person, protect your head, create distance with open hands and leave. If escape is blocked and force is necessary to get away, qualified training can teach brief defensive actions toward vulnerable areas such as the eyes, nose, throat, groin or knee. Stop once you can escape; use only proportionate force and seek emergency help.':'यदि कोई कलाई पकड़े, संतुलन बनाए रखें, अंगूठे की ओर बने खुले स्थान की दिशा में मुड़ें, पीछे कदम लेते हुए हाथ छुड़ाएं और लोगों या निकास की ओर बढ़ें। कंधा पकड़े जाने पर व्यक्ति की ओर मुड़ें, सिर की रक्षा करें, खुले हाथों से दूरी बनाएं और वहां से निकलें। बचना संभव न हो और निकलने के लिए बल आवश्यक हो, तो योग्य प्रशिक्षण में आंख, नाक, गला, कमर या घुटने जैसे संवेदनशील हिस्सों पर संक्षिप्त रक्षात्मक कार्रवाई सिखाई जा सकती है। निकलने का अवसर मिलते ही रुकें, केवल समानुपातिक बल का प्रयोग करें और आपातकालीन सहायता लें।','India’s greatest minds of women':'भारत की महान महिला विभूतियाँ','Nyaya Sakhi Assistant':'न्याय सखी सहायक','Ask a question…':'अपना प्रश्न लिखें…','How do I file a Zero FIR?':'Zero FIR कैसे दर्ज करें?','What counts as valid digital evidence?':'मान्य डिजिटल साक्ष्य क्या हो सकता है?','What are my rights under the Domestic Violence Act?':'घरेलू हिंसा अधिनियम के तहत मेरे क्या अधिकार हैं?','How does Nyaya Sakhi keep my report private?':'न्याय सखी मेरी शिकायत को निजी कैसे रखती है?','What happens at a One Stop Centre (Sakhi)?':'वन स्टॉप सेंटर (सखी) में क्या सहायता मिलती है?','Supportive information · Demo mode':'सहायक जानकारी','Hello. I can share general information about safety, support services and legal rights. What would you like to know?':'नमस्ते। मैं सुरक्षा, सहायता सेवाओं और कानूनी अधिकारों पर सामान्य जानकारी साझा कर सकता हूँ। आप क्या जानना चाहेंगी?','This report was not sent to authorities or support staff. Keep the reference private.':'अपना संदर्भ नंबर सुरक्षित रखें।','Find report':'रिकॉर्ड खोजें','Language / भाषा':'भाषा / Language','Main navigation':'मुख्य नेविगेशन'
+});
+Object.assign(HI,{'Women whose work expanded what the next generation can imagine and achieve.':'जिनकी उपलब्धियों ने अगली पीढ़ी की कल्पना और संभावनाओं का विस्तार किया।','The short “Inspiration” lines are original editorial reflections, not quotations attributed to the profiled women.':'संक्षिप्त “प्रेरक संदेश” संपादकीय पंक्तियाँ हैं, प्रोफ़ाइल में दी गई महिलाओं के वास्तविक उद्धरण नहीं।','Police':'पुलिस','A safe digital space to report violence, understand your legal rights, prepare complaints and access the support you deserve.':'हिंसा की शिकायत, कानूनी अधिकारों की जानकारी, शिकायत प्रारूप और सहायता तक पहुंच के लिए एक सुरक्षित डिजिटल स्थान।','A public service gateway to safety, legal information and support across India.':'भारत भर में सुरक्षा, कानूनी जानकारी और सहायता तक पहुंच का सार्वजनिक सेवा केंद्र।','Section 173 allows information about a cognizable offence to be given to a police station irrespective of where the offence occurred (often called Zero FIR). A copy of information recorded under s.173(1) must be given forthwith, free of cost. For specified offences against women, the information is recorded by a woman police officer or woman officer. Under s.183(6), a Magistrate must record the statement of the woman against whom specified sexual offences are alleged as soon as the offence is brought to police notice. If she is temporarily or permanently mentally or physically disabled, additional safeguards include recording at her residence or a place of her choice, with an interpreter or special educator as needed, and videography. Section 43(5): except in exceptional circumstances, a woman is not to be arrested after sunset and before sunrise; in exceptional circumstances a woman police officer must make a written report and obtain prior permission from a first-class Magistrate.':'धारा 173 के अनुसार संज्ञेय अपराध की सूचना घटना-स्थल की परवाह किए बिना किसी भी पुलिस थाने में दी जा सकती है (इसे आम तौर पर Zero FIR कहते हैं)। धारा 173(1) के तहत दर्ज सूचना की प्रति तुरंत और निःशुल्क दी जानी चाहिए। महिलाओं के विरुद्ध निर्दिष्ट अपराधों की सूचना महिला पुलिस अधिकारी या महिला अधिकारी दर्ज करती हैं। धारा 183(6) के तहत निर्दिष्ट यौन अपराध की सूचना मिलने पर मजिस्ट्रेट को पीड़ित महिला का बयान दर्ज करना होता है। दिव्यांगता की स्थिति में बयान निवास या पसंद के स्थान पर, जरूरत के अनुसार दुभाषिए या विशेष शिक्षक के साथ और वीडियो रिकॉर्डिंग में दर्ज किया जा सकता है। धारा 43(5) के अनुसार असाधारण परिस्थितियों को छोड़कर महिला को सूर्यास्त के बाद और सूर्योदय से पहले गिरफ्तार नहीं किया जाना चाहिए; अपवाद में महिला पुलिस अधिकारी की लिखित रिपोर्ट और मजिस्ट्रेट की पूर्व अनुमति आवश्यक है।','For specified offences against women, the information is recorded by a woman police officer or woman officer.':'महिलाओं के विरुद्ध निर्दिष्ट अपराधों की सूचना महिला पुलिस अधिकारी या महिला अधिकारी दर्ज करती हैं।','Under s.183(6), a Magistrate must record the statement of the woman against whom specified sexual offences are alleged as soon as the offence is brought to police notice.':'धारा 183(6) के तहत निर्दिष्ट यौन अपराध की सूचना मिलने पर मजिस्ट्रेट को पीड़ित महिला का बयान दर्ज करना होता है।','Right to equality and equal protection':'समानता और समान संरक्षण का अधिकार','Dignity, liberty and protection of life':'गरिमा, स्वतंत्रता और जीवन की सुरक्षा','The Constitution of India guarantees equality before law and equal protection of the laws (Article 14), prohibits discrimination on grounds including sex (Article 15), and protects life and personal liberty (Article 21). The exact remedy depends on the facts and applicable law.':'भारत का संविधान कानून के समक्ष समानता और कानूनों के समान संरक्षण (अनुच्छेद 14) की गारंटी देता है, लिंग सहित कुछ आधारों पर भेदभाव को रोकता है (अनुच्छेद 15), और जीवन तथा व्यक्तिगत स्वतंत्रता की रक्षा करता है (अनुच्छेद 21)। उचित उपाय तथ्यों और लागू कानून पर निर्भर करता है।','A free medical examination may be requested where BNSS provisions apply. Ask for prompt medical care and keep copies of reports when safe.':'जहाँ BNSS के प्रावधान लागू हों, निःशुल्क चिकित्सीय जांच का अनुरोध किया जा सकता है। शीघ्र चिकित्सा सहायता लें और सुरक्षित हो तो रिपोर्ट की प्रतियां रखें।','Women are eligible for free legal services under the Legal Services Authorities Act.':'विधिक सेवा प्राधिकरण अधिनियम के तहत महिलाएं निःशुल्क विधिक सेवाओं की पात्र हैं।'});
+Object.assign(HI,{'Constitutional protections':'संवैधानिक सुरक्षा','Equality, non-discrimination and personal liberty':'समानता, भेदभाव से संरक्षण और व्यक्तिगत स्वतंत्रता','Medical care and examination':'चिकित्सा और जांच','BNSS section 184 sets out medical examination procedures in specified sexual offence investigations. Section 397 requires hospitals to provide immediate first aid or medical treatment without charge to victims of specified offences. Ask for prompt medical care and keep copies of reports when safe.':'BNSS की धारा 184 निर्दिष्ट यौन अपराधों की जांच में चिकित्सीय परीक्षण की प्रक्रिया बताती है। धारा 397 के अनुसार अस्पतालों को निर्दिष्ट अपराधों के पीड़ितों को तत्काल प्राथमिक उपचार या चिकित्सा बिना शुल्क देनी होती है। शीघ्र चिकित्सा लें और सुरक्षित हो तो रिपोर्ट की प्रतियां रखें।','Equality before law':'कानून के समक्ष समानता','Constitution of India':'भारत का संविधान','Article 14':'अनुच्छेद 14','Article 15':'अनुच्छेद 15','Article 21':'अनुच्छेद 21'});
+Object.assign(HI,{'Cyber harassment':'साइबर उत्पीड़न','Workplace harassment (POSH)':'कार्यस्थल पर उत्पीड़न (POSH)','Domestic violence':'घरेलू हिंसा','Local record':'स्थानीय रिकॉर्ड','Not provided':'नहीं दिया गया','Report saved':'रिपोर्ट सहेजी गई','Evidence readiness checklist':'साक्ष्य तैयारी जांच सूची','Reference number:':'संदर्भ संख्या:','Date created:':'दर्ज करने की तिथि:','Incident category:':'घटना की श्रेणी:','Location:':'स्थान:','Consent choices:':'सहमति विकल्प:','Recorded summary:':'दर्ज सारांश:','No file selected':'कोई फ़ाइल नहीं चुनी','Choose a file first.':'पहले एक फ़ाइल चुनें।','Add a short note, if useful':'उपयोगी हो तो संक्षिप्त टिप्पणी लिखें','Optional description':'वैकल्पिक विवरण','Select a file':'फ़ाइल चुनें','Sample location withheld':'नमूना स्थान साझा नहीं किया गया','Sample workplace':'नमूना कार्यस्थल','Not provided':'नहीं दिया गया','Sample summary: repeated unwanted messages were received through a social media account. No real person or incident is represented.':'नमूना सारांश: सोशल मीडिया खाते से बार-बार अनचाहे संदेश प्राप्त हुए। यह किसी वास्तविक व्यक्ति या घटना का विवरण नहीं है।','Sample summary: a workplace concern was recorded for personal organization and preparation of a written complaint.':'नमूना सारांश: लिखित शिकायत तैयार करने और जानकारी व्यवस्थित रखने के लिए कार्यस्थल संबंधी चिंता दर्ज की गई।','Sample summary: an incident note was saved to demonstrate the local tracking layout.':'नमूना सारांश: स्थानीय ट्रैकिंग का उदाहरण दिखाने के लिए घटना का नोट सहेजा गया।','Local record only':'केवल स्थानीय रिकॉर्ड'});
+Object.assign(HI,{'Login':'लॉगिन','Login / लॉगिन':'लॉगिन','Demo login: enter any details to open the portal. Nothing is sent anywhere.':'डेमो लॉगिन: पोर्टल खोलने के लिए कोई भी विवरण भरें। जानकारी कहीं नहीं भेजी जाती।','Name':'नाम','Email':'ईमेल','ID':'आईडी','Passcode':'पासकोड','Enter portal →':'पोर्टल खोलें →','Profile':'प्रोफ़ाइल','Profile image upload':'फ़ोटो अपलोड करें','Age':'आयु','School / College / Work':'स्कूल / कॉलेज / कार्यस्थल','State':'राज्य','City':'शहर','Details are saved on this device.':'जानकारी इसी डिवाइस पर सहेजी जाती है।','Profile saved on this device.':'प्रोफ़ाइल इसी डिवाइस पर सहेजी गई।','Quick details':'त्वरित जानकारी','Emergency helplines':'आपातकालीन हेल्पलाइन','Saved reference IDs':'सहेजे गए संदर्भ नंबर','No saved references yet':'अभी कोई संदर्भ नंबर नहीं है','Safety reminders':'सुरक्षा स्मरण','Share details only when it feels safe.':'जानकारी तभी साझा करें जब आप सुरक्षित महसूस करें।','Call 112 in an immediate emergency.':'तत्काल आपात स्थिति में 112 पर कॉल करें।','Local summary':'स्थानीय सारांश','Reports saved on this device':'इस डिवाइस पर सहेजी गई रिपोर्ट','Quick exit':'त्वरित निकास','English':'अंग्रेज़ी','Scholarships & Benefits for Women':'महिलाओं के लिए छात्रवृत्तियाँ एवं लाभ','Education, safety, maternity and livelihood schemes. Eligibility, amounts and dates can change; confirm details on the official portal before applying.':'शिक्षा, सुरक्षा, मातृत्व और आजीविका की योजनाएँ। पात्रता, राशि और तिथियाँ बदल सकती हैं; आवेदन से पहले आधिकारिक पोर्टल पर पुष्टि करें।','Official information ↗':'आधिकारिक जानकारी ↗','Education & social reform':'शिक्षा एवं सामाजिक सुधार','Science & defence':'विज्ञान एवं रक्षा','Space & engineering':'अंतरिक्ष एवं अभियांत्रिकी','Law & public service':'विधि एवं लोक सेवा','Sport':'खेल','Space science':'अंतरिक्ष विज्ञान','Milestone:':'उपलब्धि:','Why it matters today:':'आज इसका महत्व:','Pioneer of girls’ education in 19th-century India.':'19वीं सदी के भारत में बालिका शिक्षा की अग्रदूत।','Led key missile programmes and served as Director General, Aeronautical Systems, DRDO.':'प्रमुख मिसाइल कार्यक्रमों का नेतृत्व किया और DRDO में एयरोनॉटिकल सिस्टम्स की महानिदेशक रहीं।','First woman of Indian origin to travel to space.':'अंतरिक्ष यात्रा करने वाली भारतीय मूल की पहली महिला।','First woman judge of the Supreme Court of India.':'भारत के सर्वोच्च न्यायालय की पहली महिला न्यायाधीश।','First female amputee to climb Mount Everest.':'माउंट एवरेस्ट पर चढ़ने वाली पहली महिला दिव्यांग पर्वतारोही।','Senior ISRO scientist and mission director for Chandrayaan-2.':'वरिष्ठ ISRO वैज्ञानिक और चंद्रयान-2 की मिशन निदेशक।','Her legacy continues in the fight for equal access to education.':'उनकी विरासत शिक्षा तक समान पहुँच के संघर्ष को प्रेरित करती है।','She makes women’s leadership in strategic science visible.':'उन्होंने रणनीतिक विज्ञान में महिलाओं के नेतृत्व को पहचान दिलाई।','Her journey continues to inspire students in STEM worldwide.':'उनकी यात्रा दुनिया भर के STEM विद्यार्थियों को प्रेरित करती है।','Her appointment widened the path for women in the judiciary.':'उनकी नियुक्ति ने न्यायपालिका में महिलाओं के लिए रास्ता खोला।','Her achievement highlights determination and adaptive strength.':'उनकी उपलब्धि दृढ़ता और अनुकूलन क्षमता को दर्शाती है।','Her work shows the breadth of women’s leadership in space science.':'उनका काम अंतरिक्ष विज्ञान में महिलाओं के नेतृत्व की व्यापकता दिखाता है।','“Learning opens doors that prejudice tries to close.”':'“शिक्षा उन दरवाज़ों को खोलती है जिन्हें पूर्वाग्रह बंद करना चाहता है।”','“Let curiosity and discipline guide ambitious work.”':'“जिज्ञासा और अनुशासन महत्वाकांक्षी कार्य का मार्गदर्शन करें।”','“The path from dream to achievement exists.”':'“सपने से उपलब्धि तक का रास्ता मौजूद है।”','“Public institutions are stronger when opportunity is open.”':'“अवसर सबके लिए खुले हों तो सार्वजनिक संस्थान मजबूत होते हैं।”','“A setback does not have to define the summit.”':'“एक बाधा आपकी मंज़िल तय नहीं करती।”','“Patient, precise work can reach beyond the horizon.”':'“धैर्य और सटीकता से किया गया काम क्षितिज के पार पहुँच सकता है।”','Women whose work expanded what the next generation can imagine and achieve.':'जिन महिलाओं के कार्य ने अगली पीढ़ी की कल्पना और उपलब्धियों की सीमाएँ बढ़ाईं।','The short “Inspiration” lines are original editorial reflections, not quotations attributed to the profiled women.':'“प्रेरणा” की पंक्तियाँ संपादकीय रूप से लिखी गई हैं; इन्हें संबंधित महिलाओं के उद्धरण न मानें।','Indian news story':'भारतीय समाचार','From the project':'परियोजना से','Read Full Story ↗':'पूरी कहानी पढ़ें ↗','Take your first step →':'अपना पहला कदम उठाएँ →','Illustrative project image':'परियोजना का उदाहरणात्मक चित्र'});
+Object.assign(HI,{'Create your profile':'अपनी प्रोफ़ाइल बनाएँ','Reports':'रिपोर्टें'});
+let activeLanguage='en';try{activeLanguage=localStorage.getItem('ns_language')==='hi'?'hi':'en'}catch(e){}
+function trText(text){const raw=text.trim();if(!raw)return text;if(activeLanguage==='en')return text;let value=HI[raw];const route=raw.match(/^(.+): call 181 to ask for the nearest One Stop Centre and local Women Helpline pathway\. Contact the State Legal Services Authority through NALSA for district legal aid details\.$/i);if(route)value=`${HI[route[1]]||route[1]}: निकटतम वन स्टॉप सेंटर और स्थानीय महिला हेल्पलाइन की जानकारी के लिए 181 पर कॉल करें। जिला विधिक सहायता के लिए NALSA के माध्यम से राज्य विधिक सेवा प्राधिकरण से संपर्क करें।`;const submitted=raw.match(/^Submitted (.+)$/);if(submitted)value=`दर्ज किया गया: ${submitted[1]}`;const file=raw.match(/^(\d+) KB · evidence ref (EV-\d+) · added (.+)$/i);if(file)value=`${file[1]} KB · साक्ष्य संदर्भ ${file[2]} · जोड़ा गया ${file[3]}`;const review=raw.match(/^Type: (.*?)\. Date\/time: (.*?)\. Place: (.*?)\. Immediate danger: (yes|no)\. Ongoing: (yes|no)\. Contact: (.*?)\. Story: ([\s\S]*)$/);if(review)value=`प्रकार: ${HI[review[1]]||review[1]}। तारीख/समय: ${review[2]}। स्थान: ${review[3]}। तत्काल खतरा: ${review[4]==='yes'?'हाँ':'नहीं'}। घटना जारी: ${review[5]==='yes'?'हाँ':'नहीं'}। संपर्क: ${HI[review[6]]||review[6]}। विवरण: ${review[7]}`;if(!value)return text;return text.replace(raw,value)}
+function translatePage(){document.documentElement.lang=activeLanguage;document.title=activeLanguage==='hi'?'न्याय सखी — राष्ट्रीय महिला सुरक्षा पोर्टल':'Nyaya Sakhi – National Women Safety Portal';const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=walk.nextNode()){if(!n.__sourceText)n.__sourceText=n.nodeValue;const next=trText(n.__sourceText);if(n.nodeValue!==next)n.nodeValue=next}document.querySelectorAll('[placeholder],[aria-label],[title]').forEach(el=>{for(const a of ['placeholder','aria-label','title'])if(el.hasAttribute(a)){const sourceAttr='data-original-'+a;if(!el.hasAttribute(sourceAttr))el.setAttribute(sourceAttr,el.getAttribute(a));const original=el.getAttribute(sourceAttr);const next=activeLanguage==='hi'?(HI[original]||original):original;if(el.getAttribute(a)!==next)el.setAttribute(a,next)}})}
+function setLanguage(lang){activeLanguage=lang==='hi'?'hi':'en';try{localStorage.setItem('ns_language',activeLanguage)}catch(e){}document.documentElement.lang=activeLanguage;$('#lang').value=activeLanguage;$('#entryLang').value=activeLanguage;route();translatePage()}
+let sosReturnFocus=null;function openSOS(trigger){sosReturnFocus=document.activeElement===document.body?(trigger||$('#sosFab')):document.activeElement;document.body.classList.add('sos-open');$('#closeSos')?.focus()}function closeSOS(){document.body.classList.remove('sos-open');sosReturnFocus?.focus()}
+function addSOS(){if($('#sosFab'))return;const b=document.createElement('button');b.id='sosFab';b.className='sos-fab';b.innerHTML='SOS <span>Emergency help</span>';b.setAttribute('aria-haspopup','dialog');b.onclick=()=>openSOS(b);document.body.append(b);const d=document.createElement('div');d.id='sosDrawer';d.className='sos-backdrop';d.innerHTML=`<section class="sos-drawer" role="dialog" aria-modal="true" aria-labelledby="sosTitle"><button class="close" id="closeSos" aria-label="Close emergency help">×</button><h2 id="sosTitle">Emergency help</h2><p>If you can, move to a safer place and contact someone you trust.</p><div class="grid">${[['112','National Emergency Response'],['181','Women Helpline'],['1091','Women Police Helpline'],['1930','Cybercrime Helpline'],['139','Railway Security'],['108','Ambulance'],['7827-170-170','NCW 24×7 Women Helpline']].map(([n,t])=>`<div class="card"><a class="tel" href="tel:${n}">${n}</a><p>${t}</p><button class="btn alt copyNum" data-num="${n}">Copy Number</button></div>`).join('')}</div><p><a href="https://cybercrime.gov.in" target="_blank" rel="noopener">National Cyber Crime Reporting Portal</a> · <a href="https://ncw.gov.in" target="_blank" rel="noopener">National Commission for Women</a></p><p>Sakhi One Stop Centres provide coordinated support. DLSA can explain legal aid options.</p><button id="sosGPS" class="btn alt">Copy GPS coordinates</button> <span id="sosGpsMsg" aria-live="polite"></span><p><button class="exit" id="sosExit">Quick Exit</button></p></section>`;document.body.append(d);d.onclick=e=>{if(e.target===d||e.target.id==='closeSos')document.body.classList.remove('sos-open');if(e.target.id==='sosExit')location.replace('https://www.weather.com');if(e.target.id==='sosGPS'){if(!navigator.geolocation){$('#sosGpsMsg').textContent=' Location unavailable.';return}navigator.geolocation.getCurrentPosition(async p=>{const v=`${p.coords.latitude.toFixed(6)}, ${p.coords.longitude.toFixed(6)}`;try{await copyText(v);$('#sosGpsMsg').textContent=' Coordinates copied'}catch{$('#sosGpsMsg').textContent=' '+v}},()=>$('#sosGpsMsg').textContent=' Location was not shared.')};const c=e.target.closest('.copyNum');if(c)copyText(c.dataset.num).then(()=>c.textContent='Copied').catch(()=>c.textContent='Text selected ? press Ctrl+C')};let escapeCount=0,escapeTimer=null;addEventListener('keydown',e=>{if(e.key==='Escape'){escapeCount++;clearTimeout(escapeTimer);escapeTimer=setTimeout(()=>escapeCount=0,1200);if(escapeCount>=2){escapeCount=0;location.replace('https://www.google.com')}}closeSOS();if(e.key==='Tab'&&document.body.classList.contains('sos-open')){const f=[...d.querySelectorAll('a,button,[tabindex]:not([tabindex="-1"])')].filter(x=>!x.disabled),first=f[0],last=f[f.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}})}
+function route(){const h=(location.hash||'#home').slice(1),k=P[h]?h:'home';if(k!=='home')clearInterval(carouselTimer);app.innerHTML=P[k]();if(k==='rights')app.querySelector('section')?.insertAdjacentHTML('beforeend',RIGHTS_GUIDE+RIGHTS_EXTRA);P[k].init&&P[k].init();$('#nav').innerHTML=NAV.map(n=>`<a href="#${n[0]}"${n[0]==k?' aria-current="page"':''}>${n[1]}</a>`).join('');addSOS();translatePage();window.scrollTo(0,0)}
+let demoUnlocked=false;
+$('#entryGate').hidden=demoUnlocked;$('#relogin').hidden=!demoUnlocked;if(!demoUnlocked)document.body.classList.add('gate-open');
+async function unlockDemo(){const email=$('#loginEmail').value.trim();const password=$('#loginPass').value;if(!email||!password){$('#loginHint').textContent='Enter your registered email and password.';return}try{const response=await fetch('/api/auth?action=login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,password})});const data=await response.json();if(!response.ok){$('#loginHint').textContent=data.error||'Login could not be completed.';return}demoUnlocked=true;$('#entryGate').hidden=true;$('#relogin').hidden=false;$('#relogin').textContent='Logout';document.body.classList.remove('gate-open');if(location.hash!=='#home')location.hash='#home';document.querySelector('header').scrollIntoView({behavior:'smooth'});$('#app').focus()}catch(error){$('#loginHint').textContent='Server login is unavailable. Please try again.'}}
+$('#enterPortal').addEventListener('click',unlockDemo);$('#relogin').onclick=()=>{demoUnlocked=false;$('#entryGate').hidden=false;document.body.classList.add('gate-open');$('#entryGate').scrollTop=0;$('#loginName').focus()};
+const registerButton=document.createElement('button');registerButton.type='button';registerButton.className='btn alt';registerButton.textContent='Create account';$('#enterPortal').insertAdjacentElement('afterend',registerButton);registerButton.onclick=async()=>{const fullName=$('#loginName').value.trim(),email=$('#loginEmail').value.trim(),password=$('#loginPass').value;if(!fullName||!email||!password){$('#loginHint').textContent='Enter name, email and password to create an account.';return}try{const response=await fetch('/api/auth?action=register',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({fullName,email,password})});const data=await response.json();$('#loginHint').textContent=data.error||data.message;if(response.ok)$('#loginPass').value='' }catch(error){$('#loginHint').textContent='Registration could not be completed.'}};
+$('#lang').onchange=e=>setLanguage(e.target.value);$('#entryLang').onchange=e=>setLanguage(e.target.value);$('#lang').value=activeLanguage;$('#entryLang').value=activeLanguage;
+$('#exit').onclick=()=>{location.replace('https://www.weather.com')};
+
+(() => {
+  const accessToken = () => sessionStorage.getItem('ns_complaint_access') || '';
+  const accessHeaders = () => {
+    const token = accessToken();
+    return token ? { 'x-ns-access-token': token } : {};
+  };
+  const responseJson = async response => {
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(data.error || 'The request could not be completed.');
+    return data;
+  };
+
+  const originalHome = P.home;
+  const originalHomeInit = P.home.init;
+  P.home = () => originalHome().replace(
+    /<h1>[^<]*<\/h1>/,
+    '<h1>Your voice matters. Your safety comes first.</h1>'
+  );
+  P.home.init = originalHomeInit;
+
+  P.profile = () => {
+    const hindi = activeLanguage === 'hi';
+    return `<section><h2>${hindi ? 'प्रोफ़ाइल' : 'Profile'}</h2><p>${hindi ? 'आपकी प्रोफ़ाइल जानकारी आपके निजी खाते में सहेजी जाती है।' : 'Your profile details are saved to your private account.'}</p><div class="profile-layout"><form id="profileForm" class="card"><img id="profilePhotoPreview" class="profile-photo" alt="${hindi ? 'प्रोफ़ाइल फ़ोटो का पूर्वावलोकन' : 'Profile photo preview'}"><label>${hindi ? 'फ़ोटो का पूर्वावलोकन (सहेजा नहीं जाएगा)' : 'Profile photo preview (not saved)'}<input id="profilePhoto" type="file" accept="image/*"></label><label>${hindi ? 'नाम' : 'Name'}<input name="name" autocomplete="name"></label><label>${hindi ? 'आयु' : 'Age'}<input name="age" type="number" min="1" max="120"></label><label>${hindi ? 'स्कूल / कॉलेज / कार्यस्थल' : 'School / College / Work'}<input name="institution"></label><div class="grid"><label>${hindi ? 'राज्य' : 'State'}<input name="state"></label><label>${hindi ? 'शहर' : 'City'}<input name="city"></label></div><p id="profileSaved" class="small" aria-live="polite">${hindi ? 'जानकारी लोड हो रही है…' : 'Loading profile…'}</p><button type="submit" class="btn">${hindi ? 'प्रोफ़ाइल सहेजें' : 'Save profile'}</button></form><aside class="card profile-side"><h3>${hindi ? 'त्वरित सहायता और जानकारी' : 'Quick details'}</h3><h4>${hindi ? 'आपातकालीन हेल्पलाइन' : 'Emergency helplines'}</h4><p><a href="tel:112">112</a> · <a href="tel:181">181</a> · <a href="tel:1930">1930</a></p><h4>${hindi ? 'आपकी दर्ज शिकायतें' : 'Your submitted complaints'}</h4><ul id="profileRefs"><li>${hindi ? 'लोड हो रहा है…' : 'Loading…'}</li></ul><h4>${hindi ? 'सुरक्षा स्मरण' : 'Safety reminders'}</h4><ul><li>${hindi ? 'यदि सुरक्षित न लगे तो जानकारी साझा न करें।' : 'Share details only when it feels safe.'}</li><li>${hindi ? 'तत्काल खतरे में 112 पर कॉल करें।' : 'Call 112 in an immediate emergency.'}</li></ul></aside></div></section>`;
+  };
+
+  P.profile.init = async () => {
+    const form = $('#profileForm');
+    const status = $('#profileSaved');
+    const photo = $('#profilePhoto');
+    try {
+      const data = await responseJson(await fetch('/api/profile'));
+      for (const [key, value] of Object.entries(data.profile || {})) {
+        const field = form.elements.namedItem(key);
+        if (field) field.value = value;
+      }
+      status.textContent = 'Profile loaded from your private account.';
+    } catch (error) {
+      status.textContent = error.message || 'Profile could not be loaded.';
+    }
+    form.onsubmit = async event => {
+      event.preventDefault();
+      const profile = {};
+      for (const key of ['name', 'age', 'institution', 'state', 'city']) {
+        profile[key] = form.elements.namedItem(key).value;
+      }
+      status.textContent = 'Saving…';
+      try {
+        const data = await responseJson(await fetch('/api/profile', {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(profile)
+        }));
+        status.textContent = 'Profile saved securely to your account.';
+        for (const [key, value] of Object.entries(data.profile || {})) {
+          const field = form.elements.namedItem(key);
+          if (field) field.value = value;
+        }
+      } catch (error) {
+        status.textContent = error.message || 'Profile could not be saved.';
+      }
+    };
+    let previewUrl = '';
+    photo.onchange = () => {
+      const file = photo.files && photo.files[0];
+      if (!file) return;
+      if (previewUrl) URL.revokeObjectURL(previewUrl);
+      previewUrl = URL.createObjectURL(file);
+      $('#profilePhotoPreview').src = previewUrl;
+    };
+    try {
+      const data = await responseJson(await fetch('/api/complaints?history=true'));
+      const refs = $('#profileRefs');
+      refs.innerHTML = '';
+      for (const item of data.complaints || []) {
+        const entry = document.createElement('li');
+        const link = document.createElement('a');
+        link.href = '#track';
+        link.dataset.profileRef = item.tracking_id;
+        link.textContent = `${item.tracking_id} · ${item.status}`;
+        entry.append(link);
+        refs.append(entry);
+      }
+      if (!refs.children.length) refs.textContent = 'No submitted complaints yet.';
+      refs.onclick = event => {
+        const link = event.target.closest('[data-profile-ref]');
+        if (!link) return;
+        sessionStorage.setItem('ns_track_ref', link.dataset.profileRef);
+      };
+    } catch (error) {
+      $('#profileRefs').textContent = error.message || 'Complaints could not be loaded.';
+    }
+  };
+
+  const originalTrack = P.track;
+  P.track = () => originalTrack()
+    .replace('Select a sample reference below to preview the record layout.', 'Enter your tracking ID, or select one of your submitted complaints below.')
+    .replace('नमूना रिकॉर्ड देखने के लिए नीचे दिए गए संदर्भ चुनें।', 'अपनी शिकायत का संदर्भ दर्ज करें या अपने खाते से कोई दर्ज शिकायत चुनें।');
+
+  P.track.init = () => {
+    const headers = accessHeaders();
+    const render = (reference, data) => {
+      const output = $('#tout');
+      if (!output) return;
+      const complaint = data.complaint;
+      sessionStorage.setItem('ns_complaint_id', complaint.id);
+      const history = data.history || [];
+      const when = complaint.incident_date
+        ? new Date(complaint.incident_date).toLocaleString(activeLanguage === 'hi' ? 'hi-IN' : 'en-IN')
+        : 'Not provided';
+      const timeline = history.length
+        ? `<ol>${history.map(item => `<li><b>${esc(item.new_status)}</b> · ${esc(new Date(item.created_at).toLocaleString(activeLanguage === 'hi' ? 'hi-IN' : 'en-IN'))}${item.remarks ? `<p>${esc(item.remarks)}</p>` : ''}</li>`).join('')}</ol>`
+        : '<p>No status changes recorded yet.</p>';
+      output.innerHTML = `<div class="card"><h3>Nyaya Sakhi record: ${esc(reference)}</h3><p><b>Status:</b> ${esc(complaint.status)}</p><p><b>Date:</b> ${esc(when)}</p><p><b>Category:</b> ${esc(complaint.incident_type)}</p><p><b>Location:</b> ${esc(complaint.location || 'Not provided')}</p><p><b>Summary:</b><br>${esc(complaint.description)}</p><h3>Nyaya Sakhi status history</h3>${timeline}<p class="small">This is a Nyaya Sakhi record only; it is not an official police or government status.</p></div>`;
+    };
+    const lookup = async reference => {
+      const output = $('#tout');
+      if (!output) return;
+      const value = reference.trim().toUpperCase();
+      if (!value) {
+        output.textContent = 'Enter your tracking ID.';
+        return;
+      }
+      try {
+        const data = await responseJson(await fetch(`/api/complaints?trackingId=${encodeURIComponent(value)}`, { headers }));
+        if (!output.isConnected) return;
+        $('#tr').value = value;
+        render(value, data);
+      } catch (error) {
+        if (!output.isConnected) return;
+        output.innerHTML = `<div class="card"><p>${esc(error.message || 'No matching complaint was found.')}</p><p>Sign in to the account that submitted it. Guest tracking requires the private access token provided at submission.</p></div>`;
+      }
+    };
+    $('#tb').onclick = () => lookup($('#tr').value);
+    $('#tr').addEventListener('keydown', event => {
+      if (event.key === 'Enter') lookup($('#tr').value);
+    });
+    $('#trackChips').innerHTML = '';
+    $('#trackChips').onclick = event => {
+      const button = event.target.closest('[data-ref]');
+      if (button) lookup(button.dataset.ref);
+    };
+    const initial = sessionStorage.getItem('ns_track_ref');
+    if (initial) {
+      $('#tr').value = initial;
+      lookup(initial);
+    }
+    fetch('/api/complaints?history=true')
+      .then(responseJson)
+      .then(data => {
+        const chips = $('#trackChips');
+        if (!chips) return;
+        for (const item of data.complaints || []) {
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.className = 'track-chip';
+          button.dataset.ref = item.tracking_id;
+          button.textContent = `${item.tracking_id} · ${item.incident_type} · ${item.status}`;
+          chips.append(button);
+        }
+      })
+      .catch(() => {
+        const hint = $('#trackHint');
+        if (hint) hint.textContent = 'Sign in to load complaints submitted from your account.';
+      });
+  };
+
+  const originalReport = P.report;
+  const originalReportInit = P.report.init;
+  P.report = () => originalReport()
+    .replace('Locally Auto-Saved', 'Draft not saved yet')
+    .replace('Only local storage consent is required to create a saved reference.', 'Secure account storage consent is required. This is not sent to police or government authorities.')
+    .replace('Store report locally (required to save)', 'Store this complaint securely in my Nyaya Sakhi account')
+    .replace('The report is saved only in this browser’s local storage. Clearing browser data may remove it.', 'Required to submit and track the report. It is not sent to police or government authorities.')
+    .replace('<details><summary>Review report summary</summary>', '<label class="consent-card"><input type="checkbox" id="excludeName"><span><b>Keep my account name out of complaint details</b><small>Your account remains linked privately so you can track the complaint.</small></span></label><details><summary>Review report summary</summary>');
+
+  P.report.init = () => {
+    originalReportInit();
+    const draftStatus = $('#saved');
+    if (draftStatus) draftStatus.textContent = 'Draft not saved';
+    const submit = $('#next').onclick;
+    $('#next').onclick = async event => {
+      if (!$('#s3').hidden) {
+        const originalFetch = window.fetch;
+        window.fetch = (input, init = {}) => {
+          if (String(input).includes('/api/complaints') && init.method === 'POST' && typeof init.body === 'string') {
+            const body = JSON.parse(init.body);
+            body.immediateDanger = $('#danger').classList.contains('selected');
+            body.ongoing = $('#ongoing').classList.contains('selected');
+            body.contactMethod = $('#comm').value;
+            body.contactDetails = $('#cont')?.value.trim() || '';
+            body.safeContactHours = $('#hours')?.value.trim() || '';
+            body.codeWord = $('#codeword')?.value.trim() || '';
+            body.consentPreferences = {
+              secureStorage: $('#c1').checked,
+              excludeAccountName: $('#excludeName').checked
+            };
+            init = { ...init, body: JSON.stringify(body) };
+          }
+          return originalFetch(input, init);
+        };
+        try {
+          await submit(event);
+        } finally {
+          window.fetch = originalFetch;
+        }
+      } else {
+        await submit(event);
+      }
+      if ($('#rf').hidden) {
+        sessionStorage.setItem('ns_track_ref', $('#out b')?.textContent || '');
+      }
+    };
+  };
+
+  const originalEvidence = P.evidence;
+  P.evidence = () => originalEvidence().replace(
+    'accept="image/*,audio/*,video/*,.pdf,.doc,.docx,.txt"',
+    'accept="application/pdf,image/jpeg,image/png,.pdf,.jpg,.jpeg,.png"'
+  );
+  P.evidence.init = () => {
+    const complaintId = sessionStorage.getItem('ns_complaint_id') || '';
+    const headers = accessHeaders();
+    const evidenceRows = $('#evidenceRows');
+    const evidenceEmpty = $('#evidenceEmpty');
+    const evidenceMessage = $('#evidenceMsg');
+    let files = [];
+    const categories = {
+      digital: tt('digital'),
+      medical: tt('medical'),
+      audio: tt('audio'),
+      official: tt('official'),
+      witness: tt('witness')
+    };
+    const checklist = ['cyberCase', 'domesticCase', 'workCase'];
+    const renderChecklist = () => {
+      $('#readinessCards').innerHTML = checklist.map(key => `<article class="card readiness-card"><h3>${tt(key)}</h3>${(activeLanguage === 'hi' ? checklistHi[key] : checklistData[key]).map(([title, detail], index) => `<label class="checklist-item"><input type="checkbox" data-check="${key}-${index}"><span><b>${title}</b><br><small>${detail}</small></span></label>`).join('')}</article>`).join('');
+    };
+    const loadFiles = async () => {
+      if (!complaintId) {
+        $('#evidenceEmpty').textContent = 'Submit a complaint before attaching evidence.';
+        return;
+      }
+      try {
+        const data = await responseJson(await fetch(`/api/evidence?complaintId=${encodeURIComponent(complaintId)}`, { headers }));
+        if (!evidenceRows.isConnected || !evidenceEmpty.isConnected) return;
+        files = data.files || [];
+        evidenceRows.innerHTML = files.map(file => `<tr><td>${esc(file.original_filename)}</td><td>${esc(categories[file.evidence_category] || file.evidence_category || '—')}</td><td>${esc(file.captured_at || '—')}</td><td>${esc(file.description || '—')}</td><td><button class="btn alt" type="button" data-evidence-id="${esc(file.id)}">Download</button></td></tr>`).join('');
+        evidenceEmpty.textContent = files.length ? 'Evidence is private. Downloads are short-lived and authorization-checked.' : 'No evidence uploaded yet.';
+      } catch (error) {
+        if (evidenceEmpty.isConnected) evidenceEmpty.textContent = error.message || 'Evidence list could not be loaded.';
+      }
+    };
+    renderChecklist();
+    loadFiles();
+    $('#fi').onchange = () => {
+      $('#selectedEvidenceName').textContent = $('#fi').files[0]?.name || 'No file selected';
+    };
+    $('#addEvidence').onclick = async () => {
+      const file = $('#fi').files[0];
+      if (!file) {
+        $('#evidenceMsg').textContent = 'Choose a file first.';
+        return;
+      }
+      if (!complaintId) {
+        $('#evidenceMsg').textContent = 'Submit a complaint before uploading evidence.';
+        return;
+      }
+      if (!['application/pdf', 'image/jpeg', 'image/png'].includes(file.type)) {
+        $('#evidenceMsg').textContent = 'Only PDF, JPG and PNG files are accepted.';
+        return;
+      }
+      if (file.size < 1 || file.size > 10 * 1024 * 1024) {
+        $('#evidenceMsg').textContent = 'Evidence must be under 10 MB.';
+        return;
+      }
+      const button = $('#addEvidence');
+      button.disabled = true;
+      try {
+        const prepared = await responseJson(await fetch('/api/evidence', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', ...headers },
+          body: JSON.stringify({
+            complaintId,
+            filename: file.name,
+            mimeType: file.type,
+            size: file.size,
+            category: $('#evCategory').value,
+            capturedAt: $('#evDate').value || null,
+            description: $('#evDescription').value.trim()
+          })
+        }));
+        const form = new FormData();
+        form.append('file', file, file.name);
+        await responseJson(await fetch(`/api/evidence-upload?evidenceId=${encodeURIComponent(prepared.evidenceId)}&filename=${encodeURIComponent(file.name)}`, {
+          method: 'POST',
+          headers,
+          body: form
+        }));
+        $('#evidenceMsg').textContent = 'Evidence uploaded to private storage.';
+        $('#fi').value = '';
+        $('#evDescription').value = '';
+        $('#selectedEvidenceName').textContent = 'No file selected';
+        await loadFiles();
+      } catch (error) {
+        if (evidenceMessage.isConnected) evidenceMessage.textContent = error.message || 'Evidence upload could not be completed.';
+      } finally {
+        if (button.isConnected) button.disabled = false;
+      }
+    };
+    evidenceRows.onclick = async event => {
+      const button = event.target.closest('[data-evidence-id]');
+      if (!button) return;
+      try {
+        const data = await responseJson(await fetch(`/api/evidence?evidenceId=${encodeURIComponent(button.dataset.evidenceId)}`, { headers }));
+        const opened = window.open(data.downloadUrl, '_blank', 'noopener');
+        if (!opened) location.href = data.downloadUrl;
+      } catch (error) {
+        if (evidenceMessage.isConnected) evidenceMessage.textContent = error.message || 'Evidence download could not be authorized.';
+      }
+    };
+    $('#copyEvidenceIndex').onclick = async () => {
+      const index = files.map(file => `${file.original_filename} | ${file.evidence_category || ''} | ${file.captured_at || ''} | ${file.description || ''}`).join('\n');
+      try {
+        await copyText(index || 'No evidence uploaded yet.');
+        if (evidenceMessage.isConnected) evidenceMessage.textContent = 'Evidence index copied.';
+      } catch {
+        if (evidenceMessage.isConnected) evidenceMessage.textContent = 'Could not copy the evidence index.';
+      }
+    };
+  };
+
+  const originalAssistant = P.assistant;
+  let stopAssistantSpeech = () => {};
+  const routeWithoutSpeech = route;
+  route = () => {
+    stopAssistantSpeech();
+    routeWithoutSpeech();
+  };
+  P.assistant = () => originalAssistant()
+    .replace(
+      'Messages sent to the assistant are not stored by this page.',
+      'Chat history is stored privately in your account until you clear it.'
+    )
+    .replace(
+      '<form id="chatForm" class="chat-form">',
+      '<label class="check"><input id="chatAiConsent" type="checkbox"><span>I consent to sending non-emergency questions to Google Gemini. My chat history is stored in my private account until I clear it.</span></label><p id="chatConsentStatus" class="small" aria-live="polite"></p><form id="chatForm" class="chat-form">'
+    );
+  const createVoiceInput = input => {
+    const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+    const button = document.createElement('button');
+    const status = document.createElement('span');
+    let recognition = null;
+    let listening = false;
+    button.type = 'button';
+    button.className = 'btn alt mic-button';
+    button.setAttribute('aria-label', 'Start voice input');
+    button.setAttribute('aria-pressed', 'false');
+    button.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"></rect><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"></path></svg>';
+    status.className = 'mic-status';
+    status.textContent = Recognition ? 'Voice input' : 'Voice input unavailable';
+    status.setAttribute('aria-live', 'polite');
+    button.append(status);
+    button.disabled = !Recognition;
+    input.insertAdjacentElement('afterend', button);
+    if (!Recognition) return button;
+
+    button.onclick = () => {
+      if (listening) {
+        status.textContent = 'Stopping…';
+        recognition.stop();
+        return;
+      }
+      recognition = new Recognition();
+      const initialText = input.value.trim();
+      let finalText = '';
+      recognition.lang = activeLanguage === 'hi' ? 'hi-IN' : 'en-IN';
+      recognition.interimResults = true;
+      recognition.continuous = false;
+      listening = true;
+      button.setAttribute('aria-pressed', 'true');
+      button.setAttribute('aria-label', 'Stop voice input');
+      status.textContent = 'Listening…';
+      recognition.onresult = event => {
+        let interimText = '';
+        for (let index = event.resultIndex; index < event.results.length; index++) {
+          const transcript = event.results[index][0].transcript;
+          if (event.results[index].isFinal) finalText += transcript;
+          else interimText += transcript;
+        }
+        input.value = [initialText, finalText, interimText].filter(Boolean).join(' ');
+        input.dispatchEvent(new Event('input', { bubbles: true }));
+      };
+      recognition.onerror = event => {
+        status.textContent = event.error === 'not-allowed' || event.error === 'service-not-allowed'
+          ? 'Microphone permission denied'
+          : 'Voice input unavailable';
+      };
+      recognition.onend = () => {
+        listening = false;
+        button.setAttribute('aria-pressed', 'false');
+        button.setAttribute('aria-label', 'Start voice input');
+        if (status.textContent === 'Listening…' || status.textContent === 'Stopping…') status.textContent = 'Voice input';
+      };
+      try {
+        recognition.start();
+      } catch {
+        listening = false;
+        button.setAttribute('aria-pressed', 'false');
+        button.setAttribute('aria-label', 'Start voice input');
+        status.textContent = 'Voice input unavailable';
+      }
+    };
+    return button;
+  };
+  P.assistant.init = () => {
+    const box = $('#messages');
+    const input = $('#chatInput');
+    const sessionKey = 'ns_chat_session';
+    let chatSessionId = sessionStorage.getItem(sessionKey) || '';
+    const speechSupported = 'speechSynthesis' in window && typeof window.SpeechSynthesisUtterance === 'function';
+    let activeSpeechMessage = null;
+    let activeSpeechStatus = null;
+    let activeUtterance = null;
+    const stopSpeech = () => {
+      const previousStatus = activeSpeechStatus;
+      activeSpeechMessage = null;
+      activeSpeechStatus = null;
+      activeUtterance = null;
+      if (speechSupported) window.speechSynthesis.cancel();
+      if (previousStatus && previousStatus.isConnected) previousStatus.textContent = 'Stopped';
+    };
+    stopAssistantSpeech = stopSpeech;
+    const cleanForSpeech = text => String(text)
+      .replace(/```[\s\S]*?```/g, ' ')
+      .replace(/`([^`]*)`/g, '$1')
+      .replace(/!\[([^\]]*)\]\([^)]+\)/g, '$1')
+      .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+      .replace(/^\s{0,3}(?:#{1,6}\s*|>\s*|[-*+]\s+|\d+\.\s+)/gm, '')
+      .replace(/[*_~#>|]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+    const speakText = (text, status, messageElement) => {
+      const spokenText = cleanForSpeech(text);
+      if (!speechSupported || !spokenText) return;
+      stopSpeech();
+      const utterance = new SpeechSynthesisUtterance(spokenText);
+      const preferredLanguage = activeLanguage === 'hi' ? 'hi-IN' : 'en-IN';
+      const voices = window.speechSynthesis.getVoices();
+      const voice = voices.find(item => item.lang.toLowerCase() === preferredLanguage.toLowerCase())
+        || voices.find(item => item.lang.toLowerCase() === 'en-in')
+        || voices.find(item => item.lang.toLowerCase().startsWith(preferredLanguage.split('-')[0]))
+        || voices.find(item => item.lang.toLowerCase().startsWith('en'));
+      if (voice) utterance.voice = voice;
+      utterance.lang = voice ? voice.lang : preferredLanguage;
+      activeSpeechMessage = messageElement;
+      activeSpeechStatus = status;
+      activeUtterance = utterance;
+      utterance.onend = () => {
+        if (activeUtterance !== utterance) return;
+        activeSpeechMessage = null;
+        activeSpeechStatus = null;
+        activeUtterance = null;
+        if (status.isConnected) status.textContent = 'Finished';
+      };
+      utterance.onerror = () => {
+        if (activeUtterance !== utterance) return;
+        activeSpeechMessage = null;
+        activeSpeechStatus = null;
+        activeUtterance = null;
+        if (status.isConnected) status.textContent = 'Speech playback unavailable';
+      };
+      status.textContent = 'Speaking…';
+      window.speechSynthesis.speak(utterance);
+    };
+    const addMessage = (text, role = 'bot', typing = false) => {
+      const element = document.createElement('div');
+      element.className = `message ${role}`;
+      element.innerHTML = `<div>${typing ? '…' : esc(text)}</div><time>${new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}</time>`;
+      if (role === 'bot' && !typing) {
+        const copy = document.createElement('button');
+        copy.type = 'button';
+        copy.className = 'textbtn copy-response';
+        copy.textContent = 'Copy answer';
+        copy.onclick = async () => {
+          try {
+            await copyText(text);
+            copy.textContent = 'Copied';
+          } catch {
+            copy.textContent = 'Copy unavailable';
+          }
+        };
+        element.append(copy);
+        const controls = document.createElement('div');
+        controls.className = 'speech-controls';
+        const status = document.createElement('span');
+        status.className = 'speech-status';
+        status.setAttribute('aria-live', 'polite');
+        status.textContent = speechSupported ? 'Text to speech ready' : 'Text-to-speech is not supported in this browser';
+        const addControl = (label, handler) => {
+          const button = document.createElement('button');
+          button.type = 'button';
+          button.className = 'textbtn';
+          button.textContent = label;
+          button.setAttribute('aria-label', `${label} response audio`);
+          button.disabled = !speechSupported;
+          button.onclick = handler;
+          controls.append(button);
+        };
+        addControl('Play', () => speakText(text, status, element));
+        addControl('Pause', () => {
+          if (activeSpeechMessage === element && window.speechSynthesis.speaking) {
+            window.speechSynthesis.pause();
+            status.textContent = 'Paused';
+          }
+        });
+        addControl('Resume', () => {
+          if (activeSpeechMessage === element && window.speechSynthesis.paused) {
+            window.speechSynthesis.resume();
+            status.textContent = 'Speaking…';
+          }
+        });
+        addControl('Stop', () => {
+          if (activeSpeechMessage === element) stopSpeech();
+        });
+        addControl('Replay', () => speakText(text, status, element));
+        controls.append(status);
+        element.append(controls);
+      }
+      box.append(element);
+      box.scrollTop = box.scrollHeight;
+      return element;
+    };
+    const loadHistory = async () => {
+      if (!chatSessionId) {
+        addMessage('Hello. I can share general information about safety, support services and legal rights. What would you like to know?');
+        return;
+      }
+      try {
+        const data = await responseJson(await fetch(`/api/chat?sessionId=${encodeURIComponent(chatSessionId)}`));
+        if (!data.messages.length) addMessage('Hello. What would you like to know?');
+        for (const message of data.messages) addMessage(message.message, message.role === 'assistant' ? 'bot' : 'user');
+      } catch (error) {
+        sessionStorage.removeItem(sessionKey);
+        chatSessionId = '';
+        addMessage(error.message || 'Chat history could not be loaded.');
+      }
+    };
+    const respond = async message => {
+      const emergency = /suicid|kill myself|immediate danger|bleeding|abuse happening now|under attack|attack happening|112/i.test(message);
+      if (!$('#chatAiConsent').checked && !emergency) {
+        $('#chatConsentStatus').textContent = 'Consent is required before sending a question to Google Gemini.';
+        return;
+      }
+      addMessage(message, 'user');
+      const pending = addMessage('Thinking…', 'bot', true);
+      const showRetry = text => {
+        const errorMessage = addMessage(text);
+        const retry = document.createElement('button');
+        retry.type = 'button';
+        retry.className = 'textbtn';
+        retry.textContent = 'Retry';
+        retry.onclick = () => respond(message);
+        errorMessage.append(retry);
+      };
+      try {
+        const data = await responseJson(await fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ message, language: activeLanguage, sessionId: chatSessionId || undefined })
+        }));
+        pending.remove();
+        if (data.sessionId) {
+          chatSessionId = data.sessionId;
+          sessionStorage.setItem(sessionKey, chatSessionId);
+        }
+        addMessage(data.reply || 'I could not generate a response.');
+      } catch (error) {
+        pending.remove();
+        showRetry(`${error.message || 'The assistant could not be reached.'} If you are in immediate danger, call 112.`);
+      }
+    };
+    createVoiceInput(input);
+    $('#chatForm').onsubmit = event => {
+      event.preventDefault();
+      const message = input.value.trim();
+      if (!message) return;
+      const emergency = /suicid|kill myself|immediate danger|bleeding|abuse happening now|under attack|attack happening|112/i.test(message);
+      if (!$('#chatAiConsent').checked && !emergency) {
+        $('#chatConsentStatus').textContent = 'Consent is required before sending a question to Google Gemini.';
+        return;
+      }
+      $('#chatConsentStatus').textContent = '';
+      input.value = '';
+      respond(message);
+    };
+    document.querySelectorAll('.chip').forEach(button => {
+      button.onclick = () => respond(button.dataset.q);
+    });
+    $('#clearChat').onclick = async () => {
+      if (chatSessionId) {
+        try {
+          await responseJson(await fetch(`/api/chat?sessionId=${encodeURIComponent(chatSessionId)}`, { method: 'DELETE' }));
+        } catch (error) {
+          addMessage(error.message || 'Chat history could not be deleted.');
+          return;
+        }
+      }
+      stopSpeech();
+      sessionStorage.removeItem(sessionKey);
+      chatSessionId = '';
+      box.innerHTML = '';
+      addMessage('Chat history deleted from this account.');
+    };
+    loadHistory();
+  };
+
+  const reportInit = P.report.init;
+  P.report.init = () => {
+    reportInit();
+    const oldVoiceButton = $('#desc').previousElementSibling;
+    if (oldVoiceButton?.tagName === 'BUTTON') oldVoiceButton.remove();
+    [...$('#s2').querySelectorAll('p')].forEach(paragraph => {
+      if (paragraph.textContent.includes('Voice input is not supported')) paragraph.remove();
+    });
+    createVoiceInput($('#desc'));
+  };
+
+  P.generator.init = () => {
+    $('#gd').insertAdjacentHTML('afterend', '<label for="gt">Time of incident (optional)</label><input id="gt" maxlength="80">');
+    $('#gf').insertAdjacentHTML('afterend', '<label for="threats">Threats or harassment (optional)</label><textarea id="threats" maxlength="1200"></textarea>');
+    $('#ge').insertAdjacentHTML('afterend', '<label for="witnesses">Witnesses (optional)</label><textarea id="witnesses" maxlength="800"></textarea><label for="previous">Previous complaints or incidents (optional)</label><textarea id="previous" maxlength="1000"></textarea><label for="safety">Immediate safety concerns (optional)</label><textarea id="safety" maxlength="800"></textarea>');
+    createVoiceInput($('#gf'));
+    const consent = document.createElement('label');
+    consent.className = 'check';
+    consent.innerHTML = '<input type="checkbox" id="aiDraftConsent"><span>I consent to sending the details above to Google Gemini to generate this draft. Nyaya Sakhi does not save this request; Google processes it under its service terms. Do not include details you do not want to share.</span>';
+    $('#gen').before(consent);
+    const status = document.createElement('p');
+    status.id = 'aiDraftStatus';
+    status.setAttribute('aria-live', 'polite');
+    $('#gen').before(status);
+    $('#gen').textContent = 'Generate AI draft';
+
+    const generateDraft = async () => {
+      if (!$('#aiDraftConsent').checked) {
+        status.textContent = 'Consent is required before sending details to Google Gemini.';
+        return;
+      }
+      const chronology = $('#gf').value.trim();
+      if (!chronology) {
+        status.textContent = 'Add a brief account of what happened before generating a draft.';
+        $('#gf').focus();
+        return;
+      }
+      const documentType = $('#dt').selectedOptions[0]?.textContent || '';
+      const recipient = DOCS[$('#dt').value]?.[1] || '';
+      const fields = {
+        documentType,
+        recipient,
+        complainantName: $('#gn').value.trim(),
+        complainantAddress: $('#ga').value.trim(),
+        incidentDate: $('#gd').value,
+        incidentTime: $('#gt').value.trim(),
+        location: $('#gp').value.trim(),
+        personsInvolved: $('#gr').value.trim(),
+        chronology,
+        threats: $('#threats').value.trim(),
+        evidence: $('#ge').value.trim(),
+        witnesses: $('#witnesses').value.trim(),
+        previousComplaints: $('#previous').value.trim(),
+        immediateSafety: $('#safety').value.trim(),
+        requestedAction: $('#gx').value.trim()
+      };
+      const button = $('#gen');
+      button.disabled = true;
+      status.textContent = 'Generating a draft…';
+      try {
+        const data = await responseJson(await fetch('/api/complaint-draft', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ ...fields, consentToAI: true })
+        }));
+        $('#dout').innerHTML = `<div class="card" id="draftPrintCard"><h3>AI-generated draft · review and edit</h3><div class="note">${esc(data.notice)}</div><label for="draftEditor">Editable complaint draft</label><textarea id="draftEditor" class="draft-editor" rows="20"></textarea><div class="row"><button class="btn alt" type="button" id="copyDraft">Copy draft</button><button class="btn alt" type="button" id="printDraftButton">Print / Save as PDF</button><button class="btn alt" type="button" id="regenerateDraft">Regenerate</button></div><pre id="draftPrint" class="draft-print"></pre></div>`;
+        const editor = $('#draftEditor');
+        const print = $('#draftPrint');
+        editor.value = data.draft;
+        print.textContent = data.draft;
+        editor.addEventListener('input', () => { print.textContent = editor.value; });
+        $('#copyDraft').onclick = async () => {
+          try {
+            await copyText(editor.value);
+            $('#copyDraft').textContent = 'Copied';
+          } catch {
+            status.textContent = 'Copy failed. Select the draft text and copy it manually.';
+          }
+        };
+        $('#printDraftButton').onclick = () => {
+          document.body.classList.add('print-ai-draft');
+          window.print();
+          addEventListener('afterprint', () => document.body.classList.remove('print-ai-draft'), { once: true });
+        };
+        $('#regenerateDraft').onclick = () => button.click();
+        button.textContent = 'Generate again';
+        status.textContent = 'Draft generated. Review and edit every detail before using it.';
+      } catch (error) {
+        status.textContent = error.message || 'The complaint draft could not be generated.';
+      } finally {
+        button.disabled = false;
+      }
+    };
+    $('#gen').onclick = generateDraft;
+  };
+
+  $('#relogin').onclick = async () => {
+    const hint = $('#loginHint');
+    hint.textContent = '';
+    try {
+      await responseJson(await fetch('/api/auth?action=logout', { method: 'POST' }));
+      sessionStorage.removeItem('ns_chat_session');
+      sessionStorage.removeItem('ns_complaint_access');
+      sessionStorage.removeItem('ns_complaint_id');
+      sessionStorage.removeItem('ns_track_ref');
+      demoUnlocked = false;
+      $('#entryGate').hidden = false;
+      $('#relogin').hidden = true;
+      $('#relogin').textContent = 'Login';
+      document.body.classList.add('gate-open');
+      $('#entryGate').scrollTop = 0;
+      $('#loginName').focus();
+    } catch (error) {
+      hint.textContent = error.message || 'Logout could not be completed.';
+    }
+  };
+})();
+addEventListener('hashchange',route);route();translatePage();
+new MutationObserver(()=>translatePage()).observe(document.body,{childList:true,subtree:true});
+</script>
+</body>
+</html>
+
